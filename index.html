@@ -60,7 +60,7 @@ function vTest(){
  ${multi?`<p class="m">Zaznacz wszystkie poprawne odpowiedzi, potem kliknij „Sprawdź”.</p>`:''}
  ${c.opts.map((o,i)=>{let cl='';if(T.done){if(o.c)cl='ok';else if(T.picks.includes(i))cl='no'}else if(T.picks.includes(i))cl='sel';
   return `<button class="opt ${cl}" onclick="ans(${i})"><b>${L[i]}.</b> ${esc(o.t)}</button>`}).join('')}
- ${multi&&!T.done?`<button class="p" onclick="check()" ${T.picks.length?'':'disabled'}>Sprawdź</button> `:''}
+ ${!T.done?`<button class="p" onclick="check()" ${T.picks.length?'':'disabled'}>Sprawdź</button> `:''}
  ${T.done?`<button class="p" onclick="nxt()">${T.i+1<T.qs.length?'Dalej':'Zobacz wynik'}</button> `:''}
  <button onclick="if(confirm('Przerwać test?')){T=null;render()}">Przerwij</button></div>`}
 function mk(x){const q=x.q,cs=[].concat(q[1]);return{d:x.d,q,opts:shuf([...cs.map(t=>({t,c:true})),...q.slice(2,5).filter(Boolean).slice(0,4-cs.length).map(t=>({t,c:false}))])}}
@@ -73,8 +73,9 @@ function start(){
  T={qs:pool.slice(0,n).map(mk),i:0,picks:[],done:false,wrong:[]};render()}
 function ans(i){
  if(T.done)return;const c=T.qs[T.i];
- if(c.opts.filter(o=>o.c).length>1){const p=T.picks.indexOf(i);p<0?T.picks.push(i):T.picks.splice(p,1);render();return}
- T.picks=[i];grade()}
+ if(c.opts.filter(o=>o.c).length>1){const p=T.picks.indexOf(i);p<0?T.picks.push(i):T.picks.splice(p,1)}
+ else T.picks=[i];
+ render()}
 function check(){if(T.done||!T.picks.length)return;grade()}
 function grade(){
  const c=T.qs[T.i],k=key(c.d,c.q),ok=c.opts.every((o,i)=>o.c==T.picks.includes(i));
