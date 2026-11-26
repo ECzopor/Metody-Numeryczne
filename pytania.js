@@ -7,6 +7,13 @@
 // Zawsze wychodzi 4 odpowiedzi: liczba poprawnych + liczba złych = 4. Z etykietą: puste miejsca uzupełnij "" (etykieta musi być szóstym elementem).
 const BANK = {
 "Reprezentacja zmiennoprzecinkowa oraz błędy numeryczne": [
+[
+  "Jak w standardowej reprezentacji zmiennoprzecinkowej wzrost wartości cechy wpływa na odległości pomiędzy kolejnymi dokładnie reprezentowanymi liczbami? (Odległość rozumianą jako bezwzględną wartość różnicy).",
+  ["zwiększa je."],
+  "nie wpływa.",
+  "zwiększa dla liczb dodatnich i zmniejsza dla ujemnych.",
+  "zmniejsza je."
+],
 ["Zbiory liczb dokładnie reprezentowanych w formacie zmiennoprzecinkowym (p bitów mantysy): jak mają się liczności w [1, 2) i w [2, 4)?", "Są takie same i równe 2^p", "W [2, 4) jest dwa razy więcej niż w [1, 2)", "W [1, 2) jest dwa razy więcej niż w [2, 4)", "Obie liczności są równe 2^(p+1)", "kolos 25/26, kartkówka 2024"],
 ["Błąd numeryczny ilorazu różnicowego (f(x+h)−f(x))/h jako przybliżenia pochodnej, w zależności od kroku h:", "Maleje, gdy zmniejszamy h do pewnej wartości minimalnej (okolice pierwiastka z dokładności maszynowej), a potem rośnie", "Jest tym mniejszy, im krótszy jest krok h", "Zależy od h w sposób nieregularny w całym zakresie h", "Nie zależy od długości kroku h", "kolos 25/26"],
 ["a ∈ [1, 2), b ∈ (−2, −1] są zmiennymi typu double, c = a + b. Zmienna c może mieć wartość (zaznacz wszystkie poprawne):", ["0,5", "ε", "0"], "ε/16", "", "", "kolos 25/26"],
@@ -21,6 +28,7 @@ const BANK = {
 ["Jak wzrost wartości cechy wpływa na odległości między kolejnymi dokładnie reprezentowanymi liczbami?", "Zwiększa je", "Zmniejsza je", "Nie wpływa", "Zwiększa dla liczb dodatnich i zmniejsza dla ujemnych", "kolos 2024"]
 ],
 "Iteracyjne metody rozwiązywania równań nieliniowych": [
+["W którym przypadku metoda Newtona-Raphsona (stycznych) z pewnością zbiega do rozwiązania?", "Gdy funkcja jest liniowa.", "Gdy funkcja jest kombinacją liniową funkcji trygonometrycznych.", "Gdy funkcja jest różniczkowalna.", "Gdy funkcja jest kwadratowa."],
 ["Algorytm bisekcji, h = b − a to długość przedziału. Które zdania są prawdziwe?", ["Po 10 iteracjach długość najkrótszego wyznaczonego przedziału, w którym jest miejsce zerowe, jest równa h/2¹⁰", "Minimalny błąd bezwzględny, z jakim można wyznaczyć miejsce zerowe po pierwszej iteracji, jest równy 0"], "Minimalny błąd bezwzględny, z jakim można wyznaczyć miejsce zerowe po pierwszej iteracji, jest równy h/2", "Bisekcja zawsze zbiega kwadratowo", "", "kolos 25/26"],
 ["Funkcja nieciągła zmienia znak w punkcie nieciągłości q (f ≤ 0 dla x ≤ q, f > 0 dla x > q). Co z bisekcją?", "Jest zbieżna do punktu nieciągłości (przy odpowiednim wyborze przybliżeń początkowych)", "Nie może być stosowana dla funkcji nieciągłych", "Dla każdej funkcji nieciągłej nie jest zbieżna do miejsca zerowego", "Bez ograniczenia liczby iteracji zawsze wykonuje się nieskończenie wiele razy", "kolos 25/26"],
 ["Która z metod wymaga znajomości pochodnej funkcji?", "Metoda Newtona-Raphsona", "Metoda bisekcji", "Metoda siecznych", "Metoda punktu stałego", "kolos 25/26"],
@@ -32,6 +40,43 @@ const BANK = {
 ["W którym przypadku metoda Newtona-Raphsona z pewnością zbiega do rozwiązania?", "Gdy funkcja jest liniowa", "Gdy funkcja jest ciągła", "Gdy funkcja jest kwadratowa", "Gdy funkcja jest różniczkowalna", "kolos 2024"]
 ],
 "Rozwiązywanie nieosobliwych układów równań liniowych": [
+[
+  "Wektor x=[0, 1, 0]^T nie jest wektorem jednostkowym gdy przyjmiemy normę:",
+  ["Dla każdej z wymienionych norm jest wektorem jednostkowym"],
+  "|| ||_2",
+  "|| ||_1",
+  "|| ||_∞"
+],
+[
+  "Czym charakteryzuje się każda macierz diagonalnie dominująca?",
+  ["Wartość bezwzględna i-tego elementu głównej przekątnej jest większa od sumy wartości bezwzględnych pozostałych elementów i-tego wiersza."],
+  "Jest macierzą dobrze uwarunkowaną.",
+  "Jest symetryczna i dodatnio określona.",
+  "Wartość i-tego elementu głównej przekątnej jest większa od sumy wartości pozostałych elementów i-tego wiersza."
+],
+[
+  "Efekt Rungego to",
+  ["Pogorszenie jakości interpolacji wielomianowej wraz ze wzrostem liczby węzłów."],
+  "Pogorszenie jakości interpolacji wielomianowej wraz ze spadkiem liczby węzłów.",
+  "Poprawa jakość interpolacji będąca efektem większej liczby węzłów (mamy więcej danych, więc możemy dokładniej interpolować daną funkcję).",
+  "Zjawisko związane z działaniem metody Rungego-Kutty czwartego rzędu (ode45)."
+],
+[
+  "Metody iteracyjne rozwiązywania układu równań liniowych Ax = b.",
+  ["Wektor (b) nie ma wpływu na zbieżność iteracyjnych metod rozwiązywania układów równań (tj. wartości elementów wektora (b) nie mają wpływu na to, czy ciąg iteracyjny będzie / nie będzie zbieżny)."],
+  "Punktem startowym nie może być wektor zerowy (wszystkie elementy wektora równe zero).",
+  "O tym, czy ciąg iteracyjny będzie / nie będzie zbieżny decyduje wybór punktu startowego.",
+  "Dla każdej wartości współczynnika relaksacji ω metoda relaksacyjna jest szybciej zbieżna niż metoda Jacobiego."
+],
+[
+  "Oblicz wskaźnik/współczynnik uwarunkowania (cond(A)) poniższej macierzy. Wykorzystaj normę kolumnową (poniższa macierz ma wymiary 2 na 2, kolejne wiersze tekstu to kolejne wiersze macierzy). -6, 0 / 0, -4",
+  "1.5", "10", "1", "-10"
+],
+[
+  "Oblicz wskaźnik/współczynnik uwarunkowania (cond(A)) poniższej macierzy. Wykorzystaj normę kolumnową (poniższa macierz ma wymiary 2 na 2, kolejne wiersze tekstu to kolejne wiersze macierzy). 7, 0 / 0, 3.5",
+  "2", "7", "-3,5", "10.5"
+],
+["Które z wymienionych wektorów są wektorami jednostkowymi, jeżeli w przestrzeni R2 przyjmujemy normę || ||∞?", ["Wektor o współrzędnych [1, -1].", "Wektor o współrzędnych [-1,0]."], "Wektor o współrzędnych [1.5, -0.5].", "Wektor o współrzędnych [0.6, 0.8]."],
 ["Podręcznikowym przykładem macierzy źle uwarunkowanej jest:", "Macierz Hilberta", "Macierz jednostkowa", "Macierz obrotu o kąt π/2", "Macierz Van der Waalsa", "kolos 25/26, kolos 2024"],
 ["Nie znamy dokładnego rozwiązania Ax = b. Obliczone numerycznie rozwiązanie to x̃. Jak sprawdzić, czy błąd Δ rozwiązania jest dostatecznie mały?", "Obliczyć iloczyn b̃ = Ax̃ oraz błąd Δ = ‖b̃ − b‖₂", "Rozwiązać układ drugi raz i obliczyć Δ = ‖x̃₂ − x̃‖₂", "Obliczyć Δ = ‖x̃ − b‖₂", "Obliczyć Δ = ‖x̃‖₂", "kolos 25/26"],
 ["W których algorytmach (metodach) NIE stosuje się kryterium stopu (sprawdzającego, czy liczba wykonanych iteracji nie przekracza zadanej wartości granicznej)?", ["W metodzie Gaussa (eliminacja Gaussa)", "W procesie ortogonalizacji Grama-Schmidta"], "W metodach SOR, np. Younga", "W algorytmie QR dla wartości własnych", "", "kolos 25/26"],
@@ -42,7 +87,7 @@ const BANK = {
 ["Wektor x = [1/4, √2/2, 1/4]ᵀ jest jednostkowy, gdy przyjmiemy normę:", "Dla żadnej z wymienionych norm nie jest jednostkowy", "‖ ‖∞", "‖ ‖₁", "‖ ‖₂", "kolos 2024"],
 ["Czym charakteryzuje się każda macierz diagonalnie dominująca?", "|aᵢᵢ| jest większe od sumy wartości bezwzględnych pozostałych elementów i-tego wiersza", "Jest symetryczna i dodatnio określona", "Jest dobrze uwarunkowana", "Jej wartości własne są wyłącznie dodatnie", "kolos 2024"],
 ["Które z metod/macierzy można wykorzystać w rozwiązywaniu układów równań liniowych (jako jeden lub więcej kroków algorytmu)?", ["Rozkład LU", "Rozkład QR", "Pseudoodwrotność Moore'a-Penrose'a"], "Metodę bisekcji", "", "", "kolos 2024"],
-["Metody iteracyjne rozwiązywania Ax = b. Które zdania są prawdziwe?", ["Jeżeli dla danego układu metoda Jacobiego jest zbieżna, to metoda Gaussa-Seidela też jest zbieżna", "Wartości elementów wektora b nie mają wpływu na to, czy ciąg iteracyjny będzie zbieżny"], "O zbieżności decyduje wybór punktu startowego", "Dla każdego ω metoda relaksacyjna jest szybciej zbieżna niż Jacobiego", "", "kolos 2024"],
+["Metody iteracyjne rozwiązywania Ax = b. Które zdania są prawdziwe?", ["Jeżeli dla danego układu metoda Jacobiego jest zbieżna, to metoda Gaussa-Seidla też jest zbieżna", "Wartości elementów wektora b nie mają wpływu na to, czy ciąg iteracyjny będzie zbieżny"], "O zbieżności decyduje wybór punktu startowego", "Dla każdego ω metoda relaksacyjna jest szybciej zbieżna niż Jacobiego", "", "kolos 2024"],
 ["Jaką macierz musimy mieć, aby otrzymać rozwiązanie algorytmem podstawiania wstecz?", "Trójkątną (górną)", "Diagonalną", "Symetryczną", "Ortogonalną", "kartkówka 2024"],
 ["Dla macierzy m × n wzór ‖A‖ = max_{i=1..m} Σⱼ |aᵢⱼ| opisuje normę:", "∞", "1", "2", "0", "kolos 22"],
 ["Co to jest uwarunkowanie zadania (problemu)?", "Wrażliwość rozwiązania zadania na małe zmiany (zaburzenia) danych wejściowych. Zadanie jest źle uwarunkowane, gdy małe zmiany danych dają duże zmiany wyniku", "Własność użytego algorytmu: błędy nie narastają gwałtownie w trakcie obliczeń", "Liczba bitów mantysy, z którą wykonujemy obliczenia", "Różnica między rozwiązaniem dokładnym a rozwiązaniem otrzymanym numerycznie"],
@@ -82,9 +127,16 @@ const BANK = {
 ["Dana jest macierz P = [[4,1,−1,0],[1,3,−1,0],[−1,−1,5,2],[0,0,2,4]]. Które stwierdzenie jest prawdziwe?", "P jest ściśle przekątniowo dominująca, więc metody Jacobiego i Gaussa-Seidla są zbieżne dla dowolnego x⁽⁰⁾", "P nie jest dominująca, bo w wierszu 3 suma modułów poza przekątną jest większa od 5", "P jest dominująca, ale zbieżność gwarantuje tylko metoda Jacobiego", "Zbieżność metod iteracyjnych dla P zależy od wyboru punktu startowego"],
 ["Zgodnie z twierdzeniem Kahana, dla jakich wartości parametru relaksacji ω metoda SOR może być zbieżna (aᵢᵢ ≠ 0)?", "0 < ω < 2", "ω > 1", "0 < ω < 1", "dla dowolnego ω ∈ ℝ"],
 ["Rozwiązujesz układ Hx = b z macierzą Hilberta 15×15 (cond rzędu 10¹⁷), raz przez numpy.linalg.solve, raz przez inv(H) @ b. Co jest najtrafniejszym wnioskiem?", "solve jest tańsze i zwykle dokładniejsze, ale przy tak dużym cond oba wyniki mogą być obarczone ogromnym błędem", "inv(H) @ b jest zawsze dokładniejsze, bo macierz odwrotna jest liczona wprost", "Oba dają dokładne wyniki, bo normy macierzy Hilberta są małe", "solve nie działa dla macierzy źle uwarunkowanych"],
-["Na czym polega iteracyjne poprawianie rozwiązania x̃⁽ᵏ⁾ układu Ax = b?", "Obliczamy resztę r = b − Ax̃⁽ᵏ⁾, rozwiązujemy Ah = r i dodajemy poprawkę: x̃⁽ᵏ⁺¹⁾ = x̃⁽ᵏ⁾ + h", "Obliczamy resztę r = b − Ax̃⁽ᵏ⁾ i podstawiamy x̃⁽ᵏ⁺¹⁾ = r", "Mnożymy rozwiązanie x̃⁽ᵏ⁾ przez wskaźnik uwarunkowania cond(A)", "Rozwiązujemy Ah = x̃⁽ᵏ⁾ i odejmujemy h od b"]
+["Na czym polega iteracyjne poprawianie rozwiązania x̃⁽ᵏ⁾ układu Ax = b?", "Obliczamy resztę r = b − Ax̃⁽ᵏ⁾, rozwiązujemy Ah = r i dodajemy poprawkę: x̃⁽ᵏ⁺¹⁾ = x̃⁽ᵏ⁾ + h", "Obliczamy resztę r = b − Ax̃⁽ᵏ⁾ i podstawiamy x̃⁽ᵏ⁺¹⁾ = r", "Mnożymy rozwiązanie x̃⁽ᵏ⁾ przez wskaźnik uwarunkowania cond(A)", "Rozwiązujemy Ah = x̃⁽ᵏ⁾ i odejmujemy h od b"],
+["Dla macierzy m × n wzór ‖A‖ = max_{j=1..n} Σᵢ |aᵢⱼ| opisuje normę:", "1", "∞", "2", "0", "kartkówka 2026"]
 ],
 "Interpolacja": [
+[
+  "Węzły interpolacji. Zaznacz zdania prawdziwe. Wybierz wszystkie poprawne:",
+  ["Węzły interpolacji mają wartości takie, aby było możliwe uporządkowanie x_0 < x_1 < ... < x_n.", "Odległości między sąsiednimi węzłami w sześciennej interpolacji sklejanej nie muszą być takie same."],
+  "Wartości węzłów są dozwolone, jeżeli spełniają warunek x_0 <= x_1 <= ... <= x_n.",
+  "Każdy z n-1 węzłów x_1, x_2, ..., x_{n-1} leżących wewnątrz przedziału interpolacji [x_0, x_n] może mieć dowolną wartość z przedziału otwartego (x_0, x_n)."
+],
 ["Ile wielomianów stopnia co najwyżej n−1 przechodzi przez n punktów o różnych węzłach xᵢ?", "Dokładnie jeden", "Żaden", "Nieskończenie wiele", "Dokładnie n"],
 ["Jaki wymiar ma macierz Vandermonde'a przy interpolacji w 5 węzłach?", "5 × 5", "4 × 5", "5 × 4", "6 × 6"],
 ["Co można powiedzieć o macierzy Vandermonde'a dla dużych n?", "Jest źle uwarunkowana: wskaźnik uwarunkowania szybko rośnie", "Jest zawsze dobrze uwarunkowana, bo jest kwadratowa", "Jest diagonalnie dominująca", "Jest zawsze macierzą jednostkową"],
@@ -107,9 +159,33 @@ const BANK = {
 ["Sposobem na zminimalizowanie efektu Rungego w interpolacji danych (xᵢ, yᵢ) jest:", "Ustawienie węzłów tak, aby xᵢ były zerami wielomianu Czebyszewa", "Zwiększenie liczby węzłów", "Zastosowanie wielomianu interpolacyjnego Lagrange'a", "Rozmieszczenie węzłów równomiernie", "kolos 2023 B"],
 ["Interpolacja tych samych danych wielomianem Lagrange'a i wielomianem tego samego stopnia z bazy standardowej:", "daje ten sam wynik", "daje różne wyniki, dokładniejszy jest Lagrange'a", "daje różne wyniki, dokładniejszy jest wielomian z bazy standardowej", "daje różne wyniki, ale oba różne od wielomianu Newtona", "kolos 2023 A"],
 ["Efekt Rungego to:", "pogorszenie jakości interpolacji wielomianowej wraz ze wzrostem liczby węzłów", "pogorszenie jakości interpolacji wraz ze spadkiem liczby węzłów", "zjawisko związane z działaniem metody Rungego-Kutty czwartego rzędu", "poprawa jakości interpolacji będąca efektem większej liczby węzłów", "kolos 2023 A"],
-["Czy wśród danych dla interpolacji lub aproksymacji może być kilka punktów o tej samej wartości x?", "Może, ale tylko w przypadku aproksymacji", "Może w obu przypadkach", "Nie może w żadnym przypadku", "Może, ale tylko w przypadku interpolacji", "kolos 2023 B, kolos 25/26"]
+["Czy wśród danych dla interpolacji lub aproksymacji może być kilka punktów o tej samej wartości x?", "Może, ale tylko w przypadku aproksymacji", "Może w obu przypadkach", "Nie może w żadnym przypadku", "Może, ale tylko w przypadku interpolacji", "kolos 2023 B, kolos 25/26"],
+["Interpolacja. Zaznacz zdania prawdziwe.", ["Spełnienie warunku zgodności jest wymagane w każdej interpolacji.", "Warunek zgodności oznacza wymaganie równości wartości funkcji interpolowanej i interpolującej w każdym węźle interpolacji."], "W sześciennej interpolacji sklejanej spełnienie warunku zgodności nie jest wymagane.", "W interpolacji Lagrange'a warunek zgodności może być zastąpiony warunkiem stopnia.", "", "kartkówka 2026"]
 ],
 "Rozkład QR i LU": [
+[
+  "Ortogonalizacja metodą odbić zwierciadlanych Householdera. Zaznacz prawdziwe zdania odnoszące się do tej metody.",
+  ["Odbicia zwierciadlane Householdera są odbiciami względem odpowiednich wersorów układu współrzędnych.", "Unika niebezpieczeństwa utraty cyfr znaczących w operacji dodawania lub odejmowania", "Jest numerycznie stabilna."],
+  "Umożliwia paralelizację - równoległe zerowanie elementów kilku kolumn macierzy."
+],
+[
+  "Zaznacz prawdziwe zdania odnoszące się do stabilności procesu ortogonalizacji.",
+  ["Algorytm ortogonalizacji Householdera jest numerycznie stabilny dla dowolnych danych."],
+  "Stabilność algorytmu ortogonalizacji Householdera osiąga się przez wykonanie w każdej iteracji dwóch odbić zwierciadlanych względem tej samej hiperpłaszczyzny.",
+  "Algorytm ortogonalizacji Grama-Schmidta jest numerycznie stabilny dla dowolnych danych.",
+  "W każdej iteracji procesu Grama-Schmidta odbicie zwierciadlane kolejnego wektora jest wykonywane względem hiperpłaszczyzny prostopadłej do tego wektora."
+],
+[
+  "Zaznacz macierze ortogonalne",
+  ["macierz permutacji tj, macierz kwadratowa n x n, w której każdy wiersz ma dokładnie 1 element równy 1 i jednocześnie każda kolumna ma dokładnie jeden element równy 1. Pozostałe elementy macierzy są zerami. Dla n = 4 np. [[0, 0, 1, 0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 1]]", "kosinus alpha, minus sinus alpha / sinus alpha, kosinus alpha dla dowolnego kąta alpha"],
+  "alfa, minus alfa / alfa, alfa dla dowolnego kąta alfa",
+  "kosinus kwadrat alfa, minus sinus kwadrat alfa / sinus kwadrat alfa, kosinus kwadrat alfa dla dowolnego kąta alfa"
+],
+[
+  "Które z poniższych stwierdzeń opisują własności macierzy ortogonalnej?",
+  ["Transpozycja macierzy ortogonalnej jest równa jej macierzy odwrotnej.", "Każda kolumna macierzy jest liniowo niezależna od pozostałych.", "Iloczyn skalarny dwóch różnych wierszy macierzy jest równy zero."],
+  "Iloczyn macierzy z jej transpozycją daje macierz zerową."
+],
 ["Jaki jest koszt ponownego rozwiązania układu Ax = b z tą samą macierzą A (inne b), gdy rozkład LU jest już wyznaczony?", "O(n²): wystarczy podstawianie w przód (Ly = b) i wstecz (Ux = y)", "O(n³)", "O(n)", "O(n log n)"],
 ["Jaka jest zależność między Lᵢ⁻ oraz Lᵢ⁺?", "Są swoimi odwrotnościami", "Są sobie równe", "Są swoimi transpozycjami", "Nie ma między nimi zależności"],
 ["Czym różnią się wersje rozkładu LU: Doolittle'a i Crouta?", "Doolittle: l_kk = 1; Crout: u_kk = 1", "Doolittle: u_kk = 1; Crout: l_kk = 1", "Doolittle jest dla macierzy dodatnio określonych, Crout dla dowolnych", "Doolittle wymaga macierzy symetrycznej, Crout nie"],
@@ -137,9 +213,31 @@ const BANK = {
 ["Rozkład QR:", "jest niejednoznaczny, ale zawsze Q jest ortogonalna, a R trójkątna", "jest jednoznaczny: zawsze ta sama Q i ta sama R", "jest jednoznaczny nawet między metodami (Gram-Schmidt, Householder, Givens), różnią się tylko błędami numerycznymi", "jest jednoznaczny tylko dla macierzy symetrycznych", "kartkówka 2024"],
 ["Macierz [[a, −a], [a, a]] (a ≠ 0). Zaznacz prawdziwe zdania.", ["Jej kolumny są liniowo niezależne", "Jej kolumny są ortogonalne", "Jest ortonormalna dla a = ±√2/2"], "Jest ortonormalna dla a = ±1", "", "", "kartkówka 2024"],
 ["Które z poniższych stwierdzeń opisują własności macierzy ortogonalnej?", ["Iloczyn skalarny dwóch różnych wierszy macierzy jest równy zero", "Każda kolumna macierzy jest liniowo niezależna od pozostałych", "Transpozycja macierzy jest równa jej macierzy odwrotnej"], "Każda macierz ortogonalna jest symetryczna", "", "", "kartkówka 2024, kolos 2024"],
-["Jakie warunki muszą być spełnione, aby macierz mogła być rozłożona na LU?", ["Macierz musi być kwadratowa", "Musi istnieć macierz do niej odwrotna"], "Macierz musi być symetryczna", "Macierz musi być diagonalnie dominująca", "", "kolos 2024"]
+["Jakie warunki muszą być spełnione, aby macierz mogła być rozłożona na LU?", ["Macierz musi być kwadratowa", "Musi istnieć macierz do niej odwrotna"], "Macierz musi być symetryczna", "Macierz musi być diagonalnie dominująca", "", "kolos 2024"],
+["Metoda rozwiązywania układu równań liniowych z rozkładem macierzy współczynników A na iloczyn macierzy LU wymaga wykonania (po obliczeniu macierzy L i U):", "najpierw etapu podstawiania w przód, a następnie podstawiania wstecz.", "jednego etapu podstawiania – wstecz albo w przód.", "etapu podstawiania wstecz i etapu podstawiania w przód – w dowolnej kolejności.", "najpierw etapu podstawiania wstecz, a następnie podstawiania w przód.", "kartkówka 2026"]
 ],
 "Aproksymacja liniowa, najmniejsze kwadraty": [
+[
+  "Jeżeli dla aproksymacji 3 zmierzonych danych P_i(x_i, y_i) o współrzędnych (1,0), (3,1) i (5,0) wybierzemy wielomian 1. stopnia oraz jako wskaźnik jakości aproksymacji || ||_∞ to funkcją aproksymującą będzie funkcja stała y = a. Jaką wartość (z dokładnością do 2 miejsc po przecinku) ma stała a?",
+  ["0.5"], "2", "1", "5"
+],
+[
+  "Podane poniżej pary liczb -- (x_i, y_i), (wartości zmiennej niezależnej x i zależnej y) są danymi dla aproksymacji OLS. Zaznacz te zbiory par, które są prawidłowe i wystarczające dla jednoznacznego rozwiązania zadania aproksymacji funkcją y = a_0 + a_1 x + a_2 x^2.",
+  ["{(0.0, 0.0), (2.0, 3.0), (2.0, 2.5), (-4.0, 7.0)}", "{(0.0, 0.0), (2.0, 3.0), (2.0, 3.0), (4.0, 7.0), (5.0, 12.5)}", "{(0.0, 0.0), (2.0, 3.0), (2.5, 2.5), (4.0, 7.0)}"],
+  "{(0.0, 0.0), (2.0, 3.0)}"
+],
+[
+  "Które z poniższych funkcji nie mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej. Zaznacz wszystkie poprawne odpowiedzi",
+  ["f(x) = suma od n=0 do N z (sin(a_n) * x^n + cos(a_n) * x^n)", "f(x) = a_0 * a_1 * x + a_1 * a_2 * x + a_2 * a_3 * x + ... + a_{n-1} * a_n * x", "f(x) = suma od n=0 do N z a_n * (e^{a_n * x} + cos(nx))"],
+  "f(x) = a_0 + a_1 * x + a_2 * x^2 + ... + a_n * x^n"
+],
+[
+  "Zadanie najmniejszych kwadratów. Przyjmijmy, że zmienną niezależną jest x, a zmienną zależną y. Funkcja aproksymująca ma postać f(x) = a0 + a1 x. Odległość każdego punktu danych od funkcji aproksymującej jest liczona",
+  ["w kierunku osi zmiennej zależnej."],
+  "wzdłuż kierunku osi zmiennej niezależnej.",
+  "w kierunku prostopadłym do prostej będącej wykresem funkcji aproksymującej.",
+  "wzdłuż dowolnie wybranego kierunku."
+],
 ["1000 dzieci: tᵢ – wiek, hᵢ – wysokość, mᵢ – masa. Afiniczna aproksymacja BMI = m/h² w zależności od wieku, Xa = y. Jak wyglądają X i y?", "X: kolumna jedynek i kolumna tᵢ; y ma elementy mᵢ/hᵢ²", "X: kolumna mᵢ i kolumna 1/hᵢ²; y ma elementy tᵢ", "X: kolumna mᵢ i kolumna hᵢ; y ma elementy tᵢ", "Aproksymacja OLS jest tu niemożliwa, bo BMI nie zależy liniowo od h", "kolos 25/26"],
 ["Układ równań XᵀXa = Xᵀy w aproksymacji OLS (zaznacz wszystkie prawdziwe):", ["macierz XᵀX jest kwadratowa", "macierz XᵀX jest symetryczna"], "macierz XᵀX jest prostokątna", "układ jest nadokreślony", "", "kolos 25/26, kartkówka 2024"],
 ["20 pomiarów położenia aproksymujemy funkcją kwadratową: a = X⁺y. Zaznacz prawdziwe zdania o wymiarach macierzy.", ["X⁺ ma wymiary 3×20", "a ma wymiary 3×1"], "y ma wymiary 20×3", "X⁺ ma wymiary 20×3", "", "kolos 25/26, kartkówka 2024"],
@@ -150,9 +248,15 @@ const BANK = {
 ["Dwie różne aproksymacje: raz y względem x, raz x względem y.", "Wykresy mogą być różne, ale w szczególnych przypadkach mogą być równe", "Zawsze dają te same wykresy", "Jedna funkcja jest zawsze odwrotnością drugiej", "Zawsze dają wykres y = x", "kartkówka 2024"],
 ["20 pomiarów czasu i położenia, aproksymacja x(t) = a₀ + a₁t + a₂t². Ile równań i niewiadomych trzeba ułożyć?", "20 równań i 3 niewiadome", "3 równania i 20 niewiadomych", "20 równań i 20 niewiadomych", "3 równania i 3 niewiadome", "kartkówka 2024"],
 ["Dodanie jednego parametru do funkcji aproksymującej (jej dotychczasowego zbioru parametrów) spowoduje:", "nie zwiększy błędu aproksymacji", "zwiększenie błędu aproksymacji", "nie wpłynie na wielkość błędu", "zwiększenie lub zmniejszenie błędu", "kolos 2023 A"],
-["Które z poniższych funkcji NIE mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej? Zaznacz wszystkie poprawne odpowiedzi.", ["f(x) = Σ aₙ(e^(aₙx) + cos(nx))", "f(x) = Σ (sin(aₙ)xⁿ + cos(aₙ)xⁿ)", "f(x) = a₀a₁x + a₁a₂x + … + aₙ₋₁aₙx"], "f(x) = Σ aₙ sin(nx)", "", "", "kolos 2023 B, kolos 2023 A"]
+["Które z poniższych funkcji NIE mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej? Zaznacz wszystkie poprawne odpowiedzi.", ["f(x) = Σ aₙ(e^(aₙx) + cos(nx))", "f(x) = Σ (sin(aₙ)xⁿ + cos(aₙ)xⁿ)", "f(x) = a₀a₁x + a₁a₂x + … + aₙ₋₁aₙx"], "f(x) = Σ aₙ sin(nx)", "", "", "kolos 2023 B, kolos 2023 A"],
+["Ze zjawiskiem nadmiernego dopasowania (overfittingu) mamy do czynienia, gdy:", "model bardzo dobrze dopasowuje się do danych uczących, ale ma duży błąd na danych testowych (słabo uogólnia).", "model ma duży błąd zarówno na danych uczących, jak i testowych.", "błąd na danych testowych jest zawsze mniejszy niż na danych uczących.", "stopień wielomianu jest zbyt mały, by odtworzyć kształt danych.", "kartkówka 2026"]
 ],
 "Aproksymacja nieliniowa": [
+[
+  "Które z poniższych funkcji nie mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej. Zaznacz wszystkie poprawne odpowiedzi",
+  ["f(x) = suma od n=0 do N z (sin(a_n) * x^n + cos(a_n) * x^n)", "f(x) = suma od n=0 do N z a_n * (e^{a_n * x} + cos(nx))", "f(x) = a_0 * a_1 * x + a_1 * a_2 * x + a_2 * a_3 * x + ... + a_{n-1} * a_n * x"],
+  "f(x) = suma od n=0 do N z a_n * (sin(nx) + cos(nx))"
+],
 ["Czego wymaga algorytm aproksymacji nieliniowej, a czego nie wymaga liniowa?", "Punktu startowego (początkowych wartości parametrów)", "Klasy funkcji aproksymującej", "Liczby parametrów funkcji aproksymującej", "Miary błędu aproksymacji", "kolos 2023 B, kolos 2023 A"],
 ["Miara jakości aproksymacji to Σ(yᵢ − f(xᵢ))². Zależność funkcji aproksymującej od p parametrów jest liniowa, a od q parametrów nieliniowa. Które zdania są prawdziwe?", ["Algorytm można zbudować z algorytmu minimalizacji nieliniowej w przestrzeni tylko q-wymiarowej, a p parametrów obliczyć z układu p równań liniowych", "Jeżeli miarą jakości aproksymacji nieliniowej jest Σ|yᵢ − f(xᵢ)|, to algorytm szukania optymalnych parametrów nie powinien być gradientowy"], "Trzeba stosować minimalizację w przestrzeni co najmniej (p + q)-wymiarowej", "Liczba argumentów funkcji aproksymującej musi być równa liczbie danych", "", "kolos 2023 A"]
 ],
@@ -167,5 +271,27 @@ const BANK = {
 ["Macierze B₁ = AAᵀ i B₂ = AᵀA (A n × m). Co jest prawdą?", "Niezerowe wartości własne B₁ i B₂ są takie same i są kwadratami wartości szczególnych A", "B₁ i B₂ mają ten sam rozmiar", "Wartości własne B₁ i B₂ są równe wartościom szczególnym A", "Wartości własne B₁ i B₂ są zawsze ujemne", "kartkówka 2024"],
 ["Podział na „lewe i prawe” definiuje się w kontekście:", "wektorów szczególnych (osobliwych)", "wartości własnych", "wektorów własnych", "wartości szczególnych", "kartkówka 2024"],
 ["Rozkład SVD macierzy A można wyznaczyć:", "stosując algorytmy wyznaczania wartości i wektorów własnych macierzy AAᵀ i AᵀA", "rozwiązując układ m równań liniowych z n niewiadomymi", "dokładnie (bez błędów numerycznych) w skończonej liczbie kroków dla dowolnego n", "tylko dla macierzy kwadratowych", "kolos 2023 B"]
+],
+"Aproksymacja liniowa (wykład 5)": [
+["Dla macierzy Aₘₓₙ o liniowo niezależnych wierszach (kolumnach) prawdziwe są stwierdzenia:", ["m < n — układ podokreślony: więcej zmiennych niż równań, nieskończenie wiele „klasycznych” rozwiązań.", "m > n — układ nadokreślony: więcej równań niż zmiennych, nie ma rozwiązania „klasycznego”."], "m < n — układ nadokreślony: więcej zmiennych niż równań, nie ma rozwiązania „klasycznego”.", "m > n — układ podokreślony: więcej równań niż zmiennych, nieskończenie wiele „klasycznych” rozwiązań.", "", "własne notatki"],
+["Jak liczymy błąd aproksymacji średniokwadratowej wielomianem fₙ₋₁?", ["E = ‖yₖ − fₙ₋₁(xₖ)‖₂", "E = ∑ (k = 0 … m−1) [yₖ − fₙ₋₁(xₖ)]²"], "E = ∑ (k = 0 … m−1) |yₖ − fₙ₋₁(xₖ)|", "E = max |yₖ − fₙ₋₁(xₖ)| po k", "", "własne notatki"],
+["Czego szukamy w aproksymacji średniokwadratowej wielomianem stopnia n − 1?", "Współczynników {a₀, a₁, …, aₙ₋₁} funkcji aproksymującej, dla których norma błędu aproksymacji jest najmniejsza.", "Współczynników {a₀, a₁, …, aₙ₋₁}, dla których wielomian przechodzi przez wszystkie punkty danych.", "Takich węzłów xₖ, dla których norma błędu aproksymacji jest najmniejsza.", "Stopnia wielomianu, dla którego błąd aproksymacji wynosi zero.", "własne notatki"],
+["W aproksymacji średniokwadratowej wielomianem stopnia n − 1 czym jest X w równaniu Xa = y?", "Macierzą m×n, której k-ty wiersz to [1, xₖ, xₖ², …, xₖⁿ⁻¹] (dane xₖ w kolejnych potęgach od 0 do n−1).", "Macierzą m×n, której k-ty wiersz to [1, yₖ, yₖ², …, yₖⁿ⁻¹].", "Macierzą kwadratową n×n zawierającą tylko współczynniki wielomianu.", "Wektorem wartości xₖ (jedna kolumna).", "własne notatki"],
+["W aproksymacji średniokwadratowej wielomianem stopnia n − 1 czym jest a w równaniu Xa = y?", "Wektorem kolejnych współczynników a₀, a₁, …, aₙ₋₁ wielomianu aproksymującego.", "Wektorem wartości yₖ danych aproksymowanych.", "Wektorem residuów yₖ − fₙ₋₁(xₖ).", "Wektorem węzłów x₀, x₁, …, xₘ₋₁.", "własne notatki"],
+["Co robimy w aproksymacji średniokwadratowej wielomianem, mając układ Xa = y?", ["Szukamy minimum błędu względem normy 2.", "Szukamy minimum błędu ∑ (k = 0 … m−1) [yₖ − fₙ₋₁(xₖ)]²."], "Szukamy minimum błędu względem normy 1.", "Szukamy samego minimum funkcji fₙ₋₁.", "", "własne notatki"],
+["Wybierz warunek konieczny istnienia minimum błędu E(a₀, …, aₙ₋₁):", ["Zerowanie się wszystkich pochodnych cząstkowych.", "∂E/∂aᵢ = 0 dla i = 0, 1, …, n − 1."], "Przechodzenie wielomianu przez wszystkie punkty danych (E = 0).", "Dodatniość wszystkich pochodnych cząstkowych.", "", "własne notatki"],
+["Z czego wynika układ równań normalnych XᵀXa = Xᵀy w aproksymacji średniokwadratowej?", ["Z wymagania zerowania się wszystkich pochodnych cząstkowych błędu.", "Z równań dla i = 0, …, n−1: a₀·∑ xₖⁱ + a₁·∑ xₖⁱ⁺¹ + … + aₙ₋₁·∑ xₖⁱ⁺ⁿ⁻¹ = ∑ xₖⁱ yₖ (sumy po k = 0 … m−1)."], "Z wymagania, by wielomian przechodził przez wszystkie punkty danych.", "Z warunku, że macierz X jest kwadratowa i odwracalna.", "", "własne notatki"],
+["Które zapisy są poprawne dla aproksymacji OLS (X o liniowo niezależnych kolumnach)?", ["Macierz pseudoodwrotna Moore’a–Penrose’a: X† = (XᵀX)⁻¹Xᵀ.", "Rozwiązanie problemu aproksymacji: a = X†y."], "X† = (XXᵀ)⁻¹Xᵀ", "a = X⁻¹y (dla macierzy prostokątnej X)", "", "własne notatki"],
+["Jak można znaleźć rozwiązanie układu równań XᵀXa = Xᵀy?", ["metodą z obliczaniem macierzy X†", "metodą z rozkładem QR", "metodą Choleskiego (rozkład LLᵀ)"], "metodą bisekcji", "", "", "własne notatki"],
+["Dlaczego do rozwiązania układu XᵀXa = Xᵀy można użyć metody Choleskiego? (muszą zajść oba warunki)", ["XᵀX jest macierzą symetryczną", "XᵀX jest macierzą nieosobliwą"], "XᵀX jest macierzą diagonalną", "XᵀX jest macierzą trójkątną", "", "własne notatki"],
+["Czy sposób z obliczaniem X† jest dobry numerycznie?", "Nie — koszt obliczeniowy odwracania macierzy jest wysoki.", "Tak — to najtańsza ze znanych metod.", "Nie — bo XᵀX zawsze jest osobliwa.", "Tak — bo XᵀX jest zawsze diagonalna.", "własne notatki"],
+["Wśród danych są punkty o tym samym wzroście, ale różnej masie. Które zdania są prawdziwe?", ["Takie dane nie są dopuszczalne w problemie interpolacji.", "Takie dane są dopuszczalne w zadaniu aproksymacji."], "Takie dane są dopuszczalne w problemie interpolacji.", "Takie dane nie są dopuszczalne w zadaniu aproksymacji.", "", "własne notatki"],
+["Wśród danych są punkty o tym samym wzroście i tej samej masie. Które zdania są prawdziwe?", ["Takie dane są dopuszczalne w zadaniu aproksymacji.", "Powtarzające się punkty wpływają na wynik aproksymacji, więc nie należy ich zastępować jednym punktem."], "Takie dane są niedopuszczalne w zadaniu aproksymacji.", "Powtarzające się punkty nie wpływają na wynik, więc należy je zastąpić jednym punktem.", "", "własne notatki"],
+["Współczynniki funkcji aproksymującej m = f(h) = a₀ + a₁h są rozwiązaniem układu Xa = y. Jaka jest struktura macierzy X?", "Macierz m×2: pierwsza kolumna to same jedynki, druga to wzrosty hₖ (wiersze [1, hₖ]).", "Macierz m×2: pierwsza kolumna to same jedynki, druga to masy mₖ.", "Macierz m×2: kolumny hₖ i hₖ².", "Macierz kwadratowa 2×2 z sum danych.", "własne notatki"],
+["Współczynniki funkcji aproksymującej m = f(h) = a₀ + a₁h są rozwiązaniem układu Xa = y. Jakie wartości zawiera wektor y?", "Wartości y danych wejściowych, czyli masy mₖ.", "Wzrosty hₖ.", "Same jedynki.", "Residua mₖ − f(hₖ).", "własne notatki"],
+["Znaleziona prosta aproksymująca leży „najbliżej” danych. Dla jakiej miary?", ["Dla minimum błędu w drugiej normie.", "Dla minimum błędu ∑ (k = 0 … m−1) [yₖ − fₙ₋₁(xₖ)]²."], "Dla minimum największego błędu max |yₖ − f(xₖ)|.", "Dla minimum błędu w pierwszej normie.", "", "własne notatki"],
+["Czy do wyznaczenia prostej leżącej „najbliżej” danych możemy użyć innej miary błędu niż suma kwadratów?", "Tak, ale wtedy nie jest to już aproksymacja OLS (np. norma 1 lub norma maksimum).", "Nie, bo każda inna miara daje nieistniejące minimum.", "Tak, i nadal jest to OLS.", "Nie, bo wtedy nie da się zapisać układu Xa = y.", "własne notatki"],
+["Dla jakiego podejścia liczymy odległość danych od prostej aproksymującej w kierunku prostopadłym?", "TLS (Total Least Squares)", "OLS (Ordinary Least Squares)", "LLSQ (liniowa aproksymacja najmniejszych kwadratów)", "Interpolacja wielomianowa", "własne notatki"],
+["Czy w metodzie OLS można aproksymować dane, które nie są parami (x, y), np. trójkami (t, h, m)?", "Tak — wtedy aproksymujemy funkcją w ℝ³, np. płaszczyzną m = a₀ + a₁h + a₂t.", "Nie — OLS działa wyłącznie dla par (x, y).", "Nie — trzeba wtedy stosować interpolację.", "Tak — ale wtedy macierz X musi być kwadratowa.", "własne notatki"]
 ]
 };
