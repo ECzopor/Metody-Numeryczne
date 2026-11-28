@@ -524,5 +524,201 @@ const BANK = {
       "",
       "I.7 Dualizm korpuskularno-falowy"
     ]
+  ],
+  "Elementy mechaniki kwantowej #2": [
+    [
+      "1] Czym jest równanie Schrödingera?",
+      "Podstawowym równaniem ruchu w mechanice kwantowej (postulowanym przez Erwina Schrödingera w 1925 r., będące liniowym cząstkowym równaniem różniczkowym drugiego stopnia)",
+      "Klasycznym prawem zachowania pędu dla ciał makroskopowych",
+      "Równaniem opisującym wyłącznie ruch bezmasowych fotonów w próżni",
+      "Algebraicznym wzorem na siłę elektrostatyczną między protonem a elektronem",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "2] Co pozwala wyznaczyć równanie Schrödingera? (zaznacz wszystkie poprawne)",
+      [
+        "Funkcję falową cząstki Ψ(x,t) (opisującą stan kwantowy cząstki materialnej)",
+        "Dozwolone poziomy energetyczne E układu kwantowego"
+      ],
+      "Dokładny, klasyczny tor ruchu cząstki x(t) z jednoczesną znajomością jej położenia i pędu",
+      "Masę spoczynkową fotonu poruszającego się w ośrodku materialnym",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "3] Na jaki problem miało odpowiedzieć równanie Schrödingera?",
+      "Skoro cząstka materialna zachowuje się jak fala, to jakim równaniem falowym można ją opisać?",
+      "Dlaczego światło ulega załamaniu na granicy dwóch ośrodków o różnej gęstości?",
+      "W jaki sposób wyznaczyć stosunek ładunku do masy elektronu q/m w polu elektrycznym?",
+      "Dlaczego ciało doskonale czarne emituje promieniowanie proporcjonalne do T⁴?",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "4] Jak wygląda zależne od czasu równanie Schrödingera (w 1D)?",
+      "iℏ ∂Ψ(x,t)/∂t = −(ℏ² / 2m) · ∂²Ψ(x,t)/∂x² + VΨ(x,t)",
+      "Ψ(x,t) = ψ(x) · f(t)",
+      "−(ℏ² / 2m) · d²ψ(x)/dx² + Vψ(x) = Eψ(x)",
+      "iℏ ∂²Ψ(x,t)/∂t² = (ℏ² / 2m) · ∂Ψ(x,t)/∂x − VΨ(x,t)",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "5] Dlaczego funkcja falowa Schrödingera Ψ(x,t) jest funkcją zespoloną? (zaznacz wszystkie poprawne)",
+      [
+        "Wymaga tego postać równania Schrödingera z jednostką urojoną i = √(−1) przy pierwszej pochodnej po czasie",
+        "Pozwala zwarcie opisać stan falowy (amplitudę i fazę, np. przez e^(i(kx−ωt))), a rzeczywistą gęstość prawdopodobieństwa otrzymujemy dopiero z |Ψ|² = Ψ*Ψ"
+      ],
+      "Ponieważ cząstka porusza się w dodatkowym, urojonym czwartym wymiarze przestrzennym",
+      "Ponieważ masa cząstki m w równaniu Schrödingera przyjmuje wartości urojone",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "6] Co jest oznaczone przez Ψ(x,t) w równaniu Schrödingera?",
+      "Zespolona funkcja falowa zależna od położenia x i czasu t (opisująca stan kwantowy cząstki)",
+      "Gęstość prawdopodobieństwa znalezienia cząstki w punkcie x",
+      "Energia potencjalna cząstki w chwili t",
+      "Częstość kołowa drgań fali materii",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "7] Co oznacza V w równaniu Schrödingera? (zaznacz wszystkie poprawne)",
+      [
+        "Energię potencjalną cząstki",
+        "Potencjał (pole potencjalne, w którym znajduje się cząstka)"
+      ],
+      "Prędkość grupową paczki falowej",
+      "Objętość studni potencjału",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "8] Co jest oznaczone jako m w równaniu Schrödingera?",
+      "Masa opisanej cząstki materialnej (np. elektronu, protonu – musi być niezerowa, więc równanie nie opisuje bezmasowych fotonów)",
+      "Masa spoczynkowa fotonu emitowanego przez układ",
+      "Magnetyczna liczba kwantowa elektronu w atomie",
+      "Współczynnik załamania ośrodka, w którym biegnie fala",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "9] Jakie klasyczne podejście uogólnił Schrödinger (przechodząc na operatory), żeby ułożyć swoje równanie? (zaznacz wszystkie poprawne)",
+      [
+        "Zasadę: Energia całkowita = Energia kinetyczna + Energia potencjalna",
+        "Klasyczny wzór na energię: E = p²/(2m) + V"
+      ],
+      "Drugą zasadę dynamiki Newtona: F = m · a",
+      "Prawo powszechnego ciążenia: F = G · (Mm)/r²",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "10] Czemu odpowiada lewa strona zależnego od czasu równania Schrödingera (iℏ ∂Ψ/∂t)?",
+      "Energii całkowitej układu (operatorowi energii całkowitej działającemu na funkcję falową)",
+      "Wyłącznie energii potencjalnej V cząstki",
+      "Pędowi liniowemu cząstki wzdłuż osi x",
+      "Prawdopodobieństwu znalezienia cząstki w całej przestrzeni",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "11] Czym jest ℏ (h-kreślone) w równaniu Schrödingera?",
+      "Zredukowaną stałą Plancka: ℏ = h / (2π)",
+      "Częstością kołową fali materii: ℏ = 2πν",
+      "Odwrotnością stałej Plancka: ℏ = 2π / h",
+      "Ładunkiem elementarnym podzielonym przez 2π",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "12] Czym zastępuje się prędkość w zapisie energii kinetycznej w mechanice kwantowej?",
+      "Pędem (p)",
+      "Przyspieszeniem (a)",
+      "Potencjałem (V)",
+      "Długością fali świetlnej (c)",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "13] Dlaczego w mechanice kwantowej w zapisie energii kinetycznej używa się pędu zamiast prędkości?",
+      "Ponieważ w opisie falowym pęd wiąże się bezpośrednio z długością i liczbą falową (p = h/λ = ℏk) oraz odpowiada operatorowi różniczkowania po położeniu",
+      "Ponieważ cząstki kwantowe nigdy nie posiadają pędu, a jedynie prędkość kątową",
+      "Ponieważ prędkość cząstki jest zawsze równa prędkości światła c",
+      "Ponieważ masa cząstki m nie występuje we wzorze z pędem",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "14] Wybierz poprawne klasyczne wzory na energię kinetyczną: (zaznacz wszystkie poprawne)",
+      [
+        "E_k = mv² / 2",
+        "E_k = p² / (2m)"
+      ],
+      "E_k = p / (2m²)",
+      "E_k = 2m / p²",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "15] Stan stacjonarny ma postać Ψ(x,t) = ψ(x)e^(−iωt), gdzie energia cząstki wynosi E = 2ℏ. Ile wynosi częstość kołowa ω?",
+      "ω = 2 rad/s (ponieważ E = ℏω ⇒ ω = E/ℏ)",
+      "ω = 2ℏ rad/s",
+      "ω = 0,5 rad/s",
+      "ω = 4π rad/s",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "16] Wartość funkcji falowej w punkcie x wynosi Ψ(x,t) = (1/√3)(1 + i√2). Ile wynosi gęstość prawdopodobieństwa ρ = |Ψ|² w tym punkcie?",
+      "1 (ponieważ |Ψ|² = Ψ*Ψ = (1/3)(1 − i√2)(1 + i√2) = (1/3)(1 + 2) = 1)",
+      "(1 − 2i) / 3",
+      "1 / 3",
+      "(1 + i√2)² / 3",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "17] Na czym polega metoda separacji zmiennych przy rozwiązywaniu równania Schrödingera (gdy V = V(x) nie zależy od czasu)?",
+      "Na zapisaniu funkcji falowej jako iloczynu funkcji zależnej tylko od położenia i funkcji zależnej tylko od czasu: Ψ(x,t) = ψ(x)·f(t)",
+      "Na zapisaniu funkcji falowej jako sumy części rzeczywistej i urojonej: Ψ(x,t) = ψ(x) + f(t)",
+      "Na pominięciu drugiej pochodnej po położeniu i przyjęciu, że V = 0",
+      "Na zastąpieniu pochodnej po czasie całką po przestrzeni od −∞ do +∞",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "18] Jaką postać ma część czasowa f(t) rozwiązania równania Schrödingera dla potencjału niezależnego od czasu V = V(x)? (zaznacz wszystkie poprawne)",
+      [
+        "f(t) = e^(−iEt/ℏ)",
+        "f(t) = e^(−iωt) (ponieważ E = ℏω)"
+      ],
+      "f(t) = e^(+Et/ℏ)",
+      "f(t) = sin(ωt) + cos(kx)",
+      "",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "19] Jak oblicza się gęstość prawdopodobieństwa w stanie stacjonarnym Ψ(x,t) = ψ(x)e^(−iωt) i dlaczego nie zależy ona od czasu?",
+      "Ψ*Ψ = |ψ(x)|² · e^(+iωt) · e^(−iωt) = |ψ(x)|² · e⁰ = |ψ(x)|² (czynniki czasowe skracają się do 1)",
+      "Ψ² = ψ(x)² · e^(−2iωt) (zależy okresowo od czasu t)",
+      "Ψ* + Ψ = 2·Re[ψ(x)] · cos(ωt)",
+      "Ψ / Ψ* = e^(−2iωt)",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "20] Jak wygląda niezależne od czasu równanie Schrödingera (część przestrzenna dla potencjału V = V(x))?",
+      "−(ℏ² / 2m) · d²ψ(x)/dx² + V(x)ψ(x) = Eψ(x)",
+      "iℏ dψ(x)/dx = Eψ(x)",
+      "−(ℏ² / 2m) · ∂²Ψ(x,t)/∂x² + VΨ(x,t) = iℏ ∂Ψ(x,t)/∂t",
+      "d²ψ(x)/dx² + V(x) = 0",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "21] Czym jest stan stacjonarny w mechanice kwantowej?",
+      "Stanem opisanym rozwiązaniem Ψ(x,t) = ψ(x)e^(−iωt), dla którego gęstość prawdopodobieństwa |Ψ(x,t)|² = |ψ(x)|² nie zależy od czasu",
+      "Stanem, w którym cząstka całkowicie się nie porusza i jej energia kinetyczna wynosi dokładnie zero",
+      "Stanem, w którym potencjał V(x,t) zmienia się sinusoidalnie w czasie",
+      "Stanem, dla którego funkcja falowa Ψ(x,t) jest równa zeru w całej przestrzeni",
+      "II.1 Równanie Schrödingera"
+    ],
+    [
+      "22] Jak wygląda zależne od czasu równanie Schrödingera w trzech wymiarach (3D)?",
+      "iℏ ∂Ψ/∂t = −(ℏ² / 2m) · (∂²Ψ/∂x² + ∂²Ψ/∂y² + ∂²Ψ/∂z²) + VΨ",
+      "iℏ ∂Ψ/∂t = −(ℏ² / 2m) · (∂Ψ/∂x + ∂Ψ/∂y + ∂Ψ/∂z) + VΨ",
+      "iℏ ∂²Ψ/∂t² = −(ℏ² / 2m) · (∂²Ψ/∂x² + ∂²Ψ/∂y² + ∂²Ψ/∂z²) + VΨ",
+      "−(ℏ² / 2m) · (∂²ψ/∂x² + ∂²ψ/∂y² + ∂²ψ/∂z²) = 0",
+      "II.1 Równanie Schrödingera"
+    ]
   ]
 };
