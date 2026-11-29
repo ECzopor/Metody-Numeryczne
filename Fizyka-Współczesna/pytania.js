@@ -3947,7 +3947,4 @@ const BANK = {
       "6.3 Prawo rozpadu promieniotwórczego"
     ]
   ]
-```[cite: 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
-
-Daj znać, jeśli chcesz też cały złączony plik `pytania_2.js` do pobrania razem z tym działem!
 };
