@@ -4053,7 +4053,4 @@ const BANK = {
       "Kolokwium 2021"
     ]
   ]
-```[cite: 24, 25, 26, 27, 28, 29, 30, 31]
-
-*(Wskazówka do pytania 11: w oryginalnym arkuszu z 2021 r. przy opcji `E = V₀` współczynnik transmisji w przybliżeniu szerokiej bariery nie ma wykładniczego tłumienia $e^{-2\kappa L}$ bo $\kappa = 0$, więc z podanych wariantów to właśnie dla największej energii $E = V_0$ prawdopodobieństwo przejścia przez barierę jest największe).*
 };
