@@ -3946,5 +3946,114 @@ const BANK = {
       "[[1|4]] N₀  (czyli 25%)",
       "6.3 Prawo rozpadu promieniotwórczego"
     ]
+  ],
+"test": [
+    [
+      "1] Wybierz jedno poprawne stwierdzenie dotyczące spinu i momentu magnetycznego cząstek:",
+      "Spiny elektronu i neutronu mają zwroty przeciwne do momentów magnetycznych tych cząstek, a moment magnetyczny protonu ma zwrot zgodny ze spinem protonu",
+      "Elektron ma spin połówkowy, a proton i neutron – spiny całkowite",
+      "Momenty magnetyczne protonu, neutronu i elektronu mają ten sam rząd wielkości",
+      "Neutron nie posiada momentu magnetycznego, ponieważ jest elektrycznie obojętny",
+      "Kolokwium 2022 / 2021"
+    ],
+    [
+      "2] Kiedy można stosować niezależne od czasu równanie Schrödingera?",
+      "Gdy potencjał V nie zależy od czasu",
+      "Gdy prędkość cząstki jest mała w porównaniu z prędkością światła",
+      "Gdy potencjał V zależy od czasu",
+      "Gdy poziomy energetyczne cząstki są skwantowane",
+      "Kolokwium 2022 / 2021"
+    ],
+    [
+      "3] Wybierz jedno poprawne stwierdzenie dotyczące półprzewodników samoistnych:",
+      "W temperaturze T = 0 K nie posiadają swobodnych nośników ładunku i nie przewodzą prądu",
+      "Wraz ze wzrostem temperatury rośnie w nich koncentracja dziur, przez co ich przewodnictwo elektryczne spada",
+      "Niezależnie od temperatury elektrony nie mogą przeskoczyć przez przerwę do pasma przewodnictwa",
+      "Wykazują lepsze przewodnictwo niż półprzewodniki domieszkowe",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "4] Wybierz jedną prawidłową odpowiedź dotyczącą własności protonu i neutronu:",
+      "Masa neutronu jest nieco większa od masy protonu, dlatego swobodny neutron jest niestabilny i ulega rozpadowi β⁻",
+      "Masa protonu jest nieco większa od masy neutronu, dlatego swobodny proton jest niestabilny i ulega rozpadowi β⁺",
+      "Neutron jest obojętny elektrycznie, więc nie ma momentu magnetycznego",
+      "Moment magnetyczny elektronu jest ok. 1800× mniejszy niż moment magnetyczny protonu",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "5] Która (dokładnie jedna) z poniższych informacji na temat neutrin jest prawdziwa?",
+      "Powstają w rozpadach β i bardzo słabo oddziałują z materią",
+      "Wchodzą w skład jąder atomowych",
+      "Nie da się ich zaobserwować na Ziemi",
+      "Nie niosą ze sobą pędu",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "6] Wybierz jedno poprawne stwierdzenie dotyczące energii jonizacji pierwiastków:",
+      "Gazy szlachetne mają wysoką energię jonizacji z uwagi na zapełnione powłoki walencyjne, a metale alkaliczne niską, gdyż pojedynczy elektron na powłoce walencyjnej jest słabo związany",
+      "Energia jonizacji pierwiastków w obrębie jednego okresu układu okresowego maleje ze wzrostem liczby atomowej Z",
+      "Najmniejszą energię jonizacji ze wszystkich pierwiastków ma hel",
+      "Energia jonizacji atomu nie zależy od jego liczby atomowej Z",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "7] Rozszczepienie wiązki atomów srebra na dwie w doświadczeniu Sterna-Gerlacha:",
+      "Jest dowodem na istnienie wewnętrznego momentu pędu elektronu zwanego spinem",
+      "Jest spowodowane orbitalnym momentem pędu elektronów walencyjnych",
+      "Było wynikiem błędu pomiarowego",
+      "Można zaobserwować zarówno w jednorodnym, jak i w niejednorodnym polu magnetycznym",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "8] Z jakich cząstek składa się promieniowanie powstające w rozpadach promieniotwórczych?",
+      "α – jądra ⁴He, β – elektrony i pozytony, γ – fotony",
+      "α – elektrony i pozytony, β – jądra ⁴He, γ – fotony",
+      "α – fotony, β – elektrony i pozytony, γ – jądra ⁴He",
+      "α – jądra ⁴He, β – fotony, γ – elektrony i pozytony",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "9] Z rozwiązania równania Schrödingera dla atomu wodoru wynika, że:",
+      "Rozkład gęstości prawdopodobieństwa dla elektronów typu s jest sferycznie symetryczny, a im wyższa liczba kwantowa n, tym elektron dalej od jądra (średnio)",
+      "Energia elektronu zależy od liczb kwantowych n, l i m_l",
+      "Orbitalny moment pędu może być dokładnie równoległy do zewnętrznego pola magnetycznego",
+      "Rozkłady gęstości prawdopodobieństwa wszystkich elektronów mają symetrię sferyczną",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "10] Wybierz jedną prawdziwą informację o rozpadzie α:",
+      "Zachodzi dla ciężkich jąder",
+      "Cząstki emitowane w jego wyniku przenikają przez płytę aluminiową",
+      "Cząstki emitowane w jego wyniku przenikają przez płytę ołowianą",
+      "W odróżnieniu od rozpadów β nie wymaga pokonania przez cząstkę emitowaną z jądra bariery potencjału",
+      "Kolokwium 2022 (gr. A i B)"
+    ],
+    [
+      "11] Cząstka o energii E pada na prostokątną barierę potencjału o wysokości V₀ i dużej szerokości L (κL >> 1, κ² = 2m(V₀ − E)/ℏ²), przy czym E ≤ V₀. Największe prawdopodobieństwo tunelowania przez barierę ma cząstka o energii:",
+      "E = V₀",
+      "E = [[1|2]] V₀",
+      "E = [[1|4]] V₀",
+      "Prawdopodobieństwo tunelowania nie zależy od energii tej cząstki",
+      "Kolokwium 2021"
+    ],
+    [
+      "12] Ile elektronów może maksymalnie zmieścić się w atomie na 4. powłoce (n = 4)?",
+      "32",
+      "18",
+      "16",
+      "8",
+      "Kolokwium 2021"
+    ],
+    [
+      "13] Wykorzystując układ okresowy (B, Al, Ga w III grupie; Si, Ge w IV grupie; P, As w V grupie), wybierz prawidłowe stwierdzenie na temat półprzewodników domieszkowych:",
+      "Krzem domieszkowany fosforem jest półprzewodnikiem typu n, a domieszkowany galem – półprzewodnikiem typu p",
+      "W krzemie domieszkowanym arsenem większościowymi nośnikami ładunku są dziury, a w krzemie domieszkowanym indem elektrony",
+      "Domieszkowanie krzemu fosforem lub glinem powoduje zmniejszenie przewodnictwa elektrycznego w temperaturze pokojowej",
+      "Krzem domieszkowany glinem w temperaturze pokojowej posiada większą koncentrację elektronów niż krzem niedomieszkowany",
+      "Kolokwium 2021"
+    ]
   ]
+```[cite: 24, 25, 26, 27, 28, 29, 30, 31]
+
+*(Wskazówka do pytania 11: w oryginalnym arkuszu z 2021 r. przy opcji `E = V₀` współczynnik transmisji w przybliżeniu szerokiej bariery nie ma wykładniczego tłumienia $e^{-2\kappa L}$ bo $\kappa = 0$, więc z podanych wariantów to właśnie dla największej energii $E = V_0$ prawdopodobieństwo przejścia przez barierę jest największe).*
 };
