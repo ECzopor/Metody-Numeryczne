@@ -3228,4 +3228,1032 @@ const BANK = {
 "kolos I 2022"
     ]
   ]
+,
+  "rok 2023/24": [
+    [
+"Dla przypomnienia: Dokładność maszynowa ε = 2⁻⁵² ≈ 2,22·10⁻¹⁶, realmax ≈ 1,8·10³⁰⁸. Wszystkie liczby całkowite z przedziału P są reprezentowane (w formacie zmiennoprzecinkowym dla typu double) bez błędu zaokrąglenia. To zdanie jest prawdziwe, gdy P jest przedziałem: (zaznacz wszystkie prawidłowe odpowiedzi, uwaga: tu jest implikacja, a nie równoważność)",
+[
+        "[0, 2⁵⁰]",
+        "[−308, 308]"
+      ],
+"[−1,7·10³⁰⁸, 1,7·10³⁰⁸]",
+"[0, 2³⁰⁸]",
+"[0, 10³⁰⁸]",
+"[0, 1,7·10³⁰⁸]",
+"kolos 2024"
+    ],
+    [
+"Znając rozkład SVD macierzy A_{m×n} można tę macierz zapisać jako sumę niezerowych skalowalnych iloczynów zewnętrznych (diadycznych). Liczba składników tej sumy konieczna do uzyskania równości macierzy i tej sumy (pomijając błąd obliczeń numerycznych):",
+"jest zawsze równa rzędowi macierzy A.",
+"jest dla macierzy A_{m×n} zawsze równa n.",
+"jest dla macierzy A_{m×n} zawsze równa min{m, n}.",
+"jest dla macierzy A_{m×n} zawsze równa m.",
+"kolos 2024"
+    ],
+    [
+"Dane jest n+1 niewspółliniowych węzłów interpolacji. Ile różnych wielomianów interpolacyjnych Lagrange'a co najwyżej n-tego stopnia można przeprowadzić przez te węzły w przypadku ogólnym?",
+"1",
+"n − 1",
+"nieskończenie wiele",
+"n",
+"kolos 2024"
+    ],
+    [
+"Dwie liczby: x = 0,25 oraz y = 8 są pamiętane w formacie zmiennoprzecinkowym. Po wykonaniu mnożenia, wynik z = x * y zapisano także w tym formacie. Przyjmujemy, że wartość dokładna iloczynu z jest równa 2. Wybierz wszystkie poprawne:",
+[
+        "Błąd względny wyniku z jest dokładnie taki sam, jak błąd względny zaokrąglenia liczby 8.",
+        "Błąd względny wyniku z jest dokładnie taki sam, jak błąd względny zaokrąglenia liczby 0,25.",
+        "Błąd bezwzględny wyniku z jest dokładnie taki sam, jak błąd bezwzględny zaokrąglenia liczby 0,25."
+      ],
+"Żadne z tych zdań nie jest prawdziwe.",
+"Błąd względny wyniku z może być większy od błędu względnego zaokrąglenia liczby 0,25.",
+"kolos 2024"
+    ],
+    [
+"Podręcznikowym przykładem macierzy źle uwarunkowanej jest:",
+"Macierz Hilberta.",
+"Macierz jednostkowa.",
+"Macierz Van der Waalsa.",
+"Macierz Gilberta.",
+"Macierz Voldemorta.",
+"Macierz obrotu o kąt π/2.",
+"kolos 2024"
+    ],
+    [
+"Dla każdej macierzy A_{n×n} o skończonych elementach −∞ < a_{ij} < ∞, i, j ∈ [1, n]:",
+"0 ≤ ||A|| < ∞",
+"1 ≤ ||A|| < ∞",
+"||A||∞ ≥ 1",
+"||A||₁ ≤ 1",
+"kolos 2024"
+    ],
+    [
+"Stosując różne metody iteracyjne otrzymano cztery ciągi błędów kolejnych przybliżeń wartości dokładnej. Zaznacz ciąg (ciągi) zbieżne z wykładnikiem 2:",
+"1.0, 1e-1, 1e-2, 1e-4, 1e-8, 1e-16, ...",
+"1.0, 0.1, 0.01, 0.001, 0.0001, ...",
+"1.0, 1e-2, 1e-4, 1e-6, 1e-8, 1e-10, ...",
+"1.0, 0.9, 0.8, 0.7, 0.6, 0.5, ...",
+"1.0, 0.5, 0.25, 0.125, 0.0625, ...",
+"kolos 2024"
+    ],
+    [
+"Rozwiązanie którego układu równań liniowych Ax = b wymaga wykonania najmniejszej liczby operacji arytmetycznych? Gdy A jest macierzą:",
+"diagonalną.",
+"ortogonalną.",
+"pełną (każdy element macierzy jest różny od 0).",
+"trójkątną.",
+"kolos 2024"
+    ],
+    [
+"W reprezentacji zmiennoprzecinkowej zgodnej ze standardem IEEE 754:",
+[
+        "maksymalny błąd względny reprezentacji liczby jest stały.",
+        "można zapisać bez błędu wszystkie liczby całkowite z pewnego ograniczonego przedziału (tj. istnieje taki przedział).",
+        "występują dwa zera (dodatnie i ujemne)."
+      ],
+"jeden z bitów mantysy reprezentuje jej znak.",
+"można zapisać bez błędu wszystkie liczby rzeczywiste.",
+"można zapisać bez błędu wszystkie liczby wymierne.",
+"jeden z bitów cechy reprezentuje jej znak.",
+"maksymalny błąd bezwzględny reprezentacji liczby jest stały.",
+"kolos 2024"
+    ],
+    [
+"Jak w standardowej reprezentacji zmiennoprzecinkowej wzrost wartości cechy wpływa na odległości pomiędzy kolejnymi dokładnie reprezentowanymi liczbami? (Odległość rozumianą jako bezwzględną wartość różnicy):",
+"zwiększa je.",
+"zwiększa dla liczb dodatnich i zmniejsza dla ujemnych.",
+"zmniejsza je.",
+"nie wpływa.",
+"zwiększa dla liczb ujemnych i zmniejsza dla dodatnich.",
+"kolos 2024"
+    ],
+    [
+"Wektor x = [1/4, √2/2, 1/4]ᵀ jest wektorem jednostkowym gdy przyjmiemy normę:",
+"Dla każdej z wymienionych norm nie jest wektorem jednostkowym.",
+"||·||∞",
+"||·||₁",
+"||·||₂",
+"kolos 2024"
+    ],
+    [
+"Co oznacza OLS w kontekście aproksymacji?",
+"Ordinary Least Squares.",
+"Optimal Linear System.",
+"Ordinary Linear Squares.",
+"Optimal Least Squares.",
+"kolos 2024"
+    ],
+    [
+"Czym charakteryzuje się dominująca wartość własna?",
+[
+        "Jest największa co do modułu spośród wszystkich wartości własnych macierzy.",
+        "Jest pierwszą wartością własną znajdowaną w metodzie potęgowej."
+      ],
+"Jest to największa wartość spośród wszystkich wartości własnych macierzy.",
+"Może mieć dowolną krotność algebraiczną.",
+"kolos 2024"
+    ],
+    [
+"Czym charakteryzuje się każda macierz diagonalnie dominująca?",
+"Wartość bezwzględna i-tego elementu głównej przekątnej jest większa od sumy wartości bezwzględnych pozostałych elementów i-tego wiersza.",
+"Jest symetryczna i dodatnio określona.",
+"Wartość i-tego elementu głównej przekątnej jest większa od sumy wartości pozostałych elementów i-tego wiersza.",
+"Jest macierzą dobrze uwarunkowaną.",
+"Jest symetryczna i półdodatnio określona.",
+"Wartości własne są wyłącznie dodatnie.",
+"kolos 2024"
+    ],
+    [
+"Jaki jest wpływ zwiększania stopnia wielomianu aproksymującego na błąd aproksymacji?",
+[
+        "Zbyt duży stopień wielomianu może prowadzić do overfittingu (nadmiernego dopasowania).",
+        "Błąd w zbiorze testowym może wzrosnąć względem błędu w zbiorze uczącym."
+      ],
+"Błąd aproksymacji jest niezależny od stopnia wielomianu.",
+"Błąd aproksymacji w zbiorze uczącym zawsze rośnie.",
+"kolos 2024"
+    ],
+    [
+"Jakie czynności wykonuje się podczas wykorzystania SVD do redukcji wymiarowości danych?",
+[
+        "Pominięcie najmniejszych wartości szczególnych.",
+        "Wykorzystanie iloczynów diadycznych do przybliżenia danych macierzą niższego rzędu.",
+        "Wybór największych wartości szczególnych i odpowiadających im wektorów osobliwych."
+      ],
+"Wykorzystanie rozkładu LU w roli bazy nowej przestrzeni macierzowej.",
+"Minimalizacja normy Frobeniusa w celu znalezienia sigma-ciała przestrzeni ortogonalnej.",
+"kolos 2024"
+    ],
+    [
+"Jakie warunki muszą być spełnione, aby macierz mogła być rozłożona na LU?",
+[
+        "Macierz musi być kwadratowa.",
+        "Musi istnieć macierz do niej odwrotna."
+      ],
+"Macierz musi być diagonalnie dominująca.",
+"Macierz musi być symetryczna.",
+"Macierz musi być trójkątna.",
+"Macierz musi być dodatnio określona.",
+"kolos 2024"
+    ],
+    [
+"Którą/Które z norm macierzowych można wykorzystać do obliczenia wskaźnika uwarunkowania?",
+[
+        "Norma euklidesowa.",
+        "Norma nieskończoności (maksimum).",
+        "Norma spektralna.",
+        "Norma kolumnowa."
+      ],
+"Norma Frobeniusa.",
+"kolos 2024"
+    ],
+    [
+"Które z poniższych metod/macierzy można wykorzystać podczas rozwiązania układu równań liniowych (jako jeden lub więcej kroków w algorytmie)?",
+[
+        "Rozkład LU.",
+        "Pseudoodwrotność Moore'a-Penrose'a.",
+        "Rozkład QR.",
+        "Metodę gradientów sprzężonych."
+      ],
+"Metodę bisekcji.",
+"Dwupunktowy iloraz różnicowy.",
+"Metodę Rungego-Kutty.",
+"kolos 2024"
+    ],
+    [
+"Które z poniższych stwierdzeń opisują wartości i wektory własne macierzy symetrycznych dodatnio określonych?",
+[
+        "Wektory własne mogą tworzyć bazę przestrzeni.",
+        "Wszystkie wartości własne są rzeczywiste."
+      ],
+"Wszystkie wartości własne są ujemne.",
+"Wszystkie wartości własne są równe zero.",
+"kolos 2024"
+    ],
+    [
+"Które z poniższych stwierdzeń opisują własności macierzy ortogonalnej?",
+[
+        "Iloczyn skalarny dwóch różnych wierszy macierzy jest równy zero.",
+        "Każda kolumna macierzy jest liniowo niezależna od pozostałych.",
+        "Transpozycja macierzy ortogonalnej jest równa jej macierzy odwrotnej."
+      ],
+"Każda macierz ortogonalna jest symetryczna.",
+"W każdej macierzy ortogonalnej wszystkie elementy leżące poza przekątną są równe zeru.",
+"Iloczyn macierzy z jej transpozycją daje macierz zerową.",
+"kolos 2024"
+    ],
+    [
+"Które z poniższych warunków można wykorzystać jako kryteria stopu w metodach iteracyjnych? (tol jest wartością zadanej tolerancji):",
+[
+        "Liczba wykonanych iteracji przekracza zadaną wartość maksymalną.",
+        "Wartość funkcji |f(xₙ)| < tol.",
+        "Zmiana wartości zmiennej niezależnej xₙ w kolejnych iteracjach jest mniejsza od zadanej tolerancji |xₙ − xₙ₋₁| < tol."
+      ],
+"Wartość funkcji f(xₙ) < tol.",
+"kolos 2024"
+    ],
+    [
+"Macierz A_{n×n} jest operatorem przekształcenia przestrzeni ℝⁿ w przestrzeń ℝⁿ. Rozkład SVD pokazuje, że jest to przekształcenie złożone z obrotów w jednej przestrzeni (dziedzinie), skalowania i obrotów w przestrzeni obrazu. Liczba możliwych, niezależnych obrotów w jednej przestrzeni dla n = 2 jest równa 1, dla n = 3 wynosi ona 3. Wybierz poprawną odpowiedź:",
+"Dla n = 4 liczba obrotów to 6, dla n = 5 liczba obrotów to 10.",
+"Dla n = 4 liczba obrotów to 5, dla n = 5 liczba obrotów to 7.",
+"Dla n = 4 liczba obrotów to 6, dla n = 5 liczba obrotów to 12.",
+"Dla n = 4 liczba obrotów to 4, dla n = 5 liczba obrotów to 5.",
+"kolos 2024"
+    ],
+    [
+"Ortogonalizacja metodą odbić zwierciadlanych Householdera. Zaznacz prawdziwe zdania odnoszące się do tej metody:",
+[
+        "Jest numerycznie stabilna.",
+        "Unika niebezpieczeństwa utraty cyfr znaczących w operacji dodawania lub odejmowania."
+      ],
+"Odbicia zwierciadlane Householdera są odbiciami względem odpowiednich wersorów układu współrzędnych.",
+"Umożliwia paralelizację – równoległe zerowanie elementów kilku kolumn macierzy.",
+"kolos 2024"
+    ],
+    [
+"Rozkład Cholesky'ego istnieje dla wszystkich:",
+[
+        "Każdej macierzy postaci AᵀA gdzie A jest macierzą nieosobliwą.",
+        "Macierzy symetrycznych i dodatnio określonych.",
+        "Każdej macierzy postaci AAᵀ gdzie A jest macierzą nieosobliwą."
+      ],
+"Macierzy rzadkich.",
+"Macierzy trójkątnych dolnych.",
+"Macierzy ortogonalnych.",
+"kolos 2024"
+    ],
+    [
+"W którym przypadku metoda Newtona-Raphsona (stycznych) z pewnością zbiega do rozwiązania?",
+"Gdy funkcja jest liniowa.",
+"Gdy funkcja jest ciągła.",
+"Gdy funkcja jest kwadratowa.",
+"Gdy funkcja jest kombinacją liniową funkcji trygonometrycznych.",
+"Gdy funkcja jest różniczkowalna.",
+"kolos 2024"
+    ],
+    [
+"Wartości szczególne macierzy A to:",
+[
+        "wartości znajdujące się na przekątnej macierzy Σ z rozkładu SVD.",
+        "pierwiastki wartości własnych macierzy AᵀA oraz AAᵀ."
+      ],
+"wartości obliczane w rozkładzie QR.",
+"elementy wektorów osobliwych.",
+"promienie spektralne widm lewo- i prawostronnych macierzy wektorów osobliwych.",
+"kolos 2024"
+    ],
+    [
+"Zagadnienie własne. Zaznacz zdania prawdziwe:",
+[
+        "W każdej iteracji odwrotnej metody potęgowej konieczne jest rozwiązanie układu równań liniowych z tą samą w każdej iteracji macierzą współczynników.",
+        "Obie metody – potęgowa i algorytm QR wyznaczania wartości i wektorów własnych – są metodami iteracyjnymi typu fixed-point.",
+        "Koszt obliczeniowy jednej iteracji metody potęgowej sprowadza się do jednego mnożenia wektora przez macierz i normalizacji jednego wektora."
+      ],
+"Koszt obliczeniowy jednej iteracji metody potęgowej i jednej iteracji odwrotnej metody potęgowej jest taki sam.",
+"Koszt obliczeniowy jednej iteracji algorytmu QR sprowadza się do jednego mnożenia macierzy przez macierz R·Q.",
+"kolos 2024"
+    ],
+    [
+"Zaznacz prawidłowe wnioski z twierdzenia Gerszgorina:",
+[
+        "Wartości własne macierzy diagonalnej są równe elementom leżącym na głównej przekątnej.",
+        "Załóżmy, że macierz ma wartości własne |λ₁| > |λ₂| > |λ₃|. Informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma macierzy) obliczenie λ₂ odwrotną metodą potęgową.",
+        "Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im macierz jest mocniej zdominowana przekątniowo."
+      ],
+"Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im moduł jednej wartości własnej mocniej dominuje nad pozostałymi.",
+"Załóżmy, że macierz ma rzeczywiste wartości własne |λ₁| > |λ₂| > |λ₃|. Informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma macierzy) obliczenie λ₂ metodą potęgową.",
+"kolos 2024"
+    ],
+    [
+"Metody iteracyjne rozwiązywania układu równań liniowych Ax = b:",
+[
+        "Jeżeli dla danego układu równań liniowych metoda Jacobiego jest zbieżna, to metoda Gaussa-Seidela też jest zbieżna.",
+        "Wartości elementów wektora b nie mają wpływu na to, czy ciąg iteracyjny będzie / nie będzie zbieżny."
+      ],
+"O tym, czy ciąg iteracyjny będzie / nie będzie zbieżny decyduje wybór punktu startowego.",
+"Dla każdej wartości współczynnika relaksacji ω metoda relaksacyjna jest szybciej zbieżna niż metoda Jacobiego.",
+"Punktem startowym nie może być wektor zerowy (wszystkie elementy wektora równe zeru).",
+"kolos 2024"
+    ],
+    [
+"Dla jakich macierzy mówimy o wartościach i wektorach własnych?",
+"Tylko dla kwadratowych",
+"Tylko dla kwadratowych symetrycznych",
+"Dla n na m dowolnych",
+"Dla n na m gdzie m > n",
+"kartkówka 2024"
+    ],
+    [
+"Dla macierzy A n na m definiujemy B₁ = AAᵀ i B₂ = AᵀA. Zaznacz prawdziwe zdania:",
+[
+        "Niezerowe wartości własne macierzy B₁ i B₂ są takie same",
+        "Niezerowe wartości własne B₁ i B₂ są kwadratami wartości szczególnych macierzy A"
+      ],
+"Macierze B₁ i B₂ są tego samego rozmiaru",
+"Wartości własne B₁ i B₂ są równe wartościom szczególnym macierzy A",
+"kartkówka 2024"
+    ],
+    [
+"Co potrzebuje aproksymacja liniowa? (zaznacz wszystkie poprawne)",
+[
+        "Klasa funkcji",
+        "Liczba współczynników"
+      ],
+"Punkt startowy",
+"Liczba iteracji",
+"kartkówka 2024"
+    ],
+    [
+"Algorytm Cholesky'ego rozkładu macierzy A na iloczyn LLᵀ wymaga, aby macierz A była:",
+"symetryczna i dodatnio określona",
+"dowolną macierzą kwadratową",
+"trójkątna dolna",
+"ortogonalna",
+"kartkówka 2024"
+    ],
+    [
+"Stabilność procesu ortogonalizacji (zaznacz prawdziwe):",
+"Ortogonalizacja Householdera jest numerycznie stabilna",
+"Klasyczna ortogonalizacja Grama-Schmidta jest numerycznie stabilna",
+"Żadna z metod ortogonalizacji nie jest stabilna numerycznie",
+"Obie metody są zawsze niestabilne",
+"kartkówka 2024"
+    ],
+    [
+"Dla aproksymacji pary punktów (xᵢ, yᵢ) mogą spełniać warunki (zaznacz wszystkie poprawne):",
+[
+        "x mogą być te same",
+        "y mogą być te same",
+        "x i y mogą być te same"
+      ],
+"muszą spełniać te same warunki co dla interpolacji",
+"kartkówka 2024"
+    ],
+    [
+"Dwie różne aproksymacje: raz po x i raz po y:",
+"Dają różne wykresy, ale w szczególnych przypadkach mogą być równe",
+"Zawsze dają te same wykresy",
+"Jedna jest zawsze odwrotnością drugiej",
+"Zawsze dają prostą y = x",
+"kartkówka 2024"
+    ],
+    [
+"Macierz [[a, −a], [a, a]] (dla a ≠ 0) ma własności (zaznacz wszystkie poprawne):",
+[
+        "Jej kolumny są liniowo niezależne",
+        "Jej kolumny są ortogonalne",
+        "Jest ortonormalna dla a = ±√2/2"
+      ],
+"Jej kolumny są liniowo zależne",
+"Jest ortonormalna dla a = ±1",
+"kartkówka 2024"
+    ],
+    [
+"Załóżmy, że: 1) Algorytm obliczania wartości funkcji f dostarcza wynik z dokładnością do tylko dwóch cyfr znaczących, a w miejscu zerowym x̄ zwraca 0.0; 2) Spełnione są warunki początkowe zastosowanej metody; 3) Miejsce zerowe funkcji f leży poza przedziałem [−1, 1]. Zaznacz metody, które dla dowolnej funkcji f pozwalają obliczyć jej miejsce zerowe z błędem względnym mniejszym od 10⁻⁸:",
+"Bisekcji (połowienia)",
+"Stycznych (Newtona-Raphsona)",
+"Regula falsi (domniemanego położenia zera)",
+"Żadna z wymienionych",
+"kartkówka 2024"
+    ],
+    [
+"Zaznacz zdania prawdziwe (pivoting):",
+[
+        "Pivoting w i-tym etapie algorytmu Gaussa polega na takiej permutacji wierszy i, i+1, ..., n lub kolumn i, i+1, ..., n macierzy A, aby wartość bezwzględna i-tego elementu na przekątnej głównej macierzy była największa.",
+        "Celem pivotingu jest zmniejszenie błędu numerycznego rozwiązania nieosobliwego układu równań liniowych."
+      ],
+"Celem pivotingu jest zmniejszenie wskaźnika uwarunkowania macierzy.",
+"W rozwiązywaniu osobliwego układu równań liniowych (gdy wyznacznik macierzy A jest równy 0) pivoting umożliwia znalezienie jednoznacznego rozwiązania tego układu równań.",
+"kartkówka 2024"
+    ],
+    [
+"Oblicz błąd bezwzględny aproksymacji x = −6,6 za pomocą x′ = −6,65:",
+"0,05",
+"−0,05",
+"0,5",
+"0,0075",
+"kartkówka 2024"
+    ],
+    [
+"Rozwiązywanie nieosobliwego układu równań. Po przekształceniu (metodą rozkładu QR) układu równań Ax = b do postaci QRx = b, aby wyznaczyć rozwiązanie wystarczy tylko (zaznacz wszystkie poprawne):",
+[
+        "1. rozwiązać układ równań Qy = b, 2. później metodą podstawiania wstecz rozwiązać układ równań z macierzą trójkątną Rx = y.",
+        "1. pomnożyć obie strony równania lewostronnie przez Qᵀ, 2. rozwiązać powstały układ równań metodą podstawiania wstecz."
+      ],
+"wykonać tylko algorytm podstawiania wstecz.",
+"wykonać dwa etapy: podstawiania wstecz, a później podstawiania w przód.",
+"1. najpierw wykonać podstawianie wstecz, 2. potem pomnożyć obie strony równania przez Qᵀ.",
+"kartkówka 2024"
+    ],
+    [
+"Rozkład QR rzeczywistej macierzy A_{n×n} jest możliwy:",
+"dla każdej macierzy kwadratowej.",
+"tylko dla macierzy symetrycznych, dodatnio określonych.",
+"tylko dla macierzy ortogonalnych.",
+"tylko dla macierzy symetrycznych.",
+"kartkówka 2024"
+    ],
+    [
+"Jaki warunek w metodzie bisekcji zawsze uniemożliwia zaczęcie iteracji?",
+"f(a) i f(b) są tego samego znaku",
+"f(a) = 0",
+"b − a < tol",
+"f(a) < f(b)",
+"kartkówka 2024"
+    ],
+    [
+"Wskazać zdania prawdziwe o błędzie względnym i bezwzględnym:",
+"Błąd względny jest bezwymiarowy",
+"Błąd bezwzględny jest zawsze bezwymiarowy",
+"Błąd względny można zawsze obliczyć nawet gdy wartość dokładna wynosi 0",
+"Błąd bezwzględny może być ujemny",
+"kartkówka 2024"
+    ],
+    [
+"Jeżeli jednokrotne obliczenie f(x) jest bardzo kosztowne, to które metody oprócz pierwszej iteracji nie wymagają nadmiernie większego kosztu do obliczenia następnej iteracji? (zaznacz wszystkie poprawne)",
+[
+        "Bisekcja",
+        "Iteracji prostej",
+        "Siecznych"
+      ],
+"Newtona (z numerycznym obliczaniem pochodnej w każdym kroku)",
+"kartkówka 2024"
+    ],
+    [
+"Wskazać wektory znormalizowane w normie ||·||₂ (euklidesowej): (zaznacz wszystkie poprawne)",
+[
+        "[−1, 0]",
+        "[0,6; 0,8]"
+      ],
+"[1, −1]",
+"[0,5; 0,5]",
+"kartkówka 2024"
+    ],
+    [
+"W standardzie IEEE 754 float64 ma 11 bitów cechy i 52 bity mantysy. Wskazać, które zdania byłyby prawdziwe, gdyby cecha miała 10 bitów, a mantysa 53: (zaznacz wszystkie poprawne)",
+[
+        "Średnica przedziału reprezentowanych wartości zmaleje 2⁵¹² razy",
+        "Maksymalny błąd względny zaokrąglenia zmaleje 2 razy"
+      ],
+"Maksymalny błąd względny zaokrąglenia wzrośnie 2 razy",
+"Średnica przedziału reprezentowanych wartości wzrośnie 2⁵¹² razy",
+"kartkówka 2024"
+    ],
+    [
+"Skalowanie macierzy układu równań Ax = b (zaznacz wszystkie prawdziwe):",
+[
+        "Poprawne skalowanie A może poprawić wskaźnik uwarunkowania macierzy",
+        "Skalowanie może zmniejszyć zakres błędu rozwiązania"
+      ],
+"Skalowanie samego wektora b poprawia uwarunkowanie macierzy A",
+"Skalowanie zawsze eliminuje błędy zaokrągleń",
+"kartkówka 2024"
+    ],
+    [
+"Metoda rozwiązywania równań, w której przedział maleje do zera kiedy n (liczba iteracji) dąży do nieskończoności, to:",
+"metoda bisekcji",
+"metoda Newtona",
+"metoda siecznych",
+"metoda iteracji prostej",
+"kartkówka 2024"
+    ],
+    [
+"Błąd względny: wartość faktyczna = 5,5, zmierzona = 5. Ile wynosi wynik?",
+"0,09 (dokładniej 0,0909)",
+"0,5",
+"0,1",
+"0,05",
+"kartkówka 2024"
+    ],
+    [
+"Liczebność zbioru liczb dokładnie reprezentowanych w formacie zmiennoprzecinkowym w przedziałach [1, 2) i [2, 4) wynosi:",
+"2ᵖ (taka sama w obu przedziałach)",
+"2ᵖ⁺¹ w [2, 4) i 2ᵖ w [1, 2)",
+"2ᵖ⁻¹ w [1, 2) i 2ᵖ w [2, 4)",
+"nieskończenie wiele",
+"kartkówka 2024"
+    ],
+    [
+"Jaką macierz musimy mieć, aby otrzymać rozwiązanie algorytmem podstawiania wstecz?",
+"macierz trójkątną (górną)",
+"macierz diagonalną",
+"macierz symetryczną",
+"macierz ortogonalną",
+"kartkówka 2024"
+    ],
+    [
+"Gdzie zerowana jest i-ta kolumna pod przekątną w i-tej iteracji? (zaznacz wszystkie poprawne)",
+[
+        "QR metodą Householdera",
+        "Algorytm eliminacji Gaussa do postaci schodkowej"
+      ],
+"Metoda Jacobiego",
+"Metoda potęgowa",
+"kartkówka 2024"
+    ],
+    [
+"Mamy 100 danych osób (ich wagę oraz wzrost) i chcemy zapisać aproksymację funkcją nieafiniczną z jednym parametrem. Ile powstaje równań i niewiadomych?",
+"100 równań z 1 niewiadomą",
+"1 równanie ze 100 niewiadomymi",
+"100 równań ze 100 niewiadomymi",
+"2 równania z 1 niewiadomą",
+"kartkówka 2024"
+    ],
+    [
+"Czym można rozwiązać układ równań normalnych XᵀXa = Xᵀy? (zaznacz wszystkie poprawne)",
+[
+        "Metoda Gaussa-Seidla",
+        "Rozkład Cholesky'ego",
+        "Rozkład QR",
+        "Eliminacja Gaussa",
+        "Pseudoodwrotność Moore'a-Penrose'a"
+      ],
+"Metoda bisekcji",
+"kartkówka 2024"
+    ],
+    [
+"Układ równań XᵀXA = Xᵀb: (zaznacz wszystkie poprawne)",
+[
+        "macierz stojąca przed A jest symetryczna",
+        "macierz stojąca przed A jest kwadratowa"
+      ],
+"macierz stojąca przed A jest prostokątna",
+"układ równań jest nadokreślony",
+"kartkówka 2024"
+    ],
+    [
+"Wybór elementu głównego (pivoting) jest wykonywany podczas algorytmu eliminacji Gaussa dla macierzy n × n:",
+"n − 1 razy",
+"n razy",
+"tylko 1 raz",
+"n² razy",
+"kartkówka 2024"
+    ],
+    [
+"Mamy 20 pomiarów czasu i położenia i chcemy zrobić aproksymację funkcją x(t) = a₀ + a₁t + a₂t². Ile równań i niewiadomych trzeba ułożyć?",
+"20 równań i 3 niewiadome",
+"3 równania i 20 niewiadomych",
+"20 równań i 20 niewiadomych",
+"3 równania i 3 niewiadome",
+"kartkówka 2024"
+    ],
+    [
+"Rozkład QR: (zaznacz wszystkie poprawne)",
+"jest niejednoznaczny, ale zawsze Q jest ortogonalna i R jest trójkątna",
+"jest jednoznaczny dla danej macierzy A, czyli zawsze dostaniemy tę samą macierz Q i tę samą R",
+"jest jednoznaczny dla tej samej macierzy A, nawet między różnymi metodami (Gram-Schmidt, Householder, Givens), różnią się tylko błędami numerycznymi",
+"jest możliwy tylko dla macierzy symetrycznych",
+"kartkówka 2024"
+    ],
+    [
+"Dana jest macierz 5×5 w postaci obrazka (heatmapa), o której wiadomo, że jest ortogonalna. Jak wygląda heatmapa dla macierzy odwrotnej?",
+"Jest odbiciem względem głównej przekątnej (transpozycją), więc wszystkie elementy co były na głównej przekątnej na niej zostaną",
+"Wszystkie elementy zmieniają znak na przeciwny",
+"Wiersze są odwrócone z góry na dół",
+"Elementy poza główną przekątną są równe zero",
+"kartkówka 2024"
+    ],
+    [
+"Podział na „lewe i prawe” definiuje się w kontekście:",
+"wektorów szczególnych",
+"wartości własnych",
+"wektorów własnych",
+"wartości szczególnych",
+"kartkówka 2024"
+    ],
+    [
+"Mamy równanie a = X⁺y przybliżające funkcją kwadratową 20 pomiarów położenia. Jakiej struktury (wymiarów) są poszczególne macierze? (zaznacz wszystkie poprawne)",
+[
+        "X⁺ jest 3×20 (X ma wymiary 20×3)",
+        "a jest 3×1"
+      ],
+"y jest 20×3",
+"X⁺ jest 20×3",
+"kartkówka 2024"
+    ]
+  ],
+"rok 2025/26": [
+    [
+      "Liczby dualne są jednym ze sposobów implementacji:",
+      "metody różniczkowania automatycznego w przód.",
+      "metod różniczkowania numerycznego.",
+      "metod różniczkowania symbolicznego.",
+      "metod różniczkowania za pomocą ilorazów różnicowych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Jednym z wektorów własnych macierzy A = [[2, 0, 0], [0, 0, −4], [0, −1, 0]] jest wektor [1, 0, 0]ᵀ. Wartość własna odpowiadająca temu wektorowi jest równa:",
+      "2",
+      "−1",
+      "Żadna spośród wymienionych.",
+      "0",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz prawidłowe wnioski z twierdzenia Gerszgorina:",
+      [
+        "Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im macierz jest mocniej zdominowana przekątniowo.",
+        "Załóżmy, że macierz ma wartości własne |λ₁| > |λ₂| > |λ₃|. Informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma macierzy) obliczenie λ₂ odwrotną metodą potęgową.",
+        "Wartości własne macierzy diagonalnej są równe elementom leżącym na głównej przekątnej."
+      ],
+      "Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im moduł jednej wartości własnej mocniej dominuje nad pozostałymi.",
+      "Załóżmy, że macierz ma wartości własne |λ₁| > |λ₂| > |λ₃|. Informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma macierzy) obliczenie λ₂ metodą potęgową.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wybierz prawdziwe stwierdzenia dotyczące metod różniczkowania symbolicznego:",
+      [
+        "dają najbardziej dokładne wyniki",
+        "cechuje je duża złożoność obliczeniowa"
+      ],
+      "dają gorsze wyniki niż różniczkowanie automatyczne.",
+      "cechuje je niewielka złożoność obliczeniowa.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Rozwiązywanie nieosobliwego układu równań. Po przekształceniu (metodą rozkładu QR) układu równań Ax = b do postaci QRx = b, aby wyznaczyć rozwiązanie x wystarczy tylko:",
+      [
+        "pomnożyć obie strony równania lewostronnie przez Qᵀ, a następnie rozwiązać powstały układ równań metodą podstawiania wstecz.",
+        "rozwiązać układ równań Qy = b, a później metodą podstawiania wstecz rozwiązać układ równań z macierzą trójkątną Rx = y."
+      ],
+      "wykonać tylko algorytm podstawiania wstecz.",
+      "wykonać dwa etapy: podstawiania wstecz, a później podstawiania w przód.",
+      "najpierw wykonać podstawianie wstecz, a potem pomnożyć obie strony równania przez Qᵀ.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Algorytm bisekcji dla obliczania miejsca zerowego funkcji f(x) rozpoczęto od przedziału (a, b), w którym jest miejsce zerowe; h = b − a jest długością tego przedziału. Wybierz wszystkie poprawne:",
+      [
+        "Minimalny błąd bezwzględny, z jakim można wyznaczyć miejsce zerowe po pierwszej iteracji, jest równy 0.",
+        "Po 10 iteracjach długość najkrótszego wyznaczonego przedziału, w którym jest miejsce zerowe, jest równa h / 2¹⁰."
+      ],
+      "Po drugiej iteracji został wyznaczony przedział (c, d), w którym jest miejsce zerowe. Dla każdej funkcji f(x) będą prawdziwe nierówności a < c < d < b.",
+      "Minimalny błąd bezwzględny, z jakim można wyznaczyć miejsce zerowe po pierwszej iteracji, jest równy h / 2.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Macierze U, Σ, V rozkładu SVD macierzy (rozkładu według wartości szczególnych) są macierzami przekształceń elementarnych:",
+      "obrotów i skalowania (jednokładności).",
+      "jednokładności (skalowania) i translacji (przesunięcia).",
+      "obrotu, jednokładności (skalowania) i translacji (przesunięcia).",
+      "obrotu i translacji (przesunięcia).",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wartości szczególne macierzy A to:",
+      [
+        "pierwiastki wartości własnych macierzy AᵀA oraz AAᵀ.",
+        "wartości znajdujące się na przekątnej macierzy Σ z rozkładu SVD."
+      ],
+      "elementy wektorów osobliwych.",
+      "wartości obliczane w rozkładzie QR.",
+      "promienie spektralne widm lewo- i prawostronnych macierzy wektorów osobliwych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Gdy m > n > 1, to dla dwóch niezerowych, pionowych (kolumnowych) wektorów a ∈ ℝᵐ i b ∈ ℝⁿ możemy obliczyć iloczyn. Wybierz wszystkie poprawne:",
+      [
+        "c = abᵀ i c jest macierzą o wymiarach m × n.",
+        "c = abᵀ i c jest macierzą, a jej rząd jest równy 1."
+      ],
+      "c = aᵀb i c jest liczbą (iloczynem skalarnym).",
+      "c = abᵀ i c jest macierzą, a jej rząd jest równy min(m, n) i większy od 1.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Podręcznikowym przykładem macierzy źle uwarunkowanej jest:",
+      "Macierz Hilberta.",
+      "Macierz jednostkowa.",
+      "Macierz Voldemorta.",
+      "Macierz Van der Waalsa.",
+      "Macierz Gilberta.",
+      "Macierz obrotu o kąt π/2.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wartości szczególne każdej macierzy rzeczywistej:",
+      "są liczbami rzeczywistymi nieujemnymi.",
+      "mogą być dowolnymi liczbami zespolonymi, ale parami sprzężonymi.",
+      "mogą być dowolnymi liczbami zespolonymi.",
+      "mogą być liczbami rzeczywistymi dodatnimi lub ujemnymi.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Rozwiązanie zadania najmniejszych kwadratów można sprowadzić do postaci a = X⁺y, gdzie X⁺ jest macierzą pseudoinwersji w sensie Moore'a–Penrose'a. W przypadku aproksymacji 20 danych (20 pomiarów położenia pojazdu — funkcja kwadratowa — w 20 momentach czasu) wymiary są następujące: (wybierz poprawne)",
+      [
+        "a ma wymiary 3 × 1",
+        "X⁺ ma wymiary 3 × 20"
+      ],
+      "X ma wymiary 3 × 20",
+      "y ma wymiary 20 × 3",
+      "kolos gr B 25/26"
+    ],
+    [
+      "W których algorytmach (metodach) nie stosuje się (tj. nie ma sensu stosować) kryterium stopu, które sprawdza, czy liczba wykonanych już iteracji nie przekracza zadanej wartości granicznej? Wybierz wszystkie poprawne:",
+      [
+        "W procesie ortogonalizacji Grama-Schmidta.",
+        "W metodzie Gaussa rozwiązywania układów równań liniowych (algorytmie eliminacji Gaussa)."
+      ],
+      "W metodach SOR, np. Younga, rozwiązywania układów równań liniowych.",
+      "W algorytmie QR dla wartości własnych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Dla dwóch niezerowych, pionowych (kolumnowych) wektorów a = [a₁, a₂, a₃, a₄]ᵀ oraz b = [b₁, b₂, b₃, b₄]ᵀ można wykonać operację. Wybierz wszystkie poprawne:",
+      [
+        "dodawania a + b",
+        "mnożenia aᵀb",
+        "mnożenia abᵀ"
+      ],
+      "mnożenia ab",
+      "kolos gr B 25/26"
+    ],
+    [
+      "W którym algorytmie iteracyjnym wszystkie iteracje są wykonywane z tą samą macierzą A o tych samych elementach (w postaci jednej macierzy lub iloczynu lub sumy kilku macierzy)? Wybierz wszystkie poprawne:",
+      [
+        "Iteracyjne metody rozwiązywania układów równań liniowych, np. relaksacyjne.",
+        "Algorytm iteracyjnego poprawiania rozwiązania układu równań liniowych.",
+        "Metoda potęgowa."
+      ],
+      "Algorytm QR dla wartości własnych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Które metody (spośród wymienionych niżej) znajdują minimum globalne dowolnej funkcji F(x), x ∈ ℝⁿ? Należy zaznaczyć wszystkie poprawne odpowiedzi:",
+      "żadna z wymienionych.",
+      "gradientu prostego.",
+      "gradientu sprzężonego.",
+      "najszybszego spadku.",
+      "Newtona.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "W których problemach numerycznych pojawiają się iloczyny zewnętrzne (diadyczne) wektorów? Wybierz wszystkie poprawne:",
+      [
+        "Aproksymacja macierzy (redukcja wymiarowości macierzy). Macierz A = UΣVᵀ jest sumą iloczynów diadycznych wektorów σᵢuᵢvᵢᵀ.",
+        "Ortogonalizacja metodą odbić zwierciadlanych Householdera. Ortogonalna macierz odbicia jest wyrażona z użyciem iloczynu diadycznego wektorów wyznaczających podprzestrzenie odbić."
+      ],
+      "Aproksymacja OLS — w obliczaniu macierzy pseudoinwersji Moore'a–Penrose'a. Macierz X⁺ jest sumą iloczynów diadycznych wektorów danych.",
+      "Obliczanie wskaźnika uwarunkowania macierzy. Wartość wskaźnika jest sumą iloczynów diadycznych wektorów (kolumn) macierzy.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Nie znamy dokładnego rozwiązania układu równań liniowych Ax = b. Obliczone numerycznie oznaczmy symbolem x̂. Aby sprawdzić, czy błąd Δ rozwiązania jest dostatecznie mały, wybieramy normę ||·||. Wybierz wszystkie poprawne:",
+      "obliczamy iloczyn b̂ = Ax̂ oraz błąd Δ = ||b̂ − b||₂.",
+      "rozwiązujemy drugi raz ten sam układ równań, otrzymujemy drugie rozwiązanie x̂₂ i obliczamy błąd Δ = ||x̂₂ − x̂||₂.",
+      "obliczamy błąd Δ = ||x̂ − b||₂.",
+      "obliczamy błąd Δ = ||x̂||₂.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Macierz A₅×₅ ma wartości własne: λ₁ = 10, λ₂ = 5, λ₃ = 2, λ₄ = 0,5, λ₅ = 0,1. Stosujemy odwrotną metodę potęgową z przesunięciem widma q = 1. Wybierz wszystkie poprawne:",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba −2. Obliczona wartość własna to λ₄.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₅ = 0,1 i liczba 10. Obliczona wartość własna to λ₅.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba 0,5. Obliczona wartość własna to λ₂.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₃ = 2 i liczba 2. Obliczona wartość własna to λ₃.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Która z niżej wymienionych metod rozwiązywania równań nieliniowych wymaga znajomości pochodnej?",
+      "Metoda Newtona (Newtona-Raphsona).",
+      "Metoda punktu stałego.",
+      "Metoda Bisekcji.",
+      "Metoda Siecznych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz prawdziwe zdania o metodzie potęgowej i odwrotnej potęgowej dla zagadnienia własnego. Wybierz wszystkie poprawne:",
+      [
+        "Zbieżność odwrotnej metody potęgowej można przyspieszyć stosując odpowiednie przesunięcie widma.",
+        "Metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej (o ile macierz ta ma co najmniej jedną pojedynczą i dominującą wartość własną)."
+      ],
+      "Obie metody potęgowe (podstawowa i odwrotna bez przesunięć widma) są równocześnie zbieżne do tej samej wartości własnej tylko w przypadku, gdy wszystkie wartości własne macierzy są sobie równe.",
+      "Wartość własną dowolnej macierzy A spełniającej warunki stawiane w metodzie potęgowej można wyznaczyć dokładnie (w arytmetyce dokładnej, czyli bez błędów numerycznych) w n krokach (n – liczba kolumn macierzy A).",
+      "Odwrotna metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Nie znamy wyrażenia matematycznego opisującego funkcję jednej zmiennej y = f(x), ale możemy obliczać (lub inaczej mierzyć) jej wartości dla dowolnego x, wiedząc, że funkcja ta w punkcie nieciągłości q zmienia znak (tj. funkcja jest dodatnia dla x < q i ujemna dla x > q). Chcemy zastosować metodę bisekcji. Wybierz wszystkie poprawne:",
+      [
+        "Jeżeli kryterium stopu nie zawiera warunku ograniczającego liczbę iteracji, to algorytm metody bisekcji będzie wykonywany nieskończenie (w arytmetyce dokładnej lub do osiągnięcia rozdzielczości reprezentacji).",
+        "Dla tej funkcji metoda bisekcji jest zbieżna do punktu nieciągłości (pod warunkiem odpowiedniego wyboru przybliżeń początkowych, np. x_a < q i x_b > q)."
+      ],
+      "Metoda bisekcji nie może być stosowana dla funkcji nieciągłych.",
+      "Dla każdej funkcji nieciągłej metoda bisekcji nie jest zbieżna do miejsca zerowego nawet w przypadku, gdy miejsce zerowe istnieje.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Niech x₁ będzie liczbą różnych liczb rzeczywistych z przedziału (1, 2) reprezentowanych w formacie zmiennoprzecinkowym dokładnie (tj. z zerowym błędem zaokrąglenia), a x₂ analogiczną liczbą dokładnych z przedziału (2, 4). Spośród poniższych wybierz wszystkie poprawne relacje:",
+      "x₁ = x₂ = 2ᵖ, gdzie p jest liczbą bitów w polu mantysy.",
+      "x₁ > x₂",
+      "x₁ = x₂ = 2ᵖ⁺¹, gdzie p jest liczbą bitów w polu mantysy.",
+      "x₁ = x₂ = 2ᵖ⁻¹, gdzie p jest liczbą bitów w polu mantysy.",
+      "x₂ = 2x₁",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Błąd numerycznego wyznaczania przybliżenia pochodnej funkcji f(x) w punkcie metodą ilorazów różnicowych z krokiem rzeczywistym (np. wg formuły dwupunktowej):",
+      "maleje, gdy zmniejszamy długość kroku do pewnej wartości minimalnej (w okolicy pierwiastka z dokładności maszynowej) i rośnie przy dalszym zmniejszaniu długości h.",
+      "jest tym mniejszy, im krótszy jest krok h (ale taki, że x₀ + h ≠ x₀).",
+      "zależy od długości kroku h w sposób nieregularny w całym zakresie długości h.",
+      "nie zależy od długości kroku h.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Porównaj algorytm QR dla zagadnienia własnego z podstawową metodą potęgową (dla symetrycznej macierzy A spełniającej warunki zbieżności obydwóch metod). Wybierz wszystkie poprawne:",
+      [
+        "W każdej iteracji algorytmu QR elementy macierzy Aₖ zmieniają się, ale wszystkie macierze (w kolejnych iteracjach) są do siebie podobne, czyli mają te same wartości własne.",
+        "W każdej iteracji podstawowej metody potęgowej jest wykonywane mnożenie wektora (zmieniającego się w każdej iteracji) przez tę samą macierz A.",
+        "Ostatnia iteracja podstawowej metody potęgowej: wynikiem mnożenia wektora przez macierz jest przybliżenie nieunormowanego wektora własnego, a jego długość jest przybliżeniem wartości własnej."
+      ],
+      "Wynikiem rozkładu QR w ostatniej iteracji algorytmu QR są macierze Qₖ i Rₖ. Macierz Rₖ zawiera przybliżenia wartości własnych, a kolumny macierzy Qₖ są przybliżeniami wektorów własnych.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wybierz poprawne zdania odnoszące się do zmodyfikowanego procesu ortogonalizacji Grama-Schmidta. Wybierz wszystkie poprawne:",
+      "Celem modyfikacji jest zmniejszenie błędu numerycznego wyniku ortogonalizacji.",
+      "Modyfikacja polega na rozszerzeniu zastosowania procesu dla macierzy zespolonych.",
+      "Celem modyfikacji jest zmniejszenie kosztu obliczeniowego procesu ortogonalizacji.",
+      "Modyfikacja polega na wstępnej permutacji kolumn macierzy (przed pierwszą iteracją procesu).",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Dla przypomnienia: Dokładność maszynowa ε ≈ 2,22·10⁻¹⁶, realmin = 2,22·10⁻³⁰⁸. a, b, c są zmiennymi typu double, a ∈ [1, 2), b ∈ (−2, −1]. Obliczono c = a + b. Zmienna c może mieć wartość: (zaznacz wszystkie poprawne)",
+      [
+        "0,5",
+        "0",
+        "ε"
+      ],
+      "ε / 16",
+      "~10⁻¹⁰⁰",
+      "10⁻⁶",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zadanie numeryczne: dla zadanych wartości liczbowych współczynników należy obliczyć numerycznie pierwiastki wielomianu. Wybierz wszystkie poprawne:",
+      "Różne algorytmy zastosowane do tego samego zadania numerycznego mogą powodować różne błędy numeryczne.",
+      "Każdy numeryczny algorytm dla stopnia n ≤ 4 da wynik z dokładnie takim samym błędem numerycznym.",
+      "Wyniki numerycznych obliczeń pierwiastków każdego wielomianu stopnia n ≤ 4 są dokładne.",
+      "Na numeryczny błąd wyniku nie ma wpływu wybór algorytmu, jeżeli tylko algorytm jest poprawny.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Algorytm Cholesky'ego rozkładu macierzy A na iloczyn LLᵀ można stosować dla macierzy:",
+      "symetrycznych, dodatnio określonych",
+      "dowolnych, rzeczywistych macierzy kwadratowych",
+      "kwadratowych, nieosobliwych",
+      "symetrycznych (niedodatnio określonych)",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Należy zaznaczyć liczby (ew. wartości podanych ilorazów), które są reprezentowane w formacie zmiennoprzecinkowym (liczby typu float lub double) bez błędu zaokrąglenia. Wybierz wszystkie poprawne:",
+      [
+        "17,5",
+        "3/8",
+        "1,25"
+      ],
+      "0,2",
+      "2/3",
+      "kolos gr B 25/26"
+    ],
+    [
+      "n+1 par współrzędnych (xᵢ, yᵢ), i = 0, 1, …, n są węzłami zadanymi w zadaniu interpolacji funkcją jednej zmiennej. Muszą być spełnione warunki: (wybierz wszystkie poprawne)",
+      [
+        "x₀ < x₁ < x₂ < ··· < xₙ",
+        "Jeżeli wynik interpolacji ma być jednoznaczny i funkcją interpolującą ma być wielomian, to jego stopień musi być nie większy niż n."
+      ],
+      "yᵢ ≠ yⱼ dla i, j ∈ [0, n], i ≠ j.",
+      "x₀ ≤ x₁ ≤ x₂ ≤ ··· ≤ xₙ",
+      "kolos gr B 25/26"
+    ],
+    [
+      "W metodzie odbić Householdera mamy możliwość wyboru jednego z dwóch różnych odbić zwierciadlanych. Wybierz wszystkie poprawne:",
+      "Wybór jednego z nich gwarantuje uniknięcie numerycznego błędu utraty cyfr znaczących przy obliczaniu różnicy wektorów odbijanego i odbitego.",
+      "Obrazy tych dwóch odbić różnią się od siebie tylko zwrotem.",
+      "Wybór jednego z nich gwarantuje uniknięcie operacji odejmowania wektorów.",
+      "Obydwa odbicia pierwszego wektora są odbiciami względem tej samej hiperpłaszczyzny.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wśród danych dla zwyczajnej aproksymacji (OLS) funkcją y = f(x) zmiennej niezależnej x i zależnej y mogą być: (wybierz wszystkie poprawne)",
+      [
+        "dwie pary z tą samą wartością zmiennej niezależnej x.",
+        "dwie pary z tą samą wartością zmiennej zależnej y.",
+        "dwie pary z tymi samymi wartościami zmiennej niezależnej x i zmiennej zależnej y."
+      ],
+      "Dane dla aproksymacji OLS muszą spełniać takie same warunki jak dane dla interpolacji.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Pary liczb (xᵢ, yᵢ), xᵢ ≠ xⱼ dla i ≠ j, i, j = 0, 1, …, n, są współrzędnymi zadanych węzłów w interpolacji wielomianem potęgowym (wielomian potęgowy to wielomian aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ··· + a₀). Zaznacz zdania prawdziwe. Wybierz wszystkie poprawne:",
+      "Istnieje nieskończenie wiele wielomianów potęgowych Wₘ(x) stopnia m > n, spełniających wszystkie warunki zgodności Wₘ(xᵢ) = yᵢ, i = 0, 1, …, n.",
+      "Jeżeli wielomian potęgowy Wₘ(x) stopnia m ≤ n spełnia wszystkie warunki zgodności Wₘ(xᵢ) = yᵢ, i = 0, 1, …, n, to jest on wielomianem interpolacyjnym Lagrange'a.",
+      "Błąd interpolacji wielomianem Lagrange'a jest miarą błędu niespełnienia warunków zgodności w węzłach.",
+      "Numerycznie obliczone współczynniki wielomianu interpolacyjnego Lagrange'a Lₙ(x) spełniają dokładnie warunki zgodności Lₙ(xᵢ) = yᵢ, i = 0, 1, …, n.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz te zadania numeryczne, w których jest (lub powinno być) zastosowane skalowanie. Wybierz wszystkie poprawne:",
+      "Żadne z wymienionych.",
+      "Obliczanie wskaźnika uwarunkowania macierzy.",
+      "Interpolacja.",
+      "Aproksymacja.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Załóżmy, że macierz A_{n×n} ma n ortonormalnych wektorów własnych. Stwierdzenie: „kierunek pierwszego wersora wyznaczonej nowej bazy jest kierunkiem tego kolumnowego wektora macierzy A, który był użyty w pierwszej iteracji procesu” jest prawdziwe dla: (wybierz wszystkie poprawne)",
+      [
+        "zmodyfikowanego procesu ortogonalizacji Grama-Schmidta.",
+        "procesu ortogonalizacji Grama-Schmidta."
+      ],
+      "procesu ortogonalizacji metodą obrotów Givensa.",
+      "procesu ortogonalizacji metodą odbić zwierciadlanych Householdera.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Poniższe zdania odnoszą się do metod eliminacyjnych rozwiązywania nieosobliwych układów równań liniowych. Zaznacz wszystkie prawdziwe:",
+      [
+        "Uzupełnienie algorytmu eliminacyjnego o wybór elementu głównego może zmniejszyć numeryczny błąd rozwiązania.",
+        "Stosowanie algorytmu z wyborem elementu głównego wyklucza konieczność występowania zerowego elementu na przekątnej macierzy przed etapem zerowania elementów kolumny pod przekątną."
+      ],
+      "Wybór elementu głównego jest stosowany w celu zmniejszenia kosztu obliczeniowego rozwiązywania układu równań.",
+      "Jeżeli skalowanie układu równań zmniejszy wskaźnik uwarunkowania 3-krotnie, to numeryczny błąd rozwiązania metodami eliminacyjnymi też zmaleje 3-krotnie.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz algorytmy, które można zaliczyć do grupy metod iteracyjnych typu fixed-point. Wybierz wszystkie poprawne:",
+      [
+        "Algorytmy iteracyjnego rozwiązywania układów równań liniowych, np. Jacobiego, Gaussa-Seidela.",
+        "Metoda potęgowa wyznaczania wartości i wektora własnego.",
+        "Algorytm QR dla wartości i wektorów własnych."
+      ],
+      "Rozkład Choleskiego LLᵀ.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Metoda ilorazów różnicowych. Zależność błędu przybliżania wartości pochodnej funkcji analitycznej f w punkcie x, x ∈ ℝ metodą ilorazów różnicowych według formuły dwupunktowej od kroku h można zapisać wzorem ε(h) = |(f(x+h) − f(x))/h − f′(x)|. Wybierz wszystkie poprawne:",
+      [
+        "W algorytmie obliczania przybliżenia wartości pochodnej funkcji f w punkcie x metodą ilorazów z urojonym krokiem ih (i jest jednostką urojoną) nie jest wykonywana operacja odejmowania dwóch wartości funkcji f (obliczanych dla dwóch różnych wartości argumentu).",
+        "Minimalny błąd ε(h) przybliżenia pochodnej funkcji otrzymanego numeryczną metodą ilorazów różnicowych z krokiem urojonym jest mniejszy od minimalnego błędu analogicznej metody z krokiem rzeczywistym."
+      ],
+      "Metody ilorazów różnicowych wymagają znajomości wzoru (przepisu, formuły) funkcji pochodnej.",
+      "Gdy h jest liczbą rzeczywistą i h → 0, to numerycznie obliczany błąd ε(h) metody ilorazów różnicowych z krokiem rzeczywistym monotonicznie dąży do zera.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Który algorytm (metoda) wykonywany na liczbach dokładnych (bez błędów numerycznych) wymaga wykonania nieskończenie wielu iteracji, aby otrzymać wynik dokładny? Wybierz wszystkie poprawne:",
+      [
+        "Metoda potęgowa obliczania wartości i wektorów własnych.",
+        "Metody nadrelaksacyjne (np. Younga) rozwiązywania układów równań liniowych.",
+        "Algorytm QR dla wartości i wektorów własnych."
+      ],
+      "Rozkład LU macierzy.",
+      "Rozkład QR macierzy.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zebrano dane 1000 dzieci (tᵢ wiek, hᵢ wysokość i mᵢ masa ciała) w celu wyznaczenia afinicznej aproksymacji zależności współczynnika masy ciała BMI od wieku dziecka (BMI to iloraz masy przez kwadrat wysokości). Dane dla układu równań Xa = y w aproksymacji OLS należy zapisać w macierzy X i wektorze y. Wybierz zdania prawdziwe:",
+      "Macierz X ma kolumnę z wszystkimi elementami równymi 1 i kolumnę z tᵢ, a wektor y ma elementy o wartościach mᵢ / hᵢ².",
+      "Macierz X ma kolumnę z elementami mᵢ i kolumnę z 1/hᵢ², a wektor y ma elementy tᵢ.",
+      "Aproksymacja OLS w tym przypadku nie jest możliwa, bo zależność BMI od h nie jest liniowa.",
+      "Macierz X ma kolumnę z elementami mᵢ i kolumnę z hᵢ, a wektor y ma elementy tᵢ.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Wskaż poprawną (niezależnie od postaci funkcji f) zależność pomiędzy problemem minimalizacji i maksymalizacji:",
+      "max f(x) = −min(−f(x))",
+      "max f(x) = min f(−x)",
+      "max f(x) = min −f(x)",
+      "max f(x) = max f(−x)",
+      "max f(x) = −max f(x)",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz macierze ortogonalne (rozumiane jako ortonormalne). Wybierz wszystkie poprawne:",
+      [
+        "[[1, 0], [0, −1]]",
+        "[[1, 0], [0, 1]]"
+      ],
+      "[[1, 1], [1, −1]]",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zaznacz wszystkie prawdziwe dokończenia zdania (które odnosi się do procesu ortogonalizacji macierzy A_{n×n} metodą odbić zwierciadlanych Householdera): „Podprzestrzeń (dla n = 2 prosta), względem której jest wyznaczane odbicie w pierwszej iteracji...”:",
+      "nie jest wyznaczana jednoznacznie, czyli są dwie możliwości, z których wybiera się tę, która powoduje mniejszy błąd numeryczny.",
+      "zawiera wektor pierwszej kolumny macierzy A i pierwszy wersor zadanej bazy.",
+      "jest ortogonalna względem pierwszej kolumny macierzy A.",
+      "jest ortogonalna względem pierwszego wersora zadanej bazy.",
+      "kolos gr B 25/26"
+    ],
+    [
+      "Zadania najmniejszych kwadratów można sprowadzić do rozwiązania układu równań postaci XᵀXa = Xᵀy. Jest to układ równań: (wybierz wszystkie poprawne)",
+      [
+        "z kwadratową macierzą współczynników",
+        "z symetryczną macierzą współczynników"
+      ],
+      "nadokreślony.",
+      "z prostokątną (niekwadratową) macierzą współczynników.",
+      "kolos gr B 25/26"
+    ]
+  ]
 };
