@@ -54,8 +54,8 @@ function vTest(){
   return `<div class="card"><h2>Wynik: ${ok} / ${T.qs.length}</h2>
   ${T.wrong.length?`<h3>Do powtórki</h3>`+T.wrong.map(x=>`<div class="row"><div>${esc(x.q[0])}<br><span class="good">✓ ${x.opts.filter(o=>o.c).map(o=>esc(o.t)).join(' &nbsp;·&nbsp; ')}</span></div></div>`).join(''):'<p>Bez błędów!</p>'}
   <p>${T.wrong.length?`<button onclick="retry()">Powtórz błędne</button> `:''}<button class="p" onclick="T=null;render()">Nowy test</button></p></div>`}
- const c=T.qs[T.i],L='ABCD',multi=c.opts.filter(o=>o.c).length>1;
- return `<div class="card"><div class="m">${esc(c.d)} · pytanie ${T.i+1}/${T.qs.length}${c.q[5]?` <span class="tag">🏷 ${esc(c.q[5])}</span>`:''}</div>
+ const c=T.qs[T.i],L='ABCDEFGH',multi=c.opts.filter(o=>o.c).length>1;
+ return `<div class="card"><div class="m">${esc(c.d)} · pytanie ${T.i+1}/${T.qs.length}${(()=>{const t=typeof c.q[c.q.length-1]==='string'&&/^(kolos|kartkówka|mini_test|własne)/i.test(c.q[c.q.length-1])?c.q[c.q.length-1]:c.q[5];return t?` <span class="tag">🏷 ${esc(t)}</span>`:''})()}</div>
  <h2 style="margin-top:8px">${esc(c.q[0])}</h2>
  ${multi?`<p class="m">Zaznacz wszystkie poprawne odpowiedzi, potem kliknij „Sprawdź”.</p>`:''}
  ${c.opts.map((o,i)=>{let cl='';if(T.done){if(o.c)cl='ok';else if(T.picks.includes(i))cl='no'}else if(T.picks.includes(i))cl='sel';
@@ -63,7 +63,12 @@ function vTest(){
  ${!T.done?`<button class="p" onclick="check()" ${T.picks.length?'':'disabled'}>Sprawdź</button> `:''}
  ${T.done?`<button class="p" onclick="nxt()">${T.i+1<T.qs.length?'Dalej':'Zobacz wynik'}</button> `:''}
  <button onclick="if(confirm('Przerwać test?')){T=null;render()}">Przerwij</button></div>`}
-function mk(x){const q=x.q,cs=[].concat(q[1]);return{d:x.d,q,opts:shuf([...cs.map(t=>({t,c:true})),...q.slice(2,5).filter(Boolean).slice(0,4-cs.length).map(t=>({t,c:false}))])}}
+function mk(x){
+ const q=x.q,cs=[].concat(q[1]);
+ const lastIsTag=q.length>5&&typeof q[q.length-1]==='string'&&/^(kolos|kartkówka|mini_test|własne)/i.test(q[q.length-1]);
+ const wrongs=q.slice(2,lastIsTag?q.length-1:q.length).filter(Boolean);
+ return{d:x.d,q,opts:shuf([...cs.map(t=>({t,c:true})),...wrongs.map(t=>({t,c:false}))])}
+}
 function start(){
  const d=$('#d').value,n=Math.max(1,+$('#n').value||10),weak=$('#w').checked,b=bank();
  let pool=d=='*'?Object.values(b).flat():b[d];

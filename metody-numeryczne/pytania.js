@@ -2526,4 +2526,706 @@ const BANK = {
       "mini_test"
     ]
   ]
+,
+  "rok 2022/23": [
+    [
+"Do metod optymalizacji, które tworzą przybliżenie funkcji (której minimum szukamy) funkcją stopnia drugiego (np. obliczając w tym celu hesjan) należą: (zaznacz wszystkie prawidłowe odpowiedzi)",
+[
+        "metoda trust-region (obszaru wiarygodności)",
+        "metoda Newtona"
+      ],
+"metoda najszybszego spadku",
+"metoda gradientu sprzężonego",
+"metoda minimalizacji wzdłuż współrzędnych (Gaussa-Seidela)",
+"metoda simpleksów Neldera-Mead'a",
+"kolos II 2022 B"
+    ],
+    [
+"Należy wskazać te funkcje aproksymujące, dla których liczba rozwiązań optymalnych (wektora parametrów minimalizujących błąd) jest nieskończona:",
+[
+        "f(x; a₁, b₁, b₂) = (1 + a₁x) / (b₁ + b₂x)",
+        "f(x; a₁, b₁, b₂) = a₁ / (b₁x + b₂)",
+        "f(x; a₁, a₂, a₃) = a₁ · e^(a₂x + a₃)"
+      ],
+"f(x; a₁, a₂, a₃, a₄) = e^(a₁x + a₂) + a₃x + a₄",
+"kolos II 2022 B"
+    ],
+    [
+"Należy zaznaczyć zdania prawdziwe (wartości szczególne, rozkład SVD i wartości własne):",
+"Rozkład SVD macierzy A można wyznaczyć stosując algorytmy wyznaczania wartości i wektorów własnych macierzy AAᵀ i AᵀA.",
+"Istnieją algorytmy wyznaczania dokładnych (pomijając błędy numeryczne) wartości szczególnych macierzy Aₙₓₙ (dla dowolnego naturalnego n) w skończonej liczbie kroków.",
+"Rozkład SVD macierzy Aₘₓₙ można wyznaczyć rozwiązując układ m równań liniowych z n niewiadomymi.",
+"Każda rzeczywista, symetryczna macierz Aₙₓₙ ma n nieujemnych wartości własnych.",
+"kolos II 2022 B"
+    ],
+    [
+"W każdej iteracji metod optymalizacji jest etap wyboru kierunku szukania minimum i długości kroku. Kolejność tych etapów: najpierw decyzja o długości kroku, a później o kierunku poszukiwania jest cechą metody:",
+"trust-region (obszaru wiarygodności).",
+"Newtona.",
+"gradientu sprzężonego.",
+"najszybszego spadku.",
+"kolos II 2022 B"
+    ],
+    [
+"Czy wśród danych dla interpolacji funkcją f(x) lub aproksymacji funkcją F(x) może być kilka punktów o tej samej wartości współrzędnej niezależnej x?",
+"Może, ale tylko w przypadku aproksymacji",
+"Może – w przypadku interpolacji oraz aproksymacji",
+"Nie może – ani w przypadku interpolacji, ani aproksymacji",
+"Może, ale tylko w przypadku interpolacji",
+"kolos II 2022 B"
+    ],
+    [
+"Kwadratury złożone:",
+"w stosunku do kwadratur prostych – umożliwiają zmniejszenie błędu przybliżenia, ale zwiększają koszt obliczeniowy.",
+"w stosunku do kwadratur prostych – zmniejszają koszt obliczeniowy bez powiększania błędu przybliżenia.",
+"wymagają użycia bardziej złożonego wzoru niż ważona suma wartości funkcji podcałkowej.",
+"są złożeniem różnych kwadratur w różnych podprzedziałach przedziału całkowania.",
+"kolos II 2022 B"
+    ],
+    [
+"Jeżeli znamy wartości funkcji podcałkowej obliczone w 3 punktach f(x₀ − h), f(x₀), f(x₀ + h), to dla małej wartości h przybliżoną wartość całki w przedziale [x₀ − h, x₀ + h] obliczymy:",
+"z najmniejszym błędem – metodą Simpsona",
+"z najmniejszym błędem – złożoną metodą trapezów",
+"z najmniejszym błędem – złożoną metodą prostokątów wstecz",
+"z najmniejszym błędem – złożoną metodą prostokątów w przód",
+"kolos II 2022 B"
+    ],
+    [
+"Sposobem na zminimalizowanie efektu Rungego w interpolacji danych postaci (xᵢ, yᵢ) jest:",
+"Ustawienie węzłów interpolacji tak, aby współrzędne xᵢ były zerami wielomianu Czebyszewa.",
+"Zwiększenie liczby węzłów (punktów danych).",
+"Zastosowanie wielomianu interpolacyjnego Lagrange'a.",
+"Ustawienie węzłów interpolacji tak, aby były rozmieszczone równomiernie w przedziale interpolacji.",
+"kolos II 2022 B"
+    ],
+    [
+"Należy wskazać zdania prawdziwe (aproksymacja nieparametryczna):",
+"Rozwiązanie zadania aproksymacji nieparametrycznej polega na znalezieniu wartości funkcji aproksymującej f(x̄) na podstawie danych wartości funkcji aproksymowanej tylko w kilku punktach (xᵢ, yᵢ) w sąsiedztwie zadanej wartości x̄.",
+"W aproksymacji nieparametrycznej są stosowane algorytmy aproksymacji nieliniowej.",
+"Rozwiązanie zadania aproksymacji nieparametrycznej polega na znalezieniu funkcji aproksymującej na podstawie wszystkich danych wartości funkcji aproksymowanej, a następnie obliczeniu jej wartości dla zadanej wartości.",
+"Jednym z etapów aproksymacji nieparametrycznej jest parametryczna aproksymacja liniowa z małą liczbą danych i parametrów.",
+"kolos II 2022 B"
+    ],
+    [
+"Jeżeli funkcja, której minimum należy znaleźć, jest „funkcją kwadratową”, a dokładniej – ma postać formy kwadratowej F(x) = xᵀAx + bx + c, x ∈ ℝⁿ i macierz A jest dowolną macierzą dodatnio określoną, czyli funkcja jest wypukła, to liczba koniecznych iteracji metody gradientu sprzężonego jest:",
+"równa n",
+"większa od n",
+"większa od 1 i mniejsza od n",
+"1",
+"kolos II 2022 B"
+    ],
+    [
+"W przypadku aproksymacji nieliniowej algorytm wyznaczania wartości parametrów funkcji aproksymującej wymaga wcześniejszego wyboru: (zaznacz wszystkie prawidłowe)",
+[
+        "Punktu startowego (początkowych wartości parametrów funkcji aproksymującej).",
+        "Klasy funkcji aproksymującej.",
+        "Miary błędu aproksymacji.",
+        "Liczby parametrów funkcji aproksymującej."
+      ],
+"kolos II 2022 B"
+    ],
+    [
+"Które z poniższych funkcji nie mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej. Zaznacz wszystkie poprawne odpowiedzi:",
+[
+        "f(x) = ∑_{n=0}^{N} aₙ(e^(aₙx) + cos(nx))",
+        "f(x) = ∑_{n=0}^{N} (sin(aₙ)xⁿ + cos(aₙ)xⁿ)",
+        "f(x) = a₀a₁x + a₁a₂x + a₂a₃x + … + aₙ₋₁aₙx"
+      ],
+"f(x) = ∑_{n=0}^{N} aₙ sin(nx)",
+"f(x) = a₀ + a₁x + a₂x² + … + aₙxⁿ",
+"f(x) = ∑_{n=0}^{N} aₙ(sin(nx) + cos(nx))",
+"kolos II 2022 B"
+    ],
+    [
+"Metoda wyznaczania wartości własnych z rozkładem QR macierzy. Należy zaznaczyć zdanie prawdziwe:",
+"Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = R·Q.",
+"W każdej iteracji algorytmu QR jest obliczona jedna wartość własna macierzy i odpowiadający jej wektor własny, dlatego liczba iteracji jest równa rzędowi macierzy A.",
+"Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = Q·R.",
+"Metoda ta pozwala obliczyć tylko jedną wartość własną (tę o maksymalnym module).",
+"kolos II 2022 B"
+    ],
+    [
+"Zadanie znalezienia punktu, w którym funkcja ma minimum jest sprowadzane do zadania znalezienia punktu, w którym wszystkie pochodne cząstkowe funkcji względem jej zmiennych są równe zeru:",
+"w metodach pośrednich.",
+"nie dotyczy metod bezpośrednich ani pośrednich.",
+"w metodach zarówno pośrednich jak i bezpośrednich.",
+"w metodach bezpośrednich.",
+"kolos II 2022 A"
+    ],
+    [
+"Należy zaznaczyć wszystkie prawdziwe zdania na temat aproksymacji:",
+[
+        "Jeżeli miarą jakości aproksymacji jest ∑ᵢ(yᵢ − f(xᵢ))² oraz zależność funkcji aproksymującej od p parametrów jest liniowa, a od q parametrów – nieliniowa, to algorytm szukania optymalnych wartości parametrów można zbudować z algorytmu szukania minimum funkcji nieliniowej w przestrzeni tylko q wymiarowej z obliczaniem wartości p parametrów z układu p równań liniowych.",
+        "Jeżeli miarą jakości aproksymacji nieliniowej jest ∑ᵢ|yᵢ − f(xᵢ)|, to algorytmem szukania optymalnych wartości parametrów a funkcji aproksymującej f(x;a) nie powinien być algorytm gradientowy."
+      ],
+"Jeżeli miarą jakości aproksymacji jest ∑ᵢ(yᵢ − f(xᵢ))² oraz zależność od p jest liniowa, a od q nieliniowa, to wymaga to algorytmu w przestrzeni co najmniej p+q wymiarowej.",
+"W każdym przypadku aproksymacji liniowej liczba argumentów funkcji aproksymującej musi być równa liczbie danych.",
+"kolos II 2022 A"
+    ],
+    [
+"Każda macierz A ∈ ℝ^{m×n} ma wartości szczególne σᵢ, i = 1, 2, …, r takie, że:",
+"σᵢ ≥ 0, r = min{m, n}",
+"σᵢ ≤ 0, r = min{m, n}",
+"σᵢ > 0, r ≤ min{m, n}",
+"σᵢ > 0, r = max{m, n}",
+"kolos II 2022 A"
+    ],
+    [
+"Dodanie jednego parametru do funkcji aproksymującej (jej dotychczasowego zbioru parametrów) spowoduje:",
+"nie zwiększy błędu aproksymacji",
+"nie wpłynie na wielkość błędu aproksymacji",
+"zwiększenie błędu aproksymacji",
+"zwiększenie lub zmniejszenie błędu aproksymacji",
+"kolos II 2022 A"
+    ],
+    [
+"Dysponujemy zbiorem n punktów danych. Wskaż poprawne sformułowanie:",
+"Interpolacja tych danych za pomocą wielomianu interpolacyjnego Lagrange'a i wielomianu interpolacyjnego tego samego stopnia z bazy standardowej przestrzeni wielomianów da ten sam wynik.",
+"Interpolacja za pomocą wielomianu Lagrange'a i z bazy standardowej da różne wyniki; wielomian z bazy standardowej będzie dokładniejszy.",
+"Wielomian interpolacyjny Lagrange'a i wielomian tego samego stopnia z bazy standardowej będą takie same i różne od wielomianu interpolacyjnego Newtona.",
+"Interpolacja za pomocą wielomianu Lagrange'a i z bazy standardowej da różne wyniki; wielomian Lagrange'a będzie dokładniejszy.",
+"kolos II 2022 A"
+    ],
+    [
+"Wybierz prawidłowe stwierdzenie (kwadratury):",
+"Kwadratury pozwalają przybliżać wartości całek oznaczonych",
+"Kwadratury pozwalają przybliżać wartości całek oznaczonych i nieoznaczonych",
+"Kwadratury pozwalają przybliżać wartości całek nieoznaczonych",
+"Kwadratury pozwalają przybliżać wartości całek oznaczonych, nieoznaczonych i krzywoliniowych",
+"kolos II 2022 A"
+    ],
+    [
+"Metodą optymalizacji stosowaną w rozwiązywaniu problemów „zaszumionych” (ang. noisy) jest:",
+"simpleksu Neldera-Meada.",
+"trust-region (ograniczonej wiarygodności).",
+"Newtona.",
+"najszybszego spadku.",
+"kolos II 2022 A"
+    ],
+    [
+"Algorytmy numerycznego obliczania całki. Należy wskazać zdanie fałszywe:",
+"Algorytmy adaptacyjne wymagają podania jako dane wejściowe (oprócz funkcji podcałkowej i granic przedziału całkowania) liczby podprzedziałów albo ich długości.",
+"Algorytmy adaptacyjne wymagają podania jako dane wejściowe wartości maksymalnego dopuszczalnego błędu przybliżenia.",
+"Algorytmy adaptacyjne muszą zawierać metodę szacowania błędu kwadratury.",
+"Algorytmy adaptacyjne skracają długości podprzedziałów aż do zmniejszenia oszacowanego błędu do wymaganego poziomu.",
+"kolos II 2022 A"
+    ],
+    [
+"Należy zaznaczyć zdanie odnoszące się do metody potęgowej dla zagadnienia własnego macierzy A, które nie jest prawdziwe:",
+"Metoda potęgowa jest zbieżna dla każdej macierzy rzeczywistej.",
+"Wartość własna, która jest granicą ciągu iteracyjnego metody potęgowej, jest tą wartością własną, której moduł jest największy.",
+"Podstawowymi etapami każdej iteracji (poza sprawdzeniem kryterium stopu) jest mnożenie przez macierz A wektora wyznaczonego w poprzedniej iteracji oraz normalizacja wyniku.",
+"Granicami ciągów iteracyjnych metody potęgowej jest wartość własna i wektor własny macierzy.",
+"kolos II 2022 A"
+    ],
+    [
+"Które z poniższych funkcji mogą być funkcjami aproksymującymi w problemie aproksymacji liniowej. Zaznacz wszystkie poprawne odpowiedzi:",
+[
+        "f(x) = ∑_{n=0}^{N} aₙ (e^(-nx) / x²)",
+        "f(x) = ax + b",
+        "f(x) = a₀ + a₁x + a₂x² + … + aₙxⁿ"
+      ],
+"f(x) = a₀a₁x + a₁a₂x + a₂a₃x + … + aₙ₋₁aₙx",
+"f(x) = ∏_{n=0}^{N} Δₙx + aₙ, N > 0",
+"f(x) = a₀a₁x + a₁a₂x² + a₂a₃x³ + … + aₙ₋₁aₙxⁿ",
+"kolos II 2022 A"
+    ],
+    [
+"Jeżeli funkcja, której minimum należy znaleźć, jest „funkcją kwadratową”, a dokładniej ma postać formy kwadratowej F(x) = xᵀAx + bᵀx + c, x ∈ ℝⁿ i macierz A jest dowolną macierzą dodatnio określoną, czyli funkcja jest wypukła, to liczba koniecznych iteracji metody Newtona jest:",
+"równa 1",
+"większa od n",
+"większa od 1 i mniejsza od n",
+"równa n",
+"kolos II 2022 A"
+    ],
+    [
+"Efekt Rungego to:",
+"Pogorszenie jakości interpolacji wielomianowej wraz ze wzrostem liczby węzłów",
+"Pogorszenie jakości interpolacji wielomianowej wraz ze spadkiem liczby węzłów",
+"Zjawisko związane z działaniem metody Rungego-Kutty czwartego rzędu (ode45)",
+"Poprawa jakości interpolacji będąca efektem większej liczby węzłów",
+"kolos II 2022 A"
+    ],
+    [
+"W przypadku aproksymacji liniowej algorytm wyznaczania wartości parametrów funkcji aproksymującej wymaga wcześniejszego wyboru: (zaznacz wszystkie prawidłowe)",
+[
+        "Liczby parametrów funkcji aproksymującej.",
+        "Klasy funkcji aproksymującej."
+      ],
+"Punktu startowego (początkowych wartości parametrów funkcji aproksymującej).",
+"Liczby iteracji algorytmu.",
+"kolos II 2022 A"
+    ],
+    [
+"Metoda Δ² Aitkena: (zaznacz wszystkie prawdziwe)",
+[
+        "może wykorzystać (jako dane wejściowe) ciąg iteracyjny zbieżny liniowo, ale o stałej zbieżności > 1.",
+        "wymaga obliczenia ciągu przybliżeń rozwiązania, który jest zbieżny liniowo."
+      ],
+"generuje ciąg (przybliżeń rozwiązania), którego wykładnik zbieżności jest równy 2.",
+"zwiększa dwukrotnie stałą zbieżności ciągu przybliżeń.",
+"kolos I 2022"
+    ],
+    [
+"Która z niżej wymienionych metod ma w ogólnym przypadku najniższy współczynnik zbieżności (jest najwolniej zbieżna)?",
+"Metoda bisekcji",
+"Metoda Brenta-Dekkera",
+"Metoda Newtona (Newtona-Raphsona)",
+"Metoda siecznych",
+"kolos I 2022"
+    ],
+    [
+"Metoda rozwiązywania układu równań liniowych z rozkładem macierzy współczynników A na iloczyn macierzy QR wymaga wykonania (po obliczeniu macierzy Q i R):",
+"najpierw mnożenia Qᵀb (w teście Qᵀx), a następnie podstawiania wstecz.",
+"najpierw etapu podstawiania wstecz, a następnie mnożenia przez Qᵀ.",
+"etapu podstawiania wstecz i etapu podstawiania w przód – w dowolnej kolejności.",
+"jednego etapu podstawiania – albo wstecz albo w przód.",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd względny aproksymacji x = 9,4 za pomocą x′ = 8,9. Wynik podaj w postaci liczby z przedziału [0,1].",
+"0,053",
+"0,5",
+"0,0053",
+"0,1",
+"kolos I 2022"
+    ],
+    [
+"Zadanie, w którym niewielka zmiana danych wejściowych powoduje dużą zmianę rozwiązania nazywamy zadaniem/problemem źle uwarunkowanym. Przykładem takiego problemu jest poszukiwanie zer wielomianu Wilkinsona.",
+"Prawda",
+"Fałsz",
+"Dotyczy tylko układów równań liniowych",
+"Dotyczy tylko kwadratur",
+"kolos I 2022"
+    ],
+    [
+"Dla macierzy m × n wzór ||A|| = max_{i=1,...,m} ∑_{j=1}^{n} |a_{i,j}| opisuje normę:",
+"∞",
+"1",
+"2",
+"0",
+"kolos I 2022"
+    ],
+    [
+"Która z niżej wymienionych metod rozwiązywania równań nieliniowych wymaga znajomości pochodnej?",
+"Metoda Newtona (Newtona-Raphsona)",
+"Metoda Siecznych",
+"Metoda punktu stałego",
+"Metoda Bisekcji",
+"kolos I 2022"
+    ],
+    [
+"Postaci liczb w formacie zmiennoprzecinkowym (001 0000000000000 – realmin, 3ff 0000000000000 – 1, 3ff fffffffffffff – 2−ε, 400 0000000000000 – 2, 7fe fffffffffffff – realmax). L[a,b] – liczba kodów w [a,b]. Zaznacz wszystkie prawdziwe zdania:",
+[
+        "Kod liczby 8−ε w formacie zmiennoprzecinkowym: 401 fffffffffffff"
+      ],
+"L[realmin,1] = L[1,2]",
+"L[realmin,2] = L[2−ε,realmin]",
+"Kod liczby 8−ε w formacie zmiennoprzecinkowym: 402 0000000000000",
+"kolos I 2022"
+    ],
+    [
+"Norma ||·||₁ macierzy k·I, gdzie k ≠ 0, I jest macierzą jednostkową o rozmiarach n×n, jest równa:",
+"|k| (czyli k dla k > 0)",
+"n*k",
+"1",
+"kⁿ",
+"kolos I 2022"
+    ],
+    [
+"Oblicz wskaźnik/współczynnik uwarunkowania (cond(A)) poniższej macierzy. Wykorzystaj normę kolumnową (macierz 2×2: wiersze 50,0 oraz 0,40):",
+"1,25",
+"2",
+"0,8",
+"50",
+"kolos I 2022"
+    ],
+    [
+"Wzór ||A|| = √(max{σ(AᵀA)}) opisuje normę:",
+"2",
+"0",
+"1",
+"∞",
+"kolos I 2022"
+    ],
+    [
+"Niech realmax oznacza maksymalną liczbę wymierną, mniejszą od reprezentowanych przez symbol INF. Należy wskazać przedział, z którego wszystkie liczby całkowite są zapisywane w formacie zmiennoprzecinkowym bez błędu zaokrąglenia:",
+"[−2^{p+1}, 2^{p+1}] (p – liczba bitów mantysy)",
+"Każda liczba całkowita jest reprezentowana bez błędu zaokrąglenia.",
+"[0, realmax]",
+"[−2^{c+1}, 2^{c+1}] (c – liczba bitów cechy)",
+"[−realmax, realmax]",
+"kolos I 2022"
+    ],
+    [
+"Wektor x = [−1, √2/2, 1/4]ᵀ jest wektorem jednostkowym gdy przyjmiemy normę:",
+"||·||∞",
+"Dla każdej z wymienionych norm nie jest wektorem jednostkowym",
+"||·||₁",
+"||·||₂",
+"kolos I 2022"
+    ],
+    [
+"Modyfikacja metody stycznych prowadząca do metody nazywanej „Uproszczoną metodą Newtona” odróżnia się od oryginalnej metody stycznych tym, że:",
+"obliczanie wartości pochodnej f′(xᵢ) jest zastąpione przyjęciem, że f′(xᵢ) = f′(x₀).",
+"nie wymaga obliczania pochodnej funkcji.",
+"iteracje są kończone gdy funkcja pierwszy raz zmieni znak, tj. gdy f(x_{i-1})·f(xᵢ) ≤ 0",
+"w każdej iteracji wartość pochodnej funkcji jest przybliżana skończonym ilorazem różnicowym.",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd względny aproksymacji x = 5,5 za pomocą x′ = 5. Wynik podaj w postaci liczby z przedziału [0,1].",
+"0,0909",
+"0,5",
+"0,1",
+"0,05",
+"kolos I 2022"
+    ],
+    [
+"Dla macierzy m × n wzór ||A|| = max_{j=1,...,n} ∑_{i=1}^{m} |a_{i,j}| opisuje normę:",
+"1",
+"0",
+"2",
+"∞",
+"kolos I 2022"
+    ],
+    [
+"Wektor x = [−1/2, 1/4, −1/4]ᵀ jest wektorem jednostkowym gdy przyjmiemy normę:",
+"||·||₁",
+"||·||∞",
+"Dla każdej z wymienionych norm nie jest wektorem jednostkowym",
+"||·||₂",
+"kolos I 2022"
+    ],
+    [
+"Oblicz wskaźnik/współczynnik uwarunkowania (cond(A)) poniższej macierzy. Wykorzystaj normę kolumnową (macierz 2×2: wiersze −3,5, 0 oraz 0,7):",
+"2",
+"1,25",
+"0,5",
+"3,5",
+"kolos I 2022"
+    ],
+    [
+"Jak w standardowej reprezentacji zmiennoprzecinkowej wzrost wartości cechy wpływa na odległości pomiędzy kolejnymi dokładnie reprezentowanymi liczbami? (Odległość rozumianą jako bezwzględną wartość różnicy):",
+"zwiększa je",
+"zmniejsza je",
+"zwiększa dla liczb ujemnych i zmniejsza dla dodatnich",
+"zwiększa dla liczb dodatnich i zmniejsza dla ujemnych",
+"nie wpływa",
+"kolos I 2022"
+    ],
+    [
+"Za pomocą metody przekształceń elementarnych Gaussa możemy: (zaznacz wszystkie prawidłowe)",
+[
+        "Rozwiązać w skończonym czasie dowolny układ równań liniowych Ax = b z nieosobliwą macierzą kwadratową A",
+        "Znaleźć odwrotność dowolnej macierzy nieosobliwej A"
+      ],
+"Znaleźć odwrotność dowolnej macierzy osobliwej A",
+"Rozwiązać w skończonym czasie dowolny układ równań liniowych Ax = b z osobliwą macierzą A",
+"kolos I 2022"
+    ],
+    [
+"Załóżmy, że mantysa jest zapisywana w polu o długości p bitów. Wtedy maksymalny względny błąd zaokrąglenia liczby z przedziału [4, 8) wynosi:",
+"2^{−p−1}",
+"2^{−p}",
+"2^{−p+1}",
+"0.5 * 2^p",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd bezwzględny aproksymacji x = −9,6 za pomocą x′ = −9,5:",
+"0,1",
+"0,01041",
+"−0,1",
+"9,55",
+"kolos I 2022"
+    ],
+    [
+"Metodę Steffensena rozwiązywania równania nieliniowego można interpretować jako modyfikację metody siecznych lub stycznych. Modyfikacja ta prowadzi do: (zaznacz wszystkie prawdziwe opcje)",
+[
+        "zwiększenia rzędu (wykładnika) zbieżności w stosunku do rzędu metody siecznych.",
+        "zwiększenia kosztu obliczeniowego jednej iteracji – w stosunku do metody siecznych."
+      ],
+"uzyskania gwarancji zbieżności ciągu iteracyjnego.",
+"zmniejszenia kosztu obliczeniowego jednej iteracji – w stosunku do metody stycznych.",
+"kolos I 2022"
+    ],
+    [
+"Standard IEEE 754 dotyczy:",
+"reprezentacji liczb zmiennoprzecinkowych",
+"reprezentacji liczb stałoprzecinkowych",
+"realizacji operacji matematycznych w procesorze x86",
+"reprezentacji liczb typu int",
+"kolos I 2022"
+    ],
+    [
+"Macierz źle uwarunkowana to macierz o:",
+"wysokim wskaźniku uwarunkowania",
+"dużej liczbie wymiarów",
+"dużej normie",
+"kolos I 2022"
+    ],
+    [
+"Podręcznikowym przykładem macierzy źle uwarunkowanej jest: (zaznacz wszystkie poprawne)",
+[
+        "Macierz Hilberta",
+        "Macierz Vandermonde'a"
+      ],
+"Macierz Gilberta",
+"Macierz jednostkowa",
+"Macierz van der Waalsa",
+"kolos I 2022"
+    ],
+    [
+"Miejsca zerowe funkcji f(x) = tg(1−x) − x są punktami stałymi funkcji iteracji prostej Φ(x) gdy: (zaznacz wszystkie prawidłowe możliwości)",
+[
+        "Φ(x) = 2x − tg(1−x)",
+        "Φ(x) = 1 − arctg(x)",
+        "Φ(x) = tg(1−x)"
+      ],
+"Φ(x) = tg(1−x) − 2x",
+"Φ(x) = tg(1−x) + x",
+"kolos I 2022"
+    ],
+    [
+"Jeżeli w metodzie siecznych x^{(k)}, x^{(k+1)} oznaczają 2 kolejne przybliżenia wartości miejsca zerowego funkcji f(x), to dobrym kryterium stopu jest warunek:",
+"Jeżeli |x^{(k+1)} − x^{(k)}| < Abs Tol to stop (gdzie Abs Tol jest dopuszczalnym błędem bezwzględnym)",
+"x^{(k+1)} == x^{(k)} (Jeżeli zachodzi równość to stop?)",
+"Jeżeli f(x^{(k+1)}) * f(x^{(k)}) < 0 to stop",
+"Jeżeli x^{(k+1)} jest przeciwnego znaku niż x^{(k)}, to stop",
+"kolos I 2022"
+    ],
+    [
+"Jeżeli funkcją iteracji prostej Φ(x) (dla metody „Fixed point”) jest funkcja Φ(x) = 1 − arctg(x) to ... (wybierz najmocniejsze prawdziwe twierdzenie):",
+"warunek wystarczający zbieżności tej metody nie rozstrzyga o zbieżności ciągu – będzie zbieżny albo niezbieżny, w zależności od wyboru punktu startowego. Jeżeli ciąg będzie zbieżny, to zbieżność będzie liniowa.",
+"ciąg iteracyjny nie będzie zbieżny.",
+"warunek wystarczający zbieżności tej metody nie rozstrzyga o zbieżności ciągu; jeżeli ciąg będzie zbieżny, to rząd zbieżności będzie większy od 1 ale mniejszy od 2.",
+"warunek wystarczający zbieżności tej metody gwarantuje, że otrzymany ciąg iteracyjny na pewno będzie zbieżny (niezależnie od wyboru punktu startowego), rząd zbieżności = 1.",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd względny aproksymacji x = 8,7 za pomocą x′ = 8,8. Wynik podaj w postaci liczby z przedziału [0,1].",
+"0,01149",
+"0,1",
+"0,01136",
+"0,087",
+"kolos I 2022"
+    ],
+    [
+"Niech x oznacza najlepsze (możliwe w danej maszynie) przybliżenie wartości liczby π. Załóżmy, że błąd bezwzględny tego przybliżenia wynosi δ. Błąd bezwzględny wyniku operacji dzielenia x/8 jest:",
+"= δ/8",
+"= δ",
+"= 8δ",
+"> δ",
+"kolos I 2022"
+    ],
+    [
+"Które metody (spośród wymienionych w odpowiedziach) można zastosować do obliczania zer dwukrotnych funkcji (tj. takich, w których gdy f(x̄) = 0, to f′(x̄) = 0 i f″(x̄) ≠ 0)? (zaznacz wszystkie poprawne)",
+[
+        "Stycznych.",
+        "Siecznych."
+      ],
+"Bisekcji (połowienia).",
+"Reguła falsi.",
+"kolos I 2022"
+    ],
+    [
+"W reprezentacji zmiennoprzecinkowej zgodnej ze standardem IEEE754: (zaznacz wszystkie prawdziwe)",
+[
+        "występują dwa zera (dodatnie i ujemne)",
+        "maksymalny błąd względny reprezentacji liczby jest stały",
+        "można zapisać bez błędu wszystkie liczby całkowite z pewnego ograniczonego przedziału"
+      ],
+"jeden z bitów mantysy reprezentuje jej znak",
+"jeden z bitów cechy reprezentuje jej znak",
+"można zapisać bez błędu wszystkie liczby rzeczywiste",
+"można zapisać bez błędu wszystkie liczby wymierne",
+"maksymalny błąd bezwzględny reprezentacji liczby jest stały",
+"kolos I 2022"
+    ],
+    [
+"Przedstawienie macierzy A w postaci L + D + U jest:",
+"łatwe",
+"wymaga obliczeń",
+"przebiega wolniej niż rozkład algorytmem LU lub QR",
+"trudny",
+"kolos I 2022"
+    ],
+    [
+"Wiadomo, że transponowanie macierzy kwadratowej nie zmienia jej wartości własnych. Dana jest ortogonalna i ortonormalna macierz A. Ile wynosi jej współczynnik uwarunkowania?",
+"1",
+"dodatni, mniejszy od 1",
+"może być większy od 1",
+"0",
+"kolos I 2022"
+    ],
+    [
+"Iteracyjne poprawianie rozwiązania układu równań liniowych: (zaznacz wszystkie prawdziwe)",
+[
+        "jest stosowane po otrzymaniu wyniku metody bezpośredniej.",
+        "nie wymaga znajomości rozwiązania dokładnego."
+      ],
+"jest stosowane jako dodatkowa iteracja w metodach iteracyjnych.",
+"jest stosowane po etapie triangularyzacji, a przed etapem podstawiania wstecznego.",
+"wymaga wykonania (w każdej iteracji poprawiania) etapu triangularyzacji macierzy współczynników układu równań.",
+"kolos I 2022"
+    ],
+    [
+"Jak nazywa się błąd powstający na skutek przybliżenia sumy szeregu nieskończonego sumą skończoną?",
+"Błąd obcięcia",
+"Błąd niedomiaru",
+"Błąd zaokrąglenia",
+"Błąd niedoszacowania",
+"kolos I 2022"
+    ],
+    [
+"Niech x₁ będzie liczbą różnych liczb rzeczywistych z przedziału (1,2] reprezentowanych w formacie zmiennoprzecinkowym dokładnie (tj. z zerowym błędem zaokrąglenia), a x₂ analogiczną liczbą liczb dokładnych z przedziału (2,4].",
+"x₁ = x₂ = 2^p gdzie p jest liczbą bitów w polu mantysy",
+"x₂ = 2x₁",
+"x₁ > x₂",
+"x₁ = x₂ = 2^{p+1} gdzie p jest liczbą bitów w polu mantysy",
+"x₁ = x₂ = 2^{p−1} gdzie p jest liczbą bitów w polu mantysy",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd względny aproksymacji x = 7,7 za pomocą x′ = 6,93. Wynik podaj w postaci liczby z przedziału [0,1].",
+"0,1",
+"0,77",
+"0,111",
+"0,077",
+"kolos I 2022"
+    ],
+    [
+"Klasyczna metoda Grama-Schmidta: (zaznacz wszystkie prawdziwe)",
+[
+        "Liczba iteracji algorytmu jest równa liczbie kolumn macierzy A.",
+        "Metoda ta prowadzi do przedstawienia macierzy w postaci iloczynu macierzy ortogonalnej i macierzy trójkątnej."
+      ],
+"Liczba iteracji algorytmu nie zależy od rozmiaru macierzy.",
+"Klasyczny algorytm jest stabilny numerycznie.",
+"kolos I 2022"
+    ],
+    [
+"Wektor x = [0, 1, 0]ᵀ nie jest wektorem jednostkowym gdy przyjmiemy normę:",
+"Dla każdej z wymienionych norm jest wektorem jednostkowym",
+"||·||₁",
+"||·||₂",
+"||·||∞",
+"kolos I 2022"
+    ],
+    [
+"Oblicz wskaźnik/współczynnik uwarunkowania (cond(A)) poniższej macierzy. Wykorzystaj normę kolumnową (macierz 2×2: wiersze 1,0 oraz 0,2):",
+"2",
+"1",
+"0,5",
+"4",
+"kolos I 2022"
+    ],
+    [
+"Która/e metoda/y (spośród wymienionych w odpowiedziach) wyznaczają w każdej iteracji przedział, w którym istnieje co najmniej jedno miejsce zerowe? (zaznacz wszystkie poprawne)",
+[
+        "reguła falsi",
+        "bisekcji"
+      ],
+"stycznych",
+"siecznych",
+"kolos I 2022"
+    ],
+    [
+"Metoda bisekcji. Niech aₙ, bₙ (aₙ < bₙ) oznaczają granice przedziału w n-tej iteracji, xₙ środek przedziału w n-tej iteracji, x̄ szukane miejsce zerowe, Δₙ = |xₙ − x̄|. Należy zaznaczyć wszystkie prawidłowe odpowiedzi:",
+[
+        "Δ₀ < (b₀ − a₀)/2",
+        "Δₙ < 2^{−n−1}(bₙ − aₙ)"
+      ],
+"Δₙ < 2^{−n−1}(aₙ + bₙ)",
+"Δₙ < (bₙ + aₙ)/(n + 1)",
+"kolos I 2022"
+    ],
+    [
+"Rozwiązanie którego układu równań liniowych Ax = b sprowadza się do wykonania tylko algorytmu podstawiania wstecz? Gdy A jest macierzą:",
+"trójkątną",
+"ortogonalną",
+"pełną (każdy element macierzy jest różny od 0)",
+"pełną (każdy element macierzy jest różny od 0) ale przekątniowo dominującą",
+"kolos I 2022"
+    ],
+    [
+"Jeżeli funkcją iteracji prostej Φ(x) (dla metody „Fixed point”) jest funkcja Φ(x) = 2 − e^x, to ... (wybierz najmocniejsze prawdziwe twierdzenie):",
+"wiedząc, że punkt stały tej funkcji jest > 0, można znaleźć punkt startowy, dla którego warunek wystarczający zbieżności ciągu jest spełniony.",
+"warunek wystarczający zbieżności tej metody nie rozstrzyga o zbieżności ciągu. Jeżeli ciąg będzie zbieżny, to zbieżność będzie liniowa.",
+"warunek wystarczający zbieżności tej metody gwarantuje, że otrzymany ciąg iteracyjny na pewno będzie zbieżny (niezależnie od wyboru punktu startowego), rząd zbieżności = 1.",
+"warunek wystarczający zbieżności tej metody nie rozstrzyga o zbieżności ciągu. Jeżeli ciąg będzie zbieżny, to rząd zbieżności będzie większy od 1 ale mniejszy od 2.",
+"kolos I 2022"
+    ],
+    [
+"Oblicz błąd względny aproksymacji x = −8,4 za pomocą x′ = −9. Wynik podaj w postaci liczby z przedziału [0,1].",
+"0,071",
+"0,6",
+"0,067",
+"0,084",
+"kolos I 2022"
+    ],
+    [
+"Metody iteracyjne rozwiązywania układu równań liniowych Ax = b: (zaznacz wszystkie prawdziwe)",
+[
+        "Jeżeli dla danego układu równań liniowych metoda Jacobiego jest zbieżna, to metoda Gaussa-Seidela też jest zbieżna.",
+        "Wartości elementów wektora b nie mają wpływu na to, czy ciąg iteracyjny będzie / nie będzie zbieżny."
+      ],
+"Dla każdej wartości współczynnika relaksacji ω metoda relaksacyjna jest szybciej zbieżna niż metoda Jacobiego.",
+"Punktem startowym nie może być wektor zerowy (wszystkie elementy wektora równe zeru).",
+"O tym, czy ciąg iteracyjny będzie / nie będzie zbieżny decyduje wybór punktu startowego.",
+"kolos I 2022"
+    ],
+    [
+"Rozwiązanie którego układu równań liniowych Ax = b wymaga wykonania najmniejszej liczby operacji arytmetycznych? Gdy A jest macierzą:",
+"diagonalną",
+"trójkątną",
+"pełną (każdy element macierzy jest różny od 0)",
+"ortogonalną",
+"kolos I 2022"
+    ],
+    [
+"Niech x oznacza najlepsze (możliwe w danej maszynie) przybliżenie wartości liczby niewymiernej np. π. Załóżmy, że błąd względny tego przybliżenia wynosi δ. Błąd względny wyniku operacji mnożenia 8*x jest:",
+"= δ",
+"= 8*δ",
+"> δ",
+"= δ/8",
+"kolos I 2022"
+    ],
+    [
+"W których metodach (spośród wymienionych w odpowiedziach) wyznaczenie kolejnego przybliżenia x^{(k+1)} miejsca zerowego (czyli wykonanie k+1. kroku) może okazać się niemożliwe (nawet przy spełnieniu warunków na punkty startowe i ciągłości/różniczkowalności na (−∞, +∞))?",
+"tylko w siecznych i stycznych",
+"tylko w siecznych i regule falsi",
+"tylko w stycznych i regule falsi",
+"tylko w stycznych",
+"kolos I 2022"
+    ],
+    [
+"Załóżmy, że mantysa jest zapisywana w polu o długości p bitów. Wtedy maksymalny bezwzględny błąd zaokrąglenia liczby z przedziału [4,8) wynosi:",
+"2^{−p+1}",
+"2^{−p}",
+"0.5*2^p",
+"2^{−p−1}",
+"kolos I 2022"
+    ],
+    [
+"Należy zaznaczyć wszystkie zdania prawdziwe (skalowanie i wyważanie macierzy):",
+[
+        "Spośród wszystkich macierzy powstających z danej macierzy A przez skalowanie wierszami, macierz wyważona wierszami ma najmniejszy wskaźnik uwarunkowania w normie ||·||∞.",
+        "Zmniejszenie wartości wskaźnika uwarunkowania macierzy poprzez odpowiednie skalowanie prowadzi do zmniejszenia górnego oszacowania błędu numerycznego rozwiązania układu równań liniowych z tą macierzą.",
+        "W macierzy wyważonej wierszami sumy modułów elementów każdego wiersza są równe sobie."
+      ],
+"Zmniejszenie wartości wskaźnika uwarunkowania macierzy poprzez odpowiednie skalowanie prowadzi do zmniejszenia błędu numerycznego rozwiązania układu równań liniowych z tą macierzą.",
+"W macierzy wyważonej wierszami sumy elementów każdego wiersza są równe sobie.",
+"kolos I 2022"
+    ],
+    [
+"Wektor x = [−1/2, √2/2, −1/2]ᵀ jest wektorem jednostkowym gdy przyjmiemy normę:",
+"||·||₂",
+"||·||₁",
+"||·||∞",
+"Dla każdej z wymienionych norm nie jest wektorem jednostkowym",
+"kolos I 2022"
+    ]
+  ]
 };
