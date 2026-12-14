@@ -2086,36 +2086,6 @@ const BANK = {
       "kolos 2023 B"
     ],
     [
-      "Jednym z wektorów własnych macierzy A = [[2, 0, 0], [0, 0, −4], [0, −1, 0]] jest wektor [1, 0, 0]ᵀ. Wartość własna odpowiadająca temu wektorowi jest równa:",
-      "2",
-      "−1",
-      "0",
-      "Żadna spośród wymienionych.",
-      "kolos 25/26"
-    ],
-    [
-      "Zaznacz prawidłowe wnioski z twierdzenia Gerszgorina (wybierz wszystkie poprawne):",
-      [
-        "Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im macierz jest mocniej zdominowana przekątniowo.",
-        "Wartości własne macierzy diagonalnej są równe elementom leżącym na głównej przekątnej.",
-        "Dla |λ₁| > |λ₂| > |λ₃| informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma) obliczenie λ₂ odwrotną metodą potęgową."
-      ],
-      "Błąd przybliżenia położenia wartości własnych jest tym mniejszy, im moduł jednej wartości własnej mocniej dominuje nad pozostałymi.",
-      "",
-      "kolos 25/26, kolos 2024"
-    ],
-    [
-      "W którym algorytmie iteracyjnym wszystkie iteracje są wykonywane z tą samą macierzą A o tych samych elementach (w postaci jednej macierzy lub iloczynu/sumy kilku macierzy)? Wybierz wszystkie poprawne:",
-      [
-        "Iteracyjne metody rozwiązywania układów równań liniowych, np. relaksacyjne",
-        "Algorytm iteracyjnego poprawiania rozwiązania układu równań liniowych.",
-        "Metoda potęgowa."
-      ],
-      "Algorytm QR dla wartości własnych.",
-      "",
-      "kolos 25/26"
-    ],
-    [
       "W których problemach numerycznych pojawiają się iloczyny zewnętrzne (diadyczne) wektorów? Wybierz wszystkie poprawne:",
       [
         "Aproksymacja macierzy (redukcja wymiarowości) — macierz A = UΣVᵀ jest sumą iloczynów diadycznych wektorów σᵢuᵢvᵢᵀ.",
@@ -2126,79 +2096,178 @@ const BANK = {
       "kolos 25/26"
     ],
     [
-      "Macierz A₅ₓ₅ ma wartości własne: λ₁ = 10, λ₂ = 5, λ₃ = 2, λ₄ = 0,5, λ₅ = 0,1. Stosujemy odwrotną metodę potęgową z przesunięciem widma q = 1. Wybierz poprawną odpowiedź:",
-      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba −2 (dla macierzy (A − qI)⁻¹). Obliczona wartość własna macierzy A to λ₄.",
-      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₅ = 0,1 i liczba 10. Obliczona wartość własna to λ₅.",
-      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₃ = 2 i liczba 2. Obliczona wartość własna to λ₃.",
-      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba 0,5. Obliczona wartość własna to λ₂.",
-      "kolos 25/26"
-    ],
-    [
-      "Zaznacz prawdziwe zdania o metodzie potęgowej i odwrotnej potęgowej dla zagadnienia własnego (wybierz wszystkie poprawne):",
+      "W rozkładzie macierzy według wartości własnych A = PΛP⁻¹ (zaznacz wszystkie poprawne):",
       [
-        "Zbieżność odwrotnej metody potęgowej można przyspieszyć stosując odpowiednie przesunięcie widma.",
-        "Metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej (o ile macierz ta ma dominującą wartość własną)."
+        "P to macierz przejścia, której kolumnami są wektory własne macierzy A.",
+        "Λ to macierz diagonalna zawierająca na przekątnej wartości własne A."
       ],
-      "Odwrotna metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej.",
-      "Wartość własną dowolnej macierzy A można wyznaczyć dokładnie w n krokach metody potęgowej.",
-      "kolos 25/26"
-    ],
-    [
-      "Porównaj algorytm QR dla zagadnienia własnego z podstawową metodą potęgową (dla symetrycznej macierzy A spełniającej warunki zbieżności obu metod). Wybierz wszystkie poprawne:",
-      [
-        "W każdej iteracji algorytmu QR elementy macierzy Aₖ zmieniają się, ale wszystkie macierze w kolejnych iteracjach są do siebie podobne (mają te same wartości własne).",
-        "W każdej iteracji podstawowej metody potęgowej wykonywane jest mnożenie zmieniającego się wektora przez tę samą macierz A.",
-        "Wynikiem mnożenia wektora przez macierz w ostatniej iteracji metody potęgowej jest przybliżenie nieunormowanego wektora własnego, a jego długość jest przybliżeniem wartości własnej."
-      ],
-      "Wynikiem rozkładu QR w ostatniej iteracji są Qₖ i Rₖ: macierz Rₖ zawiera przybliżenia wartości własnych, a kolumny Qₖ wektorów własnych.",
+      "P to macierz ortogonalna zawierająca wartości szczególne macierzy A.",
+      "Λ to macierz trójkątna górna z elementami wyznaczonymi metodą eliminacji Gaussa.",
       "",
-      "kolos 25/26"
+      "wykład 6"
     ],
     [
-      "Który algorytm wykonywany na liczbach dokładnych (bez błędów numerycznych) wymaga wykonania nieskończenie wielu iteracji, aby otrzymać wynik dokładny? Wybierz wszystkie poprawne:",
+      "Jak wygląda rozkład macierzy A według wartości własnych?",
+      "A = PΛP⁻¹",
+      "A = UΣVᵀ",
+      "A = QR",
+      "A = PΛPᵀ",
+      "wykład 6"
+    ],
+    [
+      "Jak wygląda potęgowanie macierzy Aⁿ z wykorzystaniem rozkładu macierzy według wartości własnych?",
+      "Aⁿ = PΛⁿP⁻¹",
+      "Aⁿ = PⁿΛP⁻ⁿ",
+      "Aⁿ = PΛP⁻ⁿ",
+      "Aⁿ = P⁻¹ΛⁿP",
+      "wykład 6"
+    ],
+    [
+      "Jak wygląda odwrotność macierzy A⁻¹ z wykorzystaniem rozkładu macierzy według wartości własnych?",
+      "A⁻¹ = PΛ⁻¹P⁻¹",
+      "A⁻¹ = P⁻¹Λ⁻¹P",
+      "A⁻¹ = PΛ⁻¹Pᵀ",
+      "A⁻¹ = P⁻¹ΛP",
+      "wykład 6"
+    ],
+    [
+      "Co to jest rozkład Jordana?",
+      "Uogólnienie rozkładu według wartości własnych na wszystkie macierze kwadratowe.",
+      "Szczególny przypadek rozkładu SVD dla macierzy prostokątnych.",
+      "Rozkład macierzy symetrycznej na iloczyn macierzy ortogonalnej i trójkątnej.",
+      "Rozkład macierzy dodatnio określonej na iloczyn LLᵀ.",
+      "wykład 6"
+    ],
+    [
+      "Co to jest rozkład spektralny? (zaznacz wszystkie poprawne)",
       [
-        "Metoda potęgowa obliczania wartości i wektorów własnych.",
-        "Metody nadrelaksacyjne (np. Younga) rozwiązywania układów równań liniowych.",
-        "Algorytm QR dla wartości i wektorów własnych."
+        "Szczególny przypadek rozkładu według wartości własnych występujący dla macierzy symetrycznych.",
+        "Rozkład postaci A = QΛQᵀ."
       ],
-      "Rozkład LU macierzy.",
+      "Rozkład dowolnej macierzy prostokątnej na iloczyn trzech macierzy A = UΣVᵀ.",
+      "Rozkład występujący wyłącznie dla macierzy osobliwych.",
       "",
-      "kolos 25/26"
+      "wykład 6"
     ],
     [
-      "Dla jakich macierzy mówimy o wartościach i wektorach własnych?",
-      "Tylko dla macierzy kwadratowych.",
-      "Tylko dla macierzy kwadratowych symetrycznych.",
-      "Dla dowolnych macierzy m × n.",
-      "Tylko dla macierzy prostokątnych, gdzie m > n.",
-      "kartkówka 2024"
+      "Co wiemy o wektorach własnych macierzy symetrycznych?",
+      "Wektory własne macierzy symetrycznej (odpowiadające różnym wartościom własnym) są ortogonalne.",
+      "Wektory własne macierzy symetrycznej są zawsze zespolone.",
+      "Wektory własne macierzy symetrycznej mają zawsze jednakową normę równą wyznacznikowi macierzy.",
+      "Macierz symetryczna ma zawsze dokładnie jeden liniowo niezależny wektor własny.",
+      "wykład 6"
     ],
     [
-      "Zagadnienie własne. Zaznacz zdania prawdziwe (wybierz wszystkie poprawne):",
+      "Co wiemy o wartościach własnych macierzy symetrycznych?",
+      "Wartości własne macierzy symetrycznej są rzeczywiste.",
+      "Wartości własne macierzy symetrycznej są zawsze ujemne.",
+      "Wartości własne macierzy symetrycznej występują wyłącznie w parach liczb zespolonych sprzężonych.",
+      "Wartości własne macierzy symetrycznej są zawsze równe zero.",
+      "wykład 6"
+    ],
+    [
+      "Odpowiednikiem wartości własnych dla macierzy prostokątnych są wartości (zaznacz wszystkie poprawne):",
       [
-        "W każdej iteracji odwrotnej metody potęgowej konieczne jest rozwiązanie układu równań liniowych z tą samą w każdej iteracji macierzą współczynników.",
-        "Obie metody — potęgowa i algorytm QR wyznaczania wartości i wektorów własnych — są metodami iteracyjnymi typu fixed-point.",
-        "Koszt obliczeniowy jednej iteracji metody potęgowej sprowadza się do jednego mnożenia wektora przez macierz i normalizacji jednego wektora."
+        "szczególne",
+        "singularne",
+        "osobliwe"
       ],
-      "Koszt obliczeniowy jednej iteracji metody potęgowej i jednej iteracji odwrotnej metody potęgowej jest taki sam.",
+      "wyznacznikowe",
       "",
-      "kolos 2024"
+      "",
+      "wykład 6"
     ],
     [
-      "Metoda wyznaczania wartości własnych z rozkładem QR macierzy. Należy zaznaczyć zdanie prawdziwe:",
-      "Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = R * Q.",
-      "Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = Q * R.",
-      "W każdej iteracji jest obliczona jedna wartość własna, więc liczba iteracji jest równa rzędowi macierzy A.",
-      "Metoda ta pozwala obliczyć tylko jedną wartość własną (tę o maksymalnym module).",
-      "kolos 2022 B"
+      "Ponieważ macierz A w rozkładzie SVD jest prostokątna, istnieją dwa zbiory wektorów szczególnych:",
+      "wektory lewo- i prawostronne.",
+      "wektory górno- i dolnotrójkątne.",
+      "wektory wierszowe i wyznacznikowe.",
+      "wektory główne i sprzężone.",
+      "wykład 6"
     ],
     [
-      "Należy zaznaczyć zdanie odnoszące się do metody potęgowej dla zagadnienia własnego macierzy A, które NIE jest prawdziwe:",
-      "Metoda potęgowa jest zbieżna dla każdej macierzy rzeczywistej.",
-      "Wartość własna będąca granicą ciągu iteracyjnego metody potęgowej ma największy moduł.",
-      "Podstawowymi etapami każdej iteracji jest mnożenie przez macierz A wektora z poprzedniej iteracji oraz normalizacja wyniku.",
-      "Granicami ciągów iteracyjnych metody potęgowej są wartość własna i wektor własny macierzy.",
-      "kolos 2022 A"
+      "Rozkład spektralny A = UΛUᵀ istnieje tylko wtedy, gdy:",
+      "A jest symetryczna.",
+      "A jest dowolną macierzą prostokątną.",
+      "A jest macierzą trójkątną górną.",
+      "A jest macierzą osobliwą o wyznaczniku równym 0.",
+      "wykład 6"
+    ],
+    [
+      "Każdą macierz A ∈ ℝᵐˣⁿ można przedstawić w postaci iloczynu Aₘₓₙ = Uₘₓₘ Σₘₓₙ Vᵀₙₓₙ, gdzie (zaznacz wszystkie poprawne):",
+      [
+        "Kolumny U to lewostronne wektory szczególne.",
+        "Kolumny V to prawostronne wektory szczególne.",
+        "Σ to macierz przekątniowo-diagonalna zawierająca na przekątnej wartości szczególne uporządkowane malejąco."
+      ],
+      "Σ zawiera na przekątnej wartości własne macierzy A uporządkowane rosnąco.",
+      "",
+      "",
+      "wykład 6"
+    ],
+    [
+      "W macierzy Σ = diag(σ₁, σ₂, ..., σᵣ, 0, ..., 0)ₘₓₙ liczba niezerowych wartości szczególnych r jest równa:",
+      "r = rank(A) (rzędowi macierzy A)",
+      "r = m + n",
+      "r = det(A)",
+      "r = tr(A)",
+      "wykład 6"
+    ],
+    [
+      "Z równości AAᵀ = UΣ²Uᵀ wynika, że:",
+      "lewostronne wektory szczególne macierzy A są ortonormalnymi wektorami własnymi macierzy AAᵀ.",
+      "prawostronne wektory szczególne macierzy A są ortonormalnymi wektorami własnymi macierzy AAᵀ.",
+      "wartości szczególne macierzy A są równe kwadratom wartości własnych macierzy AAᵀ.",
+      "macierz U jest macierzą diagonalną.",
+      "wykład 6"
+    ],
+    [
+      "Z równości AᵀA = VΣ²Vᵀ wynika, że:",
+      "prawostronne wektory szczególne macierzy A są ortonormalnymi wektorami własnymi macierzy AᵀA.",
+      "lewostronne wektory szczególne macierzy A są ortonormalnymi wektorami własnymi macierzy AᵀA.",
+      "macierz V zawiera na przekątnej wartości szczególne macierzy A.",
+      "macierz AᵀA jest zawsze osobliwa.",
+      "wykład 6"
+    ],
+    [
+      "Niezerowe wartości szczególne macierzy A są pierwiastkami niezerowych wartości własnych:",
+      "zarówno macierzy AAᵀ, jak i AᵀA.",
+      "wyłącznie macierzy A.",
+      "wyłącznie macierzy U i V.",
+      "macierzy odwrotnej A⁻¹.",
+      "wykład 6"
+    ],
+    [
+      "Ile parametrów (stopni swobody) ma operacja obrotu ortogonalnego Vᵀ w przestrzeni ℝⁿ?",
+      "n(n − 1) / 2",
+      "n²",
+      "n",
+      "n(n + 1) / 2",
+      "wykład 6"
+    ],
+    [
+      "Ile parametrów (stopni swobody) ma operacja skalowania diagonalnego Σ w przestrzeni ℝⁿ?",
+      "n",
+      "n(n − 1) / 2",
+      "n²",
+      "2n",
+      "wykład 6"
+    ],
+    [
+      "Ile parametrów (stopni swobody) ma operacja obrotu ortogonalnego U w przestrzeni ℝⁿ?",
+      "n(n − 1) / 2",
+      "n²",
+      "n",
+      "n − 1",
+      "wykład 6"
+    ],
+    [
+      "Ile łącznie parametrów (stopni swobody) ma przekształcenie liniowe w przestrzeni ℝⁿ (suma parametrów obrotów U, Vᵀ oraz skalowania Σ)?",
+      "n²",
+      "n(n − 1) / 2",
+      "2n²",
+      "n² − n",
+      "wykład 6"
     ]
   ],
   "Optymalizacja": [
@@ -2315,6 +2384,79 @@ const BANK = {
     ]
   ],
   "mini_test": [
+[
+      "Za pomocą prostego wzoru Trapezów oblicz całkę ∫₄⁵ (1/3)x² dx w granicach a = 4, b = 5:",
+      "6,83",
+      "6,75",
+      "6,80",
+      "7,00",
+      "mini-test"
+    ],
+    [
+      "Wybierz poprawne zdania odnoszące się do zmodyfikowanego procesu ortogonalizacji Grama-Schmidta. Wybierz wszystkie poprawne:",
+      "Celem modyfikacji jest zmniejszenie błędu numerycznego wyniku ortogonalizacji.",
+      "Modyfikacja polega na rozszerzeniu zastosowania procesu dla macierzy zespolonych.",
+      "Modyfikacja polega na wstępnej permutacji kolumn macierzy (przed pierwszą iteracją procesu).",
+      "Celem modyfikacji jest zmniejszenie kosztu obliczeniowego procesu ortogonalizacji.",
+      "mini-test"
+    ],
+    [
+      "Macierze U, Σ, V rozkładu SVD macierzy (rozkładu według wartości szczególnych) są macierzami przekształceń elementarnych:",
+      "obrotów i skalowania (jednokładności).",
+      "obrotu, jednokładności (skalowania) i translacji (przesunięcia).",
+      "jednokładności (skalowania) i translacji (przesunięcia).",
+      "obrotu i translacji (przesunięcia).",
+      "mini-test"
+    ],
+    [
+      "Gdy m > n > 1, to dla dwóch niezerowych, pionowych (kolumnowych) wektorów a = [a₁, a₂, …, aₘ]ᵀ i b = [b₁, b₂, …, bₙ]ᵀ możemy obliczyć iloczyn. Wybierz wszystkie poprawne:",
+      [
+        "c = abᵀ i c jest macierzą i jej rząd jest równy 1.",
+        "c = abᵀ i c jest macierzą o wymiarach m × n."
+      ],
+      "c = aᵀb i c jest liczbą (iloczynem skalarnym).",
+      "c = ab i c jest liczbą (iloczynem skalarnym).",
+      "c = abᵀ i c jest macierzą i jej rząd jest równy min(m, n) i większy od 1.",
+      "mini-test"
+    ],
+    [
+      "Jakie czynności wykonuje się podczas wykorzystania SVD do redukcji wymiarowości danych?",
+      [
+        "Pominięcie najmniejszych wartości szczególnych.",
+        "Wykorzystanie iloczynów diadycznych do przybliżenia danych macierzą niższego rzędu.",
+        "Wybór największych wartości szczególnych i odpowiadających im wektorów osobliwych."
+      ],
+      "Minimalizacja normy Frobeniusa w celu znalezienia sigma-ciała przestrzeni ortogonalnej.",
+      "Wykorzystanie rozkładu LU w roli bazy nowej przestrzeni macierzowej.",
+      "mini-test"
+    ],
+    [
+      "Ile wynosi maksymalny błąd względny przybliżania całki z funkcji liniowej prostym wzorem trapezów?",
+      "0",
+      "1/2 (b − a), gdzie a i b to granice przedziału całkowania",
+      "1",
+      "√(b − a), gdzie a i b to granice przedziału całkowania",
+      "√(b² − a²), gdzie a i b to granice przedziału całkowania",
+      "mini-test"
+    ],
+    [
+      "W których problemach numerycznych pojawiają się iloczyny zewnętrzne (diadyczne) wektorów? Wybierz wszystkie poprawne:",
+      [
+        "Aproksymacja macierzy (redukcja wymiarowości macierzy). Macierz A = UΣVᵀ jest sumą iloczynów diadycznych wektorów σᵢuᵢvᵢᵀ.",
+        "Ortogonalizacja metodą odbić zwierciadlanych Householdera. Ortogonalna macierz Q jest sumą iloczynów diadycznych wektorów wyznaczających podprzestrzenie odbić."
+      ],
+      "Obliczanie wskaźnika uwarunkowania macierzy. Wartość wskaźnika σ jest sumą iloczynów diadycznych wektorów (kolumn) macierzy.",
+      "Aproksymacja OLS — w obliczaniu macierzy pseudoinwersji Moore'a-Penrose'a. Macierz XXᵀ jest sumą iloczynów diadycznych wektorów danych.",
+      "mini-test"
+    ],
+    [
+      "Nie znamy dokładnego rozwiązania układu równań liniowych Ax = b. Obliczone numerycznie oznaczmy symbolem x̂. Aby sprawdzić, czy błąd Δ rozwiązania jest dostatecznie mały wybieramy normę || ||₂ i:",
+      "obliczamy iloczyn b̂ = Ax̂ oraz błąd Δ = ||b̂ − b||₂.",
+      "obliczamy błąd Δ = ||x̂||₂.",
+      "rozwiązujemy drugi raz ten sam układ równań, otrzymujemy drugie rozwiązanie x̂₂ i obliczamy błąd Δ = ||x̂₂ − x̂||₂.",
+      "obliczamy błąd Δ = ||x̂ − b||₂.",
+      "mini-test"
+    ],
     [
       "Wybierz wszystkie poprawne zdania na temat metody Grama-Schmidta.",
       [
@@ -4254,6 +4396,113 @@ const BANK = {
       "nadokreślony.",
       "z prostokątną (niekwadratową) macierzą współczynników.",
       "kolos gr B 25/26"
+    ]
+  ],
+"Metody wyznaczania wartości i wektorów własnych": [
+    [
+      "Jednym z wektorów własnych macierzy A = [[2, 0, 0], [0, 0, −4], [0, −1, 0]] jest wektor [1, 0, 0]ᵀ. Wartość własna odpowiadająca temu wektorowi jest równa:",
+      "2",
+      "−1",
+      "0",
+      "Żadna spośród wymienionych.",
+      "kolos 25/26"
+    ],
+    [
+      "Zaznacz prawidłowe wnioski z twierdzenia Gerszgorina (wybierz wszystkie poprawne):",
+      [
+        "Błąd przybliżenia położenia wartości własnych na płaszczyźnie zespolonej jest tym mniejszy, im macierz jest mocniej zdominowana przekątniowo.",
+        "Wartości własne macierzy diagonalnej są równe elementom leżącym na głównej przekątnej.",
+        "Dla |λ₁| > |λ₂| > |λ₃| informacja o przybliżonym położeniu wartości własnych umożliwia (po przesunięciu widma) obliczenie λ₂ odwrotną metodą potęgową."
+      ],
+      "Błąd przybliżenia położenia wartości własnych jest tym mniejszy, im moduł jednej wartości własnej mocniej dominuje nad pozostałymi.",
+      "",
+      "kolos 25/26, kolos 2024"
+    ],
+    [
+      "W którym algorytmie iteracyjnym wszystkie iteracje są wykonywane z tą samą macierzą A o tych samych elementach (w postaci jednej macierzy lub iloczynu/sumy kilku macierzy)? Wybierz wszystkie poprawne:",
+      [
+        "Iteracyjne metody rozwiązywania układów równań liniowych, np. relaksacyjne",
+        "Algorytm iteracyjnego poprawiania rozwiązania układu równań liniowych.",
+        "Metoda potęgowa."
+      ],
+      "Algorytm QR dla wartości własnych.",
+      "",
+      "kolos 25/26"
+    ],
+    [
+      "Macierz A₅ₓ₅ ma wartości własne: λ₁ = 10, λ₂ = 5, λ₃ = 2, λ₄ = 0,5, λ₅ = 0,1. Stosujemy odwrotną metodę potęgową z przesunięciem widma q = 1. Wybierz poprawną odpowiedź:",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba −2 (dla macierzy (A − qI)⁻¹). Obliczona wartość własna macierzy A to λ₄.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₅ = 0,1 i liczba 10. Obliczona wartość własna to λ₅.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₃ = 2 i liczba 2. Obliczona wartość własna to λ₃.",
+      "Granice ciągów iteracyjnych to: wektor własny przynależny do λ₄ = 0,5 i liczba 0,5. Obliczona wartość własna to λ₂.",
+      "kolos 25/26"
+    ],
+    [
+      "Zaznacz prawdziwe zdania o metodzie potęgowej i odwrotnej potęgowej dla zagadnienia własnego (wybierz wszystkie poprawne):",
+      [
+        "Zbieżność odwrotnej metody potęgowej można przyspieszyć stosując odpowiednie przesunięcie widma.",
+        "Metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej (o ile macierz ta ma dominującą wartość własną)."
+      ],
+      "Odwrotna metoda potęgowa w wersji podstawowej jest zbieżna dla macierzy osobliwej.",
+      "Wartość własną dowolnej macierzy A można wyznaczyć dokładnie w n krokach metody potęgowej.",
+      "kolos 25/26"
+    ],
+    [
+      "Porównaj algorytm QR dla zagadnienia własnego z podstawową metodą potęgową (dla symetrycznej macierzy A spełniającej warunki zbieżności obu metod). Wybierz wszystkie poprawne:",
+      [
+        "W każdej iteracji algorytmu QR elementy macierzy Aₖ zmieniają się, ale wszystkie macierze w kolejnych iteracjach są do siebie podobne (mają te same wartości własne).",
+        "W każdej iteracji podstawowej metody potęgowej wykonywane jest mnożenie zmieniającego się wektora przez tę samą macierz A.",
+        "Wynikiem mnożenia wektora przez macierz w ostatniej iteracji metody potęgowej jest przybliżenie nieunormowanego wektora własnego, a jego długość jest przybliżeniem wartości własnej."
+      ],
+      "Wynikiem rozkładu QR w ostatniej iteracji są Qₖ i Rₖ: macierz Rₖ zawiera przybliżenia wartości własnych, a kolumny Qₖ wektorów własnych.",
+      "",
+      "kolos 25/26"
+    ],
+    [
+      "Który algorytm wykonywany na liczbach dokładnych (bez błędów numerycznych) wymaga wykonania nieskończenie wielu iteracji, aby otrzymać wynik dokładny? Wybierz wszystkie poprawne:",
+      [
+        "Metoda potęgowa obliczania wartości i wektorów własnych.",
+        "Metody nadrelaksacyjne (np. Younga) rozwiązywania układów równań liniowych.",
+        "Algorytm QR dla wartości i wektorów własnych."
+      ],
+      "Rozkład LU macierzy.",
+      "",
+      "kolos 25/26"
+    ],
+    [
+      "Dla jakich macierzy mówimy o wartościach i wektorach własnych?",
+      "Tylko dla macierzy kwadratowych.",
+      "Tylko dla macierzy kwadratowych symetrycznych.",
+      "Dla dowolnych macierzy m × n.",
+      "Tylko dla macierzy prostokątnych, gdzie m > n.",
+      "kartkówka 2024"
+    ],
+    [
+      "Zagadnienie własne. Zaznacz zdania prawdziwe (wybierz wszystkie poprawne):",
+      [
+        "W każdej iteracji odwrotnej metody potęgowej konieczne jest rozwiązanie układu równań liniowych z tą samą w każdej iteracji macierzą współczynników.",
+        "Obie metody — potęgowa i algorytm QR wyznaczania wartości i wektorów własnych — są metodami iteracyjnymi typu fixed-point.",
+        "Koszt obliczeniowy jednej iteracji metody potęgowej sprowadza się do jednego mnożenia wektora przez macierz i normalizacji jednego wektora."
+      ],
+      "Koszt obliczeniowy jednej iteracji metody potęgowej i jednej iteracji odwrotnej metody potęgowej jest taki sam.",
+      "",
+      "kolos 2024"
+    ],
+    [
+      "Metoda wyznaczania wartości własnych z rozkładem QR macierzy. Należy zaznaczyć zdanie prawdziwe:",
+      "Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = R * Q.",
+      "Pojedyncza iteracja wymaga rozkładu macierzy A na macierze Q i R, a następnie obliczenia iloczynu A = Q * R.",
+      "W każdej iteracji jest obliczona jedna wartość własna, więc liczba iteracji jest równa rzędowi macierzy A.",
+      "Metoda ta pozwala obliczyć tylko jedną wartość własną (tę o maksymalnym module).",
+      "kolos 2022 B"
+    ],
+    [
+      "Należy zaznaczyć zdanie odnoszące się do metody potęgowej dla zagadnienia własnego macierzy A, które NIE jest prawdziwe:",
+      "Metoda potęgowa jest zbieżna dla każdej macierzy rzeczywistej.",
+      "Wartość własna będąca granicą ciągu iteracyjnego metody potęgowej ma największy moduł.",
+      "Podstawowymi etapami każdej iteracji jest mnożenie przez macierz A wektora z poprzedniej iteracji oraz normalizacja wyniku.",
+      "Granicami ciągów iteracyjnych metody potęgowej są wartość własna i wektor własny macierzy.",
+      "kolos 2022 A"
     ]
   ]
 };
