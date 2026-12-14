@@ -4504,5 +4504,471 @@ const BANK = {
       "Granicami ciągów iteracyjnych metody potęgowej są wartość własna i wektor własny macierzy.",
       "kolos 2022 A"
     ]
+  ],
+"Całkowanie i różniczkowanie numeryczne": [
+    [
+      "Co to jest kwadratura numeryczna i co oznaczają symbole we wzorze Q[f] = ∑ᵢ wᵢ f(xᵢ)?",
+      "Przybliżenie całki oznaczonej jako ważona suma wartości funkcji podcałkowej f(xᵢ) w węzłach xᵢ z wagami wᵢ",
+      "Dokładny wzór na całkę nieoznaczoną funkcji f(x), gdzie wᵢ to pochodne, a xᵢ to miejsca zerowe",
+      "Aproksymacja pochodnej funkcji w punkcie xᵢ za pomocą ilorazu różnicowego o kroku wᵢ",
+      "Metoda interpolacji wielomianowej, gdzie wᵢ to współczynniki wielomianu, a xᵢ to stopnie potęg"
+    ],
+    [
+      "Podaj przykłady klasycznych kwadratur numerycznych:",
+      [
+        "Metoda prostokątów",
+        "Metoda trapezów",
+        "Kwadratura Simpsona"
+      ],
+      "Metoda eliminacji Gaussa",
+      "",
+      ""
+    ],
+    [
+      "Co oznacza symbol Pₚ (klasa wielomianów) w kontekście całkowania numerycznego?",
+      "Zbiór wszystkich wielomianów o stopniu co najwyżej p (≤ p)",
+      "Zbiór wszystkich wielomianów o stopniu dokładnie równym p",
+      "Zbiór wszystkich wielomianów o stopniu co najmniej p (≥ p)",
+      "Zbiór funkcji ciągłych posiadających p-tą pochodną na przedziale [a, b]"
+    ],
+    [
+      "Ile wynosi błąd przybliżenia całki kwadraturą numeryczną?",
+      "E[f] = I[f] − Q[f], gdzie I[f] to dokładna wartość całki, a Q[f] to wartość przybliżona kwadraturą",
+      "E[f] = I[f] / Q[f], czyli stosunek wartości dokładnej całki do przybliżonej",
+      "E[f] = I[f] + Q[f], czyli suma wartości dokładnej i przybliżonej",
+      "E[f] = f(b) − f(a), czyli różnica wartości funkcji na końcach przedziału"
+    ],
+    [
+      "Co to jest rząd dokładności kwadratury (metody całkowania)?",
+      "Najwyższy stopień p wielomianu, dla którego kwadratura daje wynik dokładny (błąd E[W] = 0 dla każdego W ∈ Pₚ)",
+      "Liczba węzłów użytych we wzorze kwadratury pomniejszona o jeden",
+      "Liczba podprzedziałów, na jakie dzielimy przedział całkowania [a, b]",
+      "Najniższy stopień wielomianu, dla którego kwadratura przestaje być zbieżna"
+    ],
+    [
+      "Co oznaczają symbole I[f] oraz Q[f] w kontekście całkowania numerycznego?",
+      "I[f] oznacza dokładną wartość całki oznaczonej, a Q[f] oznacza przybliżoną wartość wyznaczoną kwadraturą",
+      "I[f] oznacza wielomian interpolacyjny, a Q[f] oznacza macierz ortogonalną z rozkładu QR",
+      "I[f] oznacza błąd przybliżenia całki, a Q[f] oznacza dokładną wartość całki oznaczonej",
+      "I[f] oznacza liczbę iteracji algorytmu, a Q[f] oznacza iloraz różnicowy"
+    ],
+    [
+      "Czy stopień wielomianu interpolacyjnego n jest zawsze równy rzędowi dokładności p opartej na nim kwadratury?",
+      "Nie — np. dla kwadratur o nieparzystej liczbie węzłów (symetrycznych, jak wzór prostokątów czy Simpsona) rząd dokładności wynosi p = n + 1",
+      "Tak — rząd kwadratury jest zawsze dokładnie równy stopniowi wielomianu interpolacyjnego",
+      "Nie — rząd kwadratury jest zawsze o 1 mniejszy od stopnia wielomianu interpolacyjnego",
+      "Tak — z wyjątkiem funkcji trygonometrycznych i wykładniczych"
+    ],
+    [
+      "Na czym polega kwadratura Newtona-Cotesa i jak rozmieszczone są jej węzły?",
+      "Polega na zastąpieniu funkcji podcałkowej wielomianem interpolacyjnym na równoodległych węzłach (odległość h jest stała) i scałkowaniu tego wielomianu",
+      "Polega na doborze węzłów będących zerami wielomianów Legendre'a w celu maksymalizacji rzędu dokładności",
+      "Polega na losowaniu punktów z przedziału [a, b] zgodnie z rozkładem jednostajnym (metoda Monte Carlo)",
+      "Polega na zagęszczaniu węzłów wyłącznie w pobliżu końców przedziału całkowania"
+    ],
+    [
+      "Czym różnią się kwadratury zamknięte od otwartych w rodzinie metod Newtona-Cotesa?",
+      "Zamknięte wykorzystują końce przedziału całkowania (x₀ = a, xₙ = b), a otwarte z nich nie korzystają (wszystkie węzły leżą wewnątrz (a, b))",
+      "Zamknięte działają tylko na przedziałach skończonych, a otwarte wyłącznie na przedziałach nieskończonych",
+      "Zamknięte mają stałe wagi równe 1, a otwarte mają wagi wyznaczane z układu równań liniowych",
+      "Zamknięte służą do całek pojedynczych, a otwarte wyłącznie do całek wielokrotnych"
+    ],
+    [
+      "Jaki rząd dokładności p mają podstawowe kwadratury Newtona-Cotesa (prostokątów, trapezów, Simpsona)?",
+      "Wzór prostokątów (punktu środkowego): p = 1; wzór trapezów: p = 1; wzór Simpsona: p = 3",
+      "Wzór prostokątów: p = 0; wzór trapezów: p = 1; wzór Simpsona: p = 2",
+      "Wzór prostokątów: p = 1; wzór trapezów: p = 2; wzór Simpsona: p = 4",
+      "Wszystkie trzy wzory mają ten sam rząd dokładności równy p = 2"
+    ],
+    [
+      "Na czym polegają proste wzory: prostokątów, trapezów oraz Simpsona?",
+      "Przybliżają funkcję podcałkową odpowiednio: stałą (wielomianem st. 0 w środku przedziału), odcinkiem (wielomianem st. 1 na końcach) oraz parabolą (wielomianem st. 2 na końcach i w środku)",
+      "Przybliżają funkcję podcałkową odpowiednio: parabolą, funkcją wykładniczą oraz funkcją trygonometryczną",
+      "Wszystkie polegają na aproksymacji średniokwadratowej funkcji na zbiorze 100 pomiarów",
+      "Polegają na różniczkowaniu funkcji podcałkowej w punktach a, (a+b)/2 oraz b"
+    ],
+    [
+      "Jakie są główne problemy prostych kwadratur Newtona-Cotesa wysokiego rzędu (zwiększania liczby węzłów na jednym przedziale)?",
+      [
+        "Występuje niestabilność numeryczna związana z efektem Rungego na węzłach równoodległych",
+        "Dla dużych n pojawiają się ujemne wagi kwadratury, co prowadzi do utraty cyfr znaczących",
+        "Na długich przedziałach [a, b] pojedynczy wielomian daje duży błąd przybliżenia"
+      ],
+      "Koszt obliczeniowy rośnie wykładniczo jak O(2ⁿ) dla każdego pojedynczego węzła",
+      "",
+      ""
+    ],
+    [
+      "Jaki jest główny pomysł kwadratur złożonych i dlaczego stosuje się je zamiast zwiększać stopień pojedynczego wielomianu?",
+      "Dzielimy przedział [a, b] na m mniejszych podprzedziałów i na każdym stosujemy prostą kwadraturę niskiego stopnia, unikając niestabilności numerycznej (efektu Rungego i ujemnych wag)",
+      "Zwiększamy stopień wielomianu interpolacyjnego do n → ∞, aby błąd zawsze dążył do zera",
+      "Stosujemy kwadratury złożone wyłącznie wtedy, gdy funkcja podcałkowa jest nieciągła w każdym punkcie",
+      "Zastępujemy całkę sumą wartości funkcji w losowych punktach przedziału"
+    ],
+    [
+      "Na czym polega kwadratura Gaussa i ile parametrów (swobody) daje użycie n + 1 węzłów?",
+      "Węzły xᵢ oraz wagi wᵢ dobiera się optymalnie (jako zera wielomianów ortogonalnych), co daje 2n + 2 parametrów i pozwala osiągnąć maksymalny rząd dokładności p = 2n + 1",
+      "Węzły są równoodległe, a dobiera się tylko n + 1 wag, co daje rząd dokładności p = n",
+      "Wagi są zawsze równe 1, a dobiera się tylko n + 1 węzłów, co daje rząd dokładności p = n + 1",
+      "Polega na podziale przedziału na n + 1 równych części i zastosowaniu na każdej wzoru trapezów"
+    ],
+    [
+      "Co to jest kwadratura adaptacyjna?",
+      "Metoda, która automatycznie zagęszcza podział przedziału [a, b] tylko tam, gdzie funkcja szybko się zmienia (lokalny szacowany błąd przekracza zadaną tolerancję)",
+      "Kwadratura, w której użytkownik musi z góry podać stałą liczbę podprzedziałów przed rozpoczęciem obliczeń",
+      "Metoda całkowania wykorzystująca wyłącznie wielomiany stopnia zerowego o stałym kroku h",
+      "Algorytm zamieniający dowolną całkę oznaczoną na układ równań liniowych o macierzy diagonalnej"
+    ],
+    [
+      "Co to jest metoda Romberga?",
+      "Metoda całkowania łącząca złożony wzór trapezów z ekstrapolacją Richardsona w celu systematycznego eliminowania kolejnych wyrazów błędu i uzyskania bardzo wysokiej dokładności",
+      "Metoda wyznaczania wartości własnych macierzy symetrycznej przy użyciu obrotów Givensa",
+      "Metoda Monte Carlo polegająca na losowaniu punktów pod wykresem funkcji",
+      "Kwadratura otwarta wykorzystująca wyłącznie punkty leżące poza przedziałem [a, b]"
+    ],
+    [
+      "Jaki rząd błędu przybliżenia p ma klasyczna formuła dwupunktowa w przód dla pierwszej pochodnej f′(x₀) przy kroku h > 0 (dla f ∈ C²)?",
+      "p = 1",
+      "p = 0",
+      "p = 2",
+      "p = 3"
+    ],
+    [
+      "Dlaczego trzypunktowa formuła centralna dla f′(x₀) ma wyższy rząd dokładności (p = 2) niż formuły dwupunktowe?",
+      "Symetryczny dobór węzłów x₀ − h oraz x₀ + h kasuje wyraz z h¹f″(x₀)",
+      "Wymaga obliczania wartości funkcji tylko w jednym punkcie x₀",
+      "Całkowicie eliminuje wszelkie błędy zaokrągleń zmiennoprzecinkowych",
+      "Zastępuje szereg Taylora interpolacją wielomianem stopnia zerowego"
+    ],
+    [
+      "Jaką przewagę ma trzypunktowa formuła centralna dla f′(x₀) nad trzypunktowymi formułami jednostronnymi (progresywną i regresywną) przy tym samym kroku h?",
+      "Wymaga mniej ewaluacji funkcji i ma dwukrotnie mniejszą główną część błędu",
+      "Ma rząd błędu p = 4 zamiast p = 2",
+      "Daje wynik dokładny dla dowolnej funkcji bez zależności od kroku h",
+      "Eliminuje całkowicie błędy reprezentacji zmiennoprzecinkowej"
+    ],
+    [
+      "Dlaczego w różniczkowaniu numerycznym zbyt małe zmniejszanie kroku h (np. do 10⁻¹⁶) pogarsza dokładność wyniku zamiast ją poprawiać?",
+      "Rosną błędy wynikające ze skończonej precyzji liczb zmiennoprzecinkowych i odejmowania bliskich wartości",
+      "Błąd metody teoretycznej rośnie proporcjonalnie do 1/h",
+      "Wartość funkcji w punkcie x₀ staje się nieokreślona dla h < 10⁻⁸",
+      "Szereg Taylora przestaje być zbieżny dla małych przyrostów"
+    ],
+    [
+      "Która cecha jest głównym atutem ilorazu różnicowego z krokiem zespolonym f′(x₀) ≈ Im(f(x₀ + ih)) / h?",
+      "Brak odejmowania dwóch bliskich wartości funkcji, co ogranicza utratę cyfr znaczących przy małym h",
+      "Ma błąd rzędu O(h⁴) dla dowolnej funkcji gładkiej",
+      "Działa dla każdej funkcji, nawet nieokreślonej na liczbach zespolonych ani w otoczeniu x₀",
+      "Nie wymaga dzielenia przez h w końcowym wzorze"
+    ],
+    [
+      "Które z poniższych stwierdzeń jest prawdziwym ograniczeniem lub wadą metody z krokiem zespolonym?",
+      "Wymaga, aby funkcja była poprawnie zdefiniowana i analityczna (holomorficzna) w odpowiednim otoczeniu zespolonym",
+      "Zastępuje regułę łańcuchową w grafach obliczeniowych sieci neuronowych",
+      "Zawsze daje błąd większy niż iloraz progresywny dwupunktowy",
+      "Może być stosowany wyłącznie do funkcji stałych"
+    ],
+    [
+      "Jaką potęgę kroku h zawiera główny wyraz błędu w pięciopunktowych formułach różniczkowania pierwszej pochodnej (p = 4)?",
+      "h⁴",
+      "h²",
+      "h⁶",
+      "h¹"
+    ],
+    [
+      "Dlaczego klasyczny wzór na pochodną f′(x) = lim_{h→0} (f(x+h) − f(x))/h wprost nie wystarcza dla odwzorowania f : ℝᵐ → ℝⁿ przy m > 1?",
+      "Zmiana argumentu zachodzi w przestrzeni wielowymiarowej, a pełna pochodna przyjmuje postać macierzy Jacobiego",
+      "W przestrzeni ℝᵐ liczba h musi być zawsze równa 1",
+      "Funkcje o wartościach wektorowych w ogóle nie posiadają pochodnych cząstkowych",
+      "Dla m > 1 granica zawsze równa się zero"
+    ],
+    [
+      "W przypadku funkcji f : ℝⁿ → ℝᵐ (n > 1, m > 1), ile przejść przez graf obliczeniowy wymaga znalezienie pełnej macierzy Jacobiego w różniczkowaniu automatycznym?",
+      [
+        "n przejść metodą „w przód” (forward mode)",
+        "m przejść metodą „wstecz” (reverse mode)"
+      ],
+      "m przejść metodą „w przód”",
+      "n przejść metodą „wstecz”",
+      ""
+    ],
+    [
+      "Co jest prawdziwe o metodach „w przód” (forward) i „wstecz” (reverse) różniczkowania automatycznego?",
+      [
+        "Metoda „w przód” jest szybsza, gdy n i m są podobne (lub n ≪ m)",
+        "Metoda „wstecz” jest analogiczna do metody Jacobiego (propagacji wstecznej gradientu)"
+      ],
+      "Metoda „wstecz” jest szybsza, gdy n i m są podobne",
+      "Metoda „w przód” jest analogiczna do metody Jacobiego",
+      ""
+    ],
+    [
+      "Co to jest liczba dualna i jaki jest w niej element neutralny mnożenia?",
+      [
+        "Para liczb rzeczywistych z = v + εv′, gdzie ε² = 0 oraz ε ≠ 0",
+        "Elementem neutralnym mnożenia w liczbach dualnych jest (1, 0), czyli 1 + 0ε"
+      ],
+      "Elementem neutralnym mnożenia jest (0, 1)",
+      "Jednostka dualna spełnia warunek ε² = −1",
+      ""
+    ],
+    [
+      "Która z poniższych metod całkowania numerycznego osiąga najwyższy rząd dokładności (p = 2n + 1) przy użyciu n + 1 węzłów?",
+      "Kwadratura Gaussa",
+      "Złożony wzór trapezów",
+      "Wzór prostokątów",
+      "Prosta kwadratura Simpsona"
+    ],
+    [
+      "Dlaczego w kwadraturach Newtona-Cotesa na długim przedziale [a, b] zamiast zwiększać stopień pojedynczego wielomianu (n → ∞) stosuje się kwadratury złożone?",
+      "Ponieważ zwiększanie stopnia pojedynczego wielomianu na węzłach równoodległych prowadzi do niestabilności numerycznej",
+      "Ponieważ kwadratury złożone działają tylko dla funkcji z danymi pomiarowymi",
+      "Ponieważ unikają konieczności wyznaczania pochodnych funkcji podcałkowej",
+      "Ponieważ pojedynczy wielomian wysokiego stopnia zawsze ma rząd dokładności równy zero"
+    ],
+    [
+      "Dlaczego w liczbach dualnych z = v + εv′ przyjmuje się ε² = 0 przy jednoczesnym ε ≠ 0?",
+      "Aby wyzerować wyrazy z wyższymi potęgami ε w rozwinięciu Taylora i zachować pochodną w części dualnej",
+      "Ponieważ ε jest po prostu bardzo małą liczbą zmiennoprzecinkową typu float",
+      "Aby zastąpić regułę łańcuchową interpolacją Lagrange'a",
+      "Ponieważ w algebrze liczb dualnych każde mnożenie przez ε daje zero"
+    ]
+  ],
+"Wektory włąsne -NUAKA": [
+    [
+      "Jaka jest baza przestrzeni zbudowanej z wektorów własnych?",
+      "Niejednoznaczna (każdy wektor własny można przeskalować dowolnym niezerowym skalarem c ≠ 0, a wybór bazy zależy od przyjętych wektorów)",
+      "Jednoznacznie wyznaczona przez macierz A",
+      "Zawsze ortonormalna dla każdej macierzy kwadratowej",
+      "Pusta, jeśli macierz jest nieosobliwa"
+    ],
+    [
+      "Co można powiedzieć o krotnościach algebraicznych i geometrycznych wartości własnych macierzy symetrycznej?",
+      "Dla każdej rzeczywistej macierzy symetrycznej krotności algebraiczne i geometryczne wartości własnych są zgodne (równe)",
+      "Krotność geometryczna jest zawsze większa od algebraicznej",
+      "Krotność algebraiczna jest zawsze równa 1",
+      "Krotność geometryczna zawsze wynosi 0"
+    ],
+    [
+      "Co to jest krotność algebraiczna wartości własnej λ?",
+      "Krotność λ jako pierwiastka wielomianu charakterystycznego det(A − λI) = 0",
+      "Liczba liniowo niezależnych wektorów własnych odpowiadających λ",
+      "Wartość modułu |λ| zaokrąglona do liczby całkowitej",
+      "Liczba wierszy macierzy A"
+    ],
+    [
+      "Co to jest krotność geometryczna wartości własnej λ?",
+      "Maksymalna liczba liniowo niezależnych wektorów własnych związanych z λ (wymiar podprzestrzeni własnej ker(A − λI))",
+      "Krotność λ jako pierwiastka równania charakterystycznego",
+      "Liczba niezerowych elementów na przekątnej macierzy",
+      "Liczba iteracji algorytmu potrzebna do znalezienia λ"
+    ],
+    [
+      "Co to jest wartość własna λ i jak interpretować |λ|?",
+      [
+        "Skalar λ spełniający równanie Av = λv dla niezerowego wektora v (odpowiadający niezerowemu rozwiązaniu jednorodnego układu (A − λI)v = 0)",
+        "|λ| określa skalowanie długości wektora własnego po przekształceniu macierzą A"
+      ],
+      "|λ| oznacza kąt obrotu wektora własnego po pomnożeniu przez A",
+      "Wartość własna zawsze oznacza wyznacznik macierzy A",
+      ""
+    ],
+    [
+      "Jaka jest interpretacja geometryczna wektora własnego?",
+      "Wektory własne to takie niezerowe wektory, które po przekształceniu macierzą A nie zmieniają swojego kierunku (leżą na tej samej prostej), a jedynie skalują swoją długość (i ewentualnie zmieniają zwrot, gdy λ < 0)",
+      "Wektory własne zawsze obracają się o kąt 90° po pomnożeniu przez macierz A",
+      "Wektory własne zawsze mają długość równą 1 po przemnożeniu przez A",
+      "Wektory własne zawsze przechodzą na wektor zerowy"
+    ],
+    [
+      "Czy liczba wektorów własnych jest równa liczbie wartości własnych?",
+      "Nie — jeśli v jest wektorem własnym, to dla każdego c ≠ 0 wektor c·v również jest wektorem własnym (stąd wektorów własnych jest nieskończenie wiele, nawet gdy wartości własnych jest skończenie wiele)",
+      "Tak — każda macierz ma dokładnie n wartości własnych i n wektorów własnych",
+      "Nie — macierz zawsze ma o jeden wektor własny mniej niż wartości własnych",
+      "Tak — pod warunkiem, że macierz jest odwracalna"
+    ],
+    [
+      "Na czym bazuje algorytm potęgowy?",
+      "Na iteracyjnym przybliżaniu wektora i wartości własnej metodą punktu stałego (fixed point)",
+      "Na bezpośrednim rozkładzie Choleskiego",
+      "Na całkowaniu numerycznym metodą Simpsona",
+      "Na eliminacji Gaussa z wyborem elementu głównego"
+    ],
+    [
+      "Co znajduje podstawowa metoda potęgowa?",
+      "Dominującą wartość własną (o największym module |λ|) oraz odpowiadający jej wektor własny",
+      "Wszystkie wartości i wektory własne macierzy jednocześnie",
+      "Wyłącznie najmniejszą wartość własną macierzy",
+      "Rozkład według wartości osobliwych (SVD)"
+    ],
+    [
+      "Jak wyznaczyć kolejną wartość własną po podstawowym algorytmie potęgowym?",
+      [
+        "Stosując algorytm na zmodyfikowanej macierzy po usunięciu znalezionej pary własnej (deflacja, np. dla macierzy zredukowanej A − λ₁v₁v₁ᵀ przy wektorze jednostkowym v₁)",
+        "Metoda Hotellinga (deflacja polegająca na odjęciu składowej odpowiadającej dominującej parze własnej)"
+      ],
+      "Podnosząc macierz A do potęgi −1 bez żadnych zmian",
+      "Dzieląc każdy element macierzy A przez λ₁",
+      ""
+    ],
+    [
+      "Jakie są wady metody Hotellinga?",
+      "Propagacja błędu (błędy z wyznaczenia wcześniejszych wartości i wektorów własnych przenoszą się na kolejne kroki)",
+      "Działa wyłącznie dla macierzy diagonalnych",
+      "Nie wymaga znajomości żadnej wcześniejszej wartości własnej",
+      "Ma wykładniczy koszt pojedynczego mnożenia macierz–wektor"
+    ],
+    [
+      "Co to jest widmo macierzy?",
+      "Zbiór wszystkich wartości własnych danej macierzy",
+      "Zbiór wszystkich wektorów własnych danej macierzy",
+      "Macierz odwrotna do macierzy A",
+      "Suma elementów na głównej przekątnej macierzy"
+    ],
+    [
+      "Co mówi twierdzenie Gerszgorina?",
+      "Każda wartość własna macierzy kwadratowej A należy do sumy tzw. kół Gerszgorina zbudowanych na podstawie jej wierszy (lub kolumn)",
+      "Każda macierz symetryczna ma wszystkie wartości własne równe 1",
+      "Wyznacznik macierzy jest równy iloczynowi jej wartości własnych tylko dla macierzy trójkątnych",
+      "Wartości własne macierzy są zawsze liczbami całkowitymi"
+    ],
+    [
+      "Co wiemy o kołach Gerszgorina, jeżeli k z nich nachodzi na siebie (tworząc spójny obszar rozłączny z pozostałymi)?",
+      "W sumie tych k kół znajduje się dokładnie k wartości własnych macierzy",
+      "W sumie tych k kół nie ma żadnej wartości własnej",
+      "Wszystkie wartości własne macierzy leżą wyłącznie w punkcie przecięcia kół",
+      "Macierz nie ma żadnych wartości własnych rzeczywistych"
+    ],
+    [
+      "Jaki jest wzór na koła Gerszgorina według twierdzenia Gerszgorina?",
+      "Dla i-tego wiersza: { z ∈ ℂ : |z − aᵢᵢ| ≤ ∑_{j ≠ i} |aᵢⱼ| } (środkiem jest aᵢᵢ, a promieniem Rᵢ = ∑_{j ≠ i} |aᵢⱼ|)",
+      "Dla i-tego wiersza: { z ∈ ℂ : |z + aᵢᵢ| < |aᵢᵢ| }",
+      "Dla i-tego wiersza: { z ∈ ℂ : |z − aᵢᵢ| = ∑_j aᵢⱼ }",
+      "Dla i-tego wiersza: { z ∈ ℂ : |z| ≤ |aᵢᵢ| }"
+    ],
+    [
+      "Do czego jest stosowana odwrotna metoda potęgowa?",
+      "Do znajdowania wartości własnej (i jej wektora własnego) położonej najbliżej zadanej liczby (przesunięcia) q",
+      "Do obliczania całek oznaczonych metodą trapezów",
+      "Do wyznaczania wyznacznika macierzy prostokątnej",
+      "Do rozwiązywania układów równań nieliniowych metodą siecznych"
+    ],
+    [
+      "Jakie są wartości własne macierzy (A − qI)⁻¹ (gdy λᵢ to wartości własne macierzy A)?",
+      "1 / (λ₁ − q), 1 / (λ₂ − q), …, 1 / (λₙ − q)",
+      "λ₁ − q, λ₂ − q, …, λₙ − q",
+      "q / λ₁, q / λ₂, …, q / λₙ",
+      "(λ₁ − q)², (λ₂ − q)², …, (λₙ − q)²"
+    ],
+    [
+      "Do jakiej wartości zbiega odwrotna metoda potęgowa, gdy q = 0?",
+      "Do wartości własnej macierzy A o najmniejszym module |λ| (odpowiadającej największemu modułowi |1/λ|)",
+      "Do wartości własnej o największym module w macierzy A",
+      "Zawsze do zera",
+      "Zawsze do 1"
+    ],
+    [
+      "Po co przydaje się twierdzenie Gerszgorina m.in. w metodach wyznaczania wartości własnych?",
+      "Pozwala oszacować obszar występowania wartości własnych i dobrać sensowne wartości przesunięcia q (np. w odwrotnej metodzie potęgowej)",
+      "Pozwala od razu wyznaczyć dokładne wektory własne bez dzielenia przez zero",
+      "Zastępuje konieczność mnożenia macierzy w algorytmie QR",
+      "Gwarantuje zbieżność metody potęgowej w jednym kroku"
+    ],
+    [
+      "Kiedy dwie macierze kwadratowe A i B są podobne?",
+      [
+        "Gdy istnieje odwracalna macierz P taka, że B = P⁻¹AP",
+        "Macierze A i B opisują to samo przekształcenie liniowe zapisane w różnych bazach",
+        "Mają identyczne wartości własne (oraz ten sam ślad, wyznacznik i wielomian charakterystyczny)"
+      ],
+      "Gdy mają ten sam rozmiar i ten sam element w lewym górnym rogu",
+      "",
+      ""
+    ],
+    [
+      "Gdy macierze A i B są podobne (B = P⁻¹AP) oraz Av = λv, to jaki jest związek z wektorem własnym macierzy B?",
+      "Wektorem własnym macierzy B (dla tej samej wartości własnej λ) jest wektor w = P⁻¹v",
+      "Wektorem własnym macierzy B jest zawsze sam wektor v",
+      "Wartością własną macierzy B jest λ⁻¹",
+      "Macierz B nie ma wektorów własnych"
+    ],
+    [
+      "Co to jest podobieństwo ortogonalne?",
+      [
+        "Przypadek podobieństwa, gdy macierz przejścia jest ortogonalna (Q⁻¹ = Qᵀ), więc B = QᵀAQ",
+        "Zmiana bazy odbywa się w tym przypadku wyłącznie przez obroty i odbicia (bez deformacji kątów i długości)"
+      ],
+      "Mnożenie macierzy przez dowolną macierz osobliwą",
+      "Zamiana wierszy z kolumnami bez zmiany bazy",
+      ""
+    ],
+    [
+      "Gdzie przydatne jest podobieństwo ortogonalne?",
+      "W algorytmie QR wyznaczania wartości i wektorów własnych (zapewnia stabilność numeryczną i zachowuje własności widmowe)",
+      "Wyłącznie w interpolacji wielomianowej Newtona",
+      "W metodzie bisekcji dla równań skalarnych",
+      "W kompresji plików dźwiękowych metodą Fouriera"
+    ],
+    [
+      "Co to jest postać Schura?",
+      "Rozkład A = QTQᵀ (dla macierzy ortogonalnej Q), w którym T jest macierzą trójkątną górną mającą na przekątnej wartości własne macierzy A (a dla macierzy symetrycznej T redukuje się do macierzy diagonalnej)",
+      "Postać macierzy złożona wyłącznie z zer i jedynek",
+      "Rozkład macierzy na iloczyn macierzy dolnotrójkątnej i jej transpozycji",
+      "Zapis wektora własnego we współrzędnych biegunowych"
+    ],
+    [
+      "Co to jest postać Hessenberga?",
+      "Macierz (uzyskiwana np. przekształceniami ortogonalnymi przed algorytmem QR), która ma zera poniżej pierwszej podprzekątnej (dla macierzy górnego Hessenberga: aᵢⱼ = 0 dla i > j + 1)",
+      "Macierz diagonalna, na której przekątnej stoją kwadraty wartości własnych",
+      "Macierz kwadratowa, której wszystkie wyrazy poza przekątną są równe 1",
+      "Macierz prostokątna o wymiarach m × n, gdzie m ≠ n"
+    ],
+    [
+      "Co to są przesunięcia Wilkinsona w algorytmie QR?",
+      "Technika doboru przesunięcia shiftu w iteracjach QR (wykorzystująca wartości własne podmacierzy 2×2 na dolnym końcu), która znacznie przyspiesza zbieżność algorytmu QR",
+      "Metoda zastępowania wielomianu interpolacyjnego funkcją sklejkową",
+      "Sposób na zmniejszenie liczby wierszy macierzy poprzez usuwanie zer",
+      "Reguła wyboru kroku całkowania w metodzie Romberga"
+    ],
+    [
+      "Zaznacz zdania prawdziwe o metodzie potęgowej:",
+      [
+        "Wyznacza jedną (dominującą) wartość własną i odpowiadający jej wektor własny",
+        "Jest oparta na iteracyjnym mnożeniu macierzy przez wektor (wraz z normalizacją)"
+      ],
+      "Wyznacza od razu wszystkie wartości własne dla dowolnej macierzy",
+      "Nie wymaga żadnego wektora początkowego",
+      ""
+    ],
+    [
+      "Co można powiedzieć o zbieżności metody potęgowej i algorytmu QR?",
+      [
+        "Metoda potęgowa ma słabą / wolną zbieżność, gdy |λ₁| ≈ |λ₂| (albo gdy składowa wzdłuż v₁ w wektorze startowym jest mała)",
+        "Algorytm QR jest stabilny i uniwersalny (zwłaszcza z przesunięciami)"
+      ],
+      "Metoda potęgowa zawsze zbiega szybciej niż algorytm QR niezależnie od stosunku |λ₂|/|λ₁|",
+      "Algorytm QR nie jest zbieżny dla żadnej macierzy symetrycznej",
+      ""
+    ],
+    [
+      "Jaki jest koszt kroku (pojedynczej iteracji) w metodzie potęgowej oraz w algorytmie QR?",
+      [
+        "Metoda potęgowa ma niski koszt pojedynczego kroku (głównie mnożenie macierzy przez wektor)",
+        "Algorytm QR ma wyższy koszt pojedynczej iteracji (ze względu na rozkład QR i mnożenie macierzy)"
+      ],
+      "Obie metody mają identyczny koszt pojedynczej iteracji dla każdej macierzy",
+      "Metoda potęgowa ma wyższy koszt kroku niż pełny rozkład QR",
+      ""
+    ],
+    [
+      "Jakie są główne cechy algorytmu QR?",
+      [
+        "Jest dobry, gdy szukamy pełnego widma (wszystkich wartości własnych)",
+        "Wyznacza wszystkie wartości własne naraz (sprowadzając macierz do postaci trójkątnej górnej / diagonalnej)"
+      ],
+      "Znajduje wyłącznie jedną wartość własną o najmniejszym module",
+      "Stosuje się go tylko do wektorów w przestrzeni trójwymiarowej",
+      ""
+    ]
   ]
 };
